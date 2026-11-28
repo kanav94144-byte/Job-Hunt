@@ -1,39 +1,31 @@
-# Job Hunt – 2026-11-28 17:53 UTC
+# Job Hunt – 2026-11-28 22:18 UTC
 
-**10 new roles today** · 1210 active on the dashboard
+**7 new roles today** · 1234 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 3569 | 508 | 26 |
-| hirist | 49 | 7 | 1 |
-| iimjobs | 1031 | 62 | 1 |
-| indeed | 1006 | 372 | 1 |
-| instahyre | 1474 | 491 | 9 |
-| linkedin | 647 | 291 | 22 |
+| careers portal | 3834 | 537 | 31 |
+| hirist | 16 | 7 | 0 |
+| iimjobs | 484 | 64 | 1 |
+| indeed | 1000 | 392 | 2 |
+| instahyre | 1491 | 495 | 8 |
+| linkedin | 557 | 274 | 20 |
 
-Auto-watchlist: 400 companies (37 with a readable portal) · added: Web Spiders, Das Writing Services Pvt. Ltd., TELUS Digital, Merck Group, nxtwave disruptive technologies private limited
+Auto-watchlist: 400 companies (37 with a readable portal)
 
-## Tier A (2)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Das Writing Services Pvt. Ltd. | Business Development Manager / Sales Manager (B2B) | Greater Kolkata | 3-7 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494257019) |
-| AIMLEAP | Product Manager- SaaS/B2B | Bengaluru | 4-6 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4493862606) |
-
-## Tier B (7)
+## Tier B (3)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Hindustan Unilever | Customer Development Manager | Navi Mumbai | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495376164) |
-| Google | Technical Program Manager, DCNet Capacity Delivery | Bengaluru | 3+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.google.com/about/careers/applications/jobs/results/100259217209729734-network-implementation-engineer-google-enterprise-network) |
-| JLL | Data and Insights Product Owner - MarTech & CDP | Gurugram | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495847314) |
-| nxtwave disruptive technologies private limited | AI Agent Product Manager | Noida | 3-5 yrs | – | ₹20–25 LPA | [open](https://www.hirist.tech/j/nxtwave-ai-agent-product-manager-1686574) |
-| Bosch | D365 F&O Technical Consultant | Telengana | 3-4 yrs | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/BoschGroup/744000164009868-d365-f-o-technical-consultant) |
-| Uplers | Key Accounts Manager (Onsite 6 Days - Noida) | India | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495570010) |
-| E2M Solutions | AI Adoption Specialist - SEO | Ahmedabad | 4+ yrs | – | ~₹10–20 LPA (est.) | [open](https://e2msolutions.keka.com/careers/jobdetails/63447) |
+| PwC India | Snowflake+Databricks+AI - Associate 2 | Gurugram | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4477096818) |
+| PwC India | AI Productivity & Adoption Lead - Manager | Bengaluru East | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4460739495) |
+| PwC India | Databricks + Azure AI - Senior Associate | Bengaluru East | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4477068542) |
 
-## Tier C (1)
+## Tier C (4)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| PayU | Senior Risk Analyst 1 | Bengaluru | not stated | – | ~₹16–26 LPA (est.) | [open](https://www.instahyre.com/job-506478-senior-risk-analyst-1-at-payu-bangalore/) |
+| PwC India | Incident Response - Manager | Bengaluru East | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4486269121) |
+| Pilgrim | Field Sales Trainer | Mumbai Metropolitan | not stated | – | ~₹18–30 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494256262) |
+| Deloitte USI | Assistant Manager | Project Management | Bengaluru | Sustainability & Emerging Assurance | India | not stated | – | ~₹26–42 LPA (est.) | [open](https://southasiacareers.deloitte.com/job/Bengaluru-Assistant-Manager-Project-Management-Bengaluru-Sustainability-&-Emerging-Assurance/61913544/) |
+| PwC India | AES Salesforce CPQ– Senior Associate | Hyderabad | 4+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4485846440) |
