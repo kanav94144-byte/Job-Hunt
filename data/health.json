@@ -1,5 +1,5 @@
 {
- "run_date": "2026-11-28",
+ "run_date": "2026-11-29",
  "first_run": false,
  "sources": {
   "portal:darwinbox:Porter": {
@@ -39,7 +39,7 @@
   "portal:smartrecruiters:Swiggy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 151,
+   "jobs": 150,
    "errors": []
   },
   "portal:recruitee:Lenskart": {
@@ -49,12 +49,10 @@
    "errors": []
   },
   "portal:urbancompany:Urban Company": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 500 Server Error: Internal Server Error for url: https://www.urbanclap.com/api/v2/platform-gateway/getAllJobs"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 11,
+   "errors": []
   },
   "portal:google:Google": {
    "ok": 1,
@@ -195,7 +193,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:amazon:Amazon": {
@@ -205,17 +203,19 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 97,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Adobe": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Zepto": {
@@ -261,7 +261,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -415,7 +415,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -845,7 +845,7 @@
   "portal:smartrecruiters:Bosch": {
    "ok": 1,
    "failed": 0,
-   "jobs": 701,
+   "jobs": 702,
    "errors": []
   },
   "portal:keka:CloudThat": {
@@ -1013,7 +1013,7 @@
   "portal:keka:TechDome": {
    "ok": 1,
    "failed": 0,
-   "jobs": 24,
+   "jobs": 30,
    "errors": []
   },
   "portal:keka:The/Nudge": {
@@ -1051,13 +1051,13 @@
   "portal:darwinbox:ZYDUS LIFESCIENCES LTD": {
    "ok": 1,
    "failed": 0,
-   "jobs": 59,
+   "jobs": 58,
    "errors": []
   },
   "portal:darwinbox:Zydus Group": {
    "ok": 1,
    "failed": 0,
-   "jobs": 59,
+   "jobs": 58,
    "errors": []
   },
   "portal:keka:eloelo": {
@@ -1069,19 +1069,19 @@
   "linkedin": {
    "ok": 123,
    "failed": 0,
-   "jobs": 187,
+   "jobs": 121,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 370,
+   "jobs": 540,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1000,
+   "jobs": 891,
    "errors": []
   },
   "discovery:google": {
@@ -1093,7 +1093,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 484,
+   "jobs": 486,
    "errors": []
   },
   "hirist": {
@@ -1105,7 +1105,7 @@
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1491,
+   "jobs": 1423,
    "errors": []
   },
   "naukri (browser)": {
@@ -1113,72 +1113,66 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
-  },
-  "descriptions": {
-   "ok": 0,
-   "failed": 10,
-   "jobs": 0,
-   "errors": [
-    "Salesforce Customer Success Manager (Salesforce Commerce Cloud / Demandware exp mandatory): skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Salesforce Senior Technical Consultant -Migration-Marketing Cloud: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Salesforce Senior Technical Consultant - B2B: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
   }
  },
  "descriptions": {
-  "careers portal": 4,
-  "linkedin": 19,
-  "iimjobs": 1
+  "careers portal": 7,
+  "linkedin": 39
  },
  "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 44,
+  "got_429": 16,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 3834,
-   "after_filters": 537,
-   "kept_new": 31
+   "raw": 3752,
+   "after_filters": 519,
+   "kept_new": 29
   },
   "linkedin": {
-   "raw": 557,
-   "after_filters": 274,
-   "kept_new": 20
+   "raw": 661,
+   "after_filters": 242,
+   "kept_new": 16
   },
   "indeed": {
-   "raw": 1000,
-   "after_filters": 392,
+   "raw": 891,
+   "after_filters": 316,
    "kept_new": 2
   },
   "iimjobs": {
-   "raw": 484,
-   "after_filters": 64,
-   "kept_new": 1
+   "raw": 486,
+   "after_filters": 25
   },
   "hirist": {
    "raw": 16,
-   "after_filters": 7
+   "after_filters": 3
   },
   "instahyre": {
-   "raw": 1491,
-   "after_filters": 495,
-   "kept_new": 8
+   "raw": 1423,
+   "after_filters": 471,
+   "kept_new": 10
   }
  },
  "watchlist": {
   "size": 400,
-  "added_this_run": [],
+  "added_this_run": [
+   "Sova Health",
+   "Onsitego",
+   "Nagarro",
+   "The GetEvents",
+   "VEDHA TECHSPHERE SOLUTIONS"
+  ],
   "with_portal": 37
  },
  "counts": {
-  "raw": 7382,
-  "after_filters": 1769,
-  "judged": 132,
-  "kept": 62,
-  "duplicates_folded": 34,
-  "on_dashboard": 1234,
+  "raw": 7229,
+  "after_filters": 1576,
+  "judged": 249,
+  "kept": 57,
+  "duplicates_folded": 29,
+  "on_dashboard": 1180,
   "companies_scanned": {
    "curated": 145,
    "seed": 122,
