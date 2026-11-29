@@ -1,44 +1,49 @@
-# Job Hunt – 2026-11-29 13:16 UTC
+# Job Hunt – 2026-11-29 18:03 UTC
 
-**14 new roles today** · 1180 active on the dashboard
+**20 new roles today** · 1210 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 3752 | 519 | 29 |
-| hirist | 16 | 3 | 0 |
-| iimjobs | 486 | 25 | 0 |
-| indeed | 891 | 316 | 2 |
+| careers portal | 3790 | 524 | 27 |
+| hirist | 17 | 4 | 0 |
+| iimjobs | 495 | 25 | 0 |
+| indeed | 872 | 305 | 3 |
 | instahyre | 1423 | 471 | 10 |
-| linkedin | 661 | 242 | 16 |
+| linkedin | 754 | 284 | 29 |
 
-Auto-watchlist: 400 companies (37 with a readable portal) · added: Sova Health, Onsitego, Nagarro, The GetEvents, VEDHA TECHSPHERE SOLUTIONS
+Auto-watchlist: 400 companies (38 with a readable portal) · added: United Hotel Supply
 
-## Tier A (5)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| VEDHA TECHSPHERE SOLUTIONS | Business Development Associate | Remote | 2+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://in.indeed.com/viewjob?jk=4263f266b2861738) |
-| Onsitego | Product Manager
-1 day ago | Mumbai | 3+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496031113) |
-| Nagarro | Associate Staff Consultant | Gurugram | 4+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495300982) |
-| Confidential | Growth Strategy Manager | Ahmedabad | 3-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494200377) |
-| Sova Health | Program Manager | Gurugram | 3-6 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495093858) |
-
-## Tier B (5)
+## Tier A (4)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| TechDome | Growth Marketing Manager – B2B Demand Generation, Performance Marketing & SEO/GEO | Hyderabad · Indore | 2+ yrs | – | ~₹18–32 LPA (est.) | [open](https://techdome.keka.com/careers/jobdetails/172048) |
-| The GetEvents | Co-Founder & Business Development & Strategic Growth with investment | Udaipur | not stated | – | ₹10–25 LPA | [open](https://www.linkedin.com/jobs/view/4494255856) |
-| TechDome | Technical Product Manager – Generative AI (LLM, RAG & AI Agents) | Hyderabad · Indore | 3+ yrs | – | ~₹18–32 LPA (est.) | [open](https://techdome.keka.com/careers/jobdetails/172051) |
-| TechDome | Digital Marketing & Content Executive – Social Media, Shopify & Email Marketing (AI-Powered) | Hyderabad · Indore | 2+ yrs | – | ~₹10–20 LPA (est.) | [open](https://techdome.keka.com/careers/jobdetails/172047) |
-| TechDome | Business Development Executive – Online Bidding & Lead Generation (Upwork, IT Services) | Hyderabad · Indore | 2+ yrs | – | ~₹28–45 LPA (est.) | [open](https://techdome.keka.com/careers/jobdetails/172052) |
+| United Hotel Supply | Chief of Staff – Founder's Office | Remote | 3+ yrs | Yes | ~₹28–45 LPA (est.) | [open](https://in.indeed.com/viewjob?jk=6c5f808ff233d7e6) |
+| Titan Company | Employee Experience Manager | India | 4-10 yrs | Yes | ~₹16–26 LPA (est.) | [open](https://careers.titan.in/in/en/job/P-107810/Employee-Experience-Manager) |
+| Onsitego | Product Manager | Mumbai | 3-6 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://onsitego.keka.com/careers/jobdetails/171490) |
+| Sarvam AI | Deployment Strategist I (DS-1) | Mumbai | 2-4 yrs | Yes | ~₹20–32 LPA (est.) | [open](https://jobs.ashbyhq.com/sarvam/9d8a0c6b-c391-46bf-960d-1b733f999863) |
 
-## Tier C (4)
+## Tier B (6)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Scapia | Destination Expert (Sales) | Bengaluru | 1-5 yrs | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495601424) |
-| BlackBuck | Salesperson | Kolkata | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494265899) |
-| Amazon | Senior Quality Analyst, Global Solutions & Risk | Bengaluru | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.instahyre.com/job-479100-senior-quality-analyst-global-solutions-risk-at-amazon-bangalore/) |
-| Accenture Strategy | Associate Manager - Amazon Connect | Bengaluru · Hyderabad · Pune | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.instahyre.com/job-430590-associate-manager-amazon-connect-at-accenture-2-bangalore-hyderabad-pune/) |
+| Google | Technical Program Manager, Fleet and Supply Chain Intelligence | Bengaluru | 4+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.google.com/about/careers/applications/jobs/results/81771579876221638-sales-strategy-and-operations-analyst-google-cloud) |
+| EY GDS | EY - GDS Consulting - Gen AI - Staff | Hyderabad | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495393858) |
+| IQVIA | Associate Consultant | Bengaluru | not stated | – | ~₹10–20 LPA (est.) | [open](https://www.instahyre.com/job-499270-associate-consultant-at-iqvia-6-bangalore/) |
+| HCLTech | Tower Lead - Program & Project Management | Noida | not stated | – | ~₹28–45 LPA (est.) | [open](https://www.instahyre.com/job-500891-tower-lead-program-project-management-at-hcltech-noida/) |
+| EY GDS | Microsoft-Pure AI-Senior Manager | Trivandrum | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4433706013) |
+| Expertrons | B2B Sales Manager | Mumbai | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494247383) |
+
+## Tier C (10)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Titan Company | Area Business Manager (ABM) - Retail | India | 2-6 yrs | – | ~₹16–26 LPA (est.) | [open](https://careers.titan.in/in/en/job/P-108088/Area-Business-Manager-ABM-Retail) |
+| PwC India | Assurance - DAT - Associate (FTH) | Kolkata | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4434618946) |
+| ITC | Quality Assurance Lead | Pune | not stated | – | ~₹24–38 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495602556) |
+| PwC India | MS - IT Infra/Cloud -  Manager - ITAM - operate | Bengaluru East | 4+ yrs | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4477016353) |
+| PwC India | CDTR - Enterprise Technology Solutions - MS - Manager | Bengaluru East | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4460724610) |
+| PwC India | Snowflake+Utility&Energy - Manager | Bengaluru East | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4477315031) |
+| PwC India | Databricks+Right Angle+Oil&Gas - Manager | Bengaluru East | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4477313073) |
+| PwC India | Financial Markets & Real Estate – Asset Back Diligence - Senior Associate | Gurugram | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4486264265) |
+| PepsiCo | JDA- Associate Analyst | Hyderabad | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4477385512) |
+| PwC India | TOT - Power BI Associate | Bengaluru East | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494212372) |
