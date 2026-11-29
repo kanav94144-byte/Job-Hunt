@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 83,
+   "jobs": 76,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -63,7 +63,7 @@
   "portal:workday:Walmart": {
    "ok": 1,
    "failed": 0,
-   "jobs": 171,
+   "jobs": 166,
    "errors": []
   },
   "portal:workday:Visa": {
@@ -575,7 +575,7 @@
   "portal:keka:Signzy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 15,
+   "jobs": 14,
    "errors": []
   },
   "portal:darwinbox:M2P Fintech": {
@@ -1075,19 +1075,19 @@
   "linkedin": {
    "ok": 123,
    "failed": 0,
-   "jobs": 115,
+   "jobs": 133,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 639,
+   "jobs": 730,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 872,
+   "jobs": 836,
    "errors": []
   },
   "discovery:google": {
@@ -1099,19 +1099,19 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 495,
+   "jobs": 239,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 17,
+   "jobs": 6,
    "errors": []
   },
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1423,
+   "jobs": 1427,
    "errors": []
   },
   "naukri (browser)": {
@@ -1123,58 +1123,66 @@
  },
  "descriptions": {
   "careers portal": 7,
-  "linkedin": 3
+  "linkedin": 64,
+  "iimjobs": 4
  },
- "linkedin_detail_blocked": true,
+ "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 22,
+  "got_429": 13,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 3790,
-   "after_filters": 524,
+   "raw": 3777,
+   "after_filters": 522,
    "kept_new": 27
   },
   "linkedin": {
-   "raw": 754,
-   "after_filters": 284,
-   "kept_new": 29
+   "raw": 863,
+   "after_filters": 314,
+   "kept_new": 20
   },
   "indeed": {
-   "raw": 872,
-   "after_filters": 305,
-   "kept_new": 3
+   "raw": 836,
+   "after_filters": 282
   },
   "iimjobs": {
-   "raw": 495,
-   "after_filters": 25
+   "raw": 239,
+   "after_filters": 30
   },
   "hirist": {
-   "raw": 17,
+   "raw": 6,
    "after_filters": 4
   },
   "instahyre": {
-   "raw": 1423,
-   "after_filters": 471,
-   "kept_new": 10
+   "raw": 1427,
+   "after_filters": 475,
+   "kept_new": 9
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "United Hotel Supply"
+   "UNITED COMPRESSOR INDUSTRIES",
+   "Vantage Integrated Facility Management Services",
+   "Allegiance Water Private Limited",
+   "Truevisory Realty",
+   "omynxlabs.com",
+   "Market Men Consumer Connect & Events Pvt Ltd",
+   "LEAD Group",
+   "Kroll",
+   "SIDDHAYU PHARMA PRIVATE LIMITED"
   ],
   "with_portal": 38
  },
  "counts": {
-  "raw": 7351,
-  "after_filters": 1613,
-  "judged": 274,
-  "kept": 69,
-  "duplicates_folded": 32,
-  "on_dashboard": 1210,
+  "raw": 7148,
+  "after_filters": 1627,
+  "judged": 188,
+  "kept": 56,
+  "duplicates_folded": 31,
+  "on_dashboard": 1232,
   "companies_scanned": {
    "curated": 145,
    "seed": 122,
