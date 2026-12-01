@@ -3206,6 +3206,10 @@
   "type": null,
   "checked": "2026-10-09"
  },
+ "Indofast Energy": {
+  "type": null,
+  "checked": "2026-12-01"
+ },
  "Induckt Ventures": {
   "type": null,
   "checked": "2026-11-10"
@@ -3406,6 +3410,10 @@
  "Jaipur Rugs": {
   "type": null,
   "checked": "2026-11-17"
+ },
+ "Jamjoom Pharma": {
+  "type": null,
+  "checked": "2026-12-01"
  },
  "Jar": {
   "type": null,
@@ -5063,6 +5071,21 @@
  "PRP": {
   "type": null,
   "checked": "2026-10-15"
+ },
+ "PTC": {
+  "type": "workday",
+  "tenant": "ptc",
+  "wd": "wd1",
+  "site": "PTC",
+  "search": [
+   "India",
+   "Bengaluru",
+   "Gurugram",
+   "Mumbai",
+   "Hyderabad"
+  ],
+  "harvested": true,
+  "checked": "2026-12-01"
  },
  "PUMA": {
   "type": null,
@@ -6896,6 +6919,10 @@
   "type": null,
   "checked": "2026-11-10"
  },
+ "The Digital Fifth": {
+  "type": null,
+  "checked": "2026-12-01"
+ },
  "The Education Alliance": {
   "type": null,
   "checked": "2026-11-13"
@@ -7114,6 +7141,10 @@
  "Trisita Engineering LLP": {
   "type": null,
   "checked": "2026-10-23"
+ },
+ "Troovy": {
+  "type": null,
+  "checked": "2026-12-01"
  },
  "True Fan AI": {
   "type": null,
