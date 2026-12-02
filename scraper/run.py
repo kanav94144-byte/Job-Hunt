@@ -166,9 +166,11 @@ def main():
         except Exception as e:                      # never let discovery stop the scan
             new_cos, dh = [], {"errors": [f"{type(e).__name__}: {e}"]}
         # Search engines largely ignore the role / city words, so many hits are companies with nothing for us. Only a company
-        # whose own board lists an in-scope-location role with a title we go for (the "strong title" list) joins the watchlist.
+        # whose own board lists an in-scope-location role matching `vet_title_pattern` joins the watchlist.
         new_cos = [c for c in new_cos if c["name"] not in auto and len(norm(c["name"])) >= 3
                    and not NOT_A_COMPANY.search(c["name"]) and not ev.company_excluded(c["name"])]
+
+        vet_rx = re.compile(re.sub(r"\s*\|\s*", "|", (dork_cfg.get("vet_title_pattern") or "").strip()) or ev.strong_title.pattern, re.I)
 
         def vet(c):
             try:
@@ -177,7 +179,7 @@ def main():
                 return c, None
             if c["ats"]["type"] in LOCATION_FILTERED_ATS:
                 js = [j for j in js if in_scope_location(j.location, profile)]
-            return c, [j.title for j in js if ev.title_ok(j.title) and ev.strong_title.search(j.title or "")]
+            return c, [j.title for j in js if ev.title_ok(j.title) and vet_rx.search(j.title or "")]
 
         with ThreadPoolExecutor(max_workers=profile.get("portal_workers", 8)) as pool:
             vetted = list(pool.map(vet, new_cos))

@@ -307,25 +307,36 @@ ats_dorks:
   # Only ATS hosts the scan can read. Keep each OR group to 2-3 terms: long groups (5 terms) returned nothing in tests.
   # (Workday, iCIMS, BambooHR, Jobvite are left out: Workday is read slowly one tenant at a time; the others have no connector.)
   sites: [jobs.lever.co, boards.greenhouse.io, job-boards.greenhouse.io, jobs.ashbyhq.com, apply.workable.com,
-          jobs.smartrecruiters.com, recruitee.com, darwinbox.in, keka.com/careers]
+          jobs.smartrecruiters.com, recruitee.com, keka.com/careers]     # darwinbox.in left out: Cloudflare blocks reading it
+  # Generalist / D2C / quick-commerce / e-commerce / strategy / founder's-office roles. The last three groups are sector words:
+  # they find consumer companies whose postings mention them; the company check below then decides if the board has a role for us.
   role_groups:
-    - ["Strategy Manager", "Corporate Strategy"]
-    - ["Chief of Staff", "Founder's Office"]
-    - ["Strategy Associate", "CEO Office"]
-    - ["Growth Manager", "Growth Strategy"]
-    - ["Retention Manager", "Lifecycle Marketing"]
-    - ["Business Operations", "Revenue Operations"]
-    - ["GTM Strategy", "Go-to-Market"]
-    - ["Business Development Manager", "Strategic Partnerships"]
-    - ["Strategic Alliances", "Corporate Development"]
-    - ["Program Manager", "Strategic Initiatives"]
+    - ["Founder's Office", "Chief of Staff"]
+    - ["Strategy Manager", "Strategy Associate"]
+    - ["Generalist", "Business Manager"]
+    - ["Strategic Initiatives", "Special Projects"]
+    - ["Growth Manager", "Retention Manager"]
     - ["Category Manager", "Brand Manager"]
+    - ["City Manager", "Cluster Manager"]
+    - ["Program Manager", "Business Operations"]
+    - ["D2C", "Direct to Consumer"]
+    - ["Quick Commerce", "Q-Commerce"]
+    - ["E-commerce", "Marketplace"]
   location_groups:                # Chennai left out on purpose (excluded in profile.yml)
     - ["Bangalore", "Bengaluru"]
     - ["Gurgaon", "Gurugram"]
     - ["Delhi", "Noida"]
     - ["Mumbai", "Pune"]
     - ["Hyderabad", "Remote India"]
+  # A new company is added to the watchlist only if its own board has a role in scope whose title matches this (and passes the
+  # normal title filter, which already removes engineering titles). Deliberately narrower than the scan's general title list:
+  # no "AI", "product manager", "B2B", "key account" or "consultant", which let in SaaS / IT companies.
+  vet_title_pattern: >-
+    strateg|founder|chief of staff|generalist|business (manager|operations|head|excellence|analyst)|special projects|initiatives|
+    growth|retention|lifecycle|loyalty|category|brand manager|city (manager|head|lead|launch)|cluster|expansion|new market|
+    program(me)? manager|e-?commerce|marketplace|quick commerce|q-commerce|d2c|merchandis|trade marketing|pricing|monetis|monetiz|
+    revenue growth|supply chain|(operations|ops) (manager|lead|head)|hyperlocal|dark store|fulfil|
+    partnerships? (manager|lead)|business development (manager|lead)
 
 # Hirist (same company as iimjobs, tech-side listings) and Instahyre. Neither gives a job description here, so roles at
 # companies you don't already track are kept only if the search result itself states pay or an MBA.
