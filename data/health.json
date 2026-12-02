@@ -39,7 +39,7 @@
   "portal:smartrecruiters:Swiggy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 151,
+   "jobs": 150,
    "errors": []
   },
   "portal:recruitee:Lenskart": {
@@ -814,12 +814,6 @@
    "jobs": 0,
    "errors": []
   },
-  "portal:smartrecruiters:Abhibus": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 6,
-   "errors": []
-  },
   "portal:darwinbox:Airtel": {
    "ok": 0,
    "failed": 1,
@@ -946,12 +940,6 @@
     "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
-  "portal:keka:Knya": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 2,
-   "errors": []
-  },
   "portal:darwinbox:Masters Union": {
    "ok": 0,
    "failed": 1,
@@ -1066,6 +1054,12 @@
    "jobs": 36,
    "errors": []
   },
+  "portal:keka:Toprankers": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 86,
+   "errors": []
+  },
   "portal:keka:TrueFan": {
    "ok": 1,
    "failed": 0,
@@ -1075,7 +1069,7 @@
   "portal:lever:Weekday (YC W21)": {
    "ok": 1,
    "failed": 0,
-   "jobs": 56,
+   "jobs": 58,
    "errors": []
   },
   "portal:workday:ZEISS Group": {
@@ -1104,22 +1098,88 @@
    "jobs": 41,
    "errors": []
   },
+  "portal:ashby:Fireworks": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 15,
+   "errors": []
+  },
+  "portal:smartrecruiters:ServiceNow": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 76,
+   "errors": []
+  },
+  "portal:greenhouse:Anaplan": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 61,
+   "errors": []
+  },
+  "portal:greenhouse:Systemiq": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 7,
+   "errors": []
+  },
+  "portal:greenhouse:The Economist Group": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 36,
+   "errors": []
+  },
+  "portal:keka:Salesdemo": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 169,
+   "errors": []
+  },
+  "portal:keka:100": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 99,
+   "errors": []
+  },
+  "portal:workable:Jagex Limited": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 4,
+   "errors": []
+  },
+  "portal:workable:SAP Fioneer": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 27,
+   "errors": []
+  },
+  "portal:smartrecruiters:QADInc": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 51,
+   "errors": []
+  },
+  "portal:recruitee:Fastned": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 2,
+   "errors": []
+  },
   "linkedin": {
    "ok": 123,
    "failed": 0,
-   "jobs": 312,
+   "jobs": 378,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 840,
+   "jobs": 850,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1047,
+   "jobs": 1041,
    "errors": []
   },
   "discovery:google": {
@@ -1131,7 +1191,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1551,
+   "jobs": 1580,
    "errors": []
   },
   "hirist": {
@@ -1143,7 +1203,7 @@
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1410,
+   "jobs": 1416,
    "errors": []
   },
   "naukri (browser)": {
@@ -1155,60 +1215,98 @@
  },
  "ats_dorks": {
   "provider": "ddgs",
-  "queries_total": 216,
-  "queries_run": 0,
-  "queries_failed": 3,
-  "results": 0,
-  "ats_links": 0,
-  "tenants_found": 0,
+  "queries_total": 495,
+  "queries_run": 17,
+  "queries_failed": 13,
+  "results": 84,
+  "ats_links": 77,
+  "tenants_found": 55,
   "skipped_known": 0,
   "skipped_recent": 0,
-  "added": [],
-  "errors": [
-   "site:jobs.lever.co (\"Strategy Manager\" OR \"Corporate Strateg\u2026: DDGSException: No results found.",
-   "site:boards.greenhouse.io (\"Strategy Manager\" OR \"Corporate \u2026: DDGSException: No results found.",
-   "site:job-boards.greenhouse.io (\"Strategy Manager\" OR \"Corpor\u2026: DDGSException: No results found."
+  "added": [
+   "Fireworks (ashby:fireworks)",
+   "ServiceNow (smartrecruiters:ServiceNow)",
+   "Anaplan (greenhouse:anaplan)",
+   "Systemiq (greenhouse:systemiq)",
+   "The Economist Group (greenhouse:theeconomistgroup)",
+   "Salesdemo (keka:salesdemo)",
+   "100 (keka:100)",
+   "Jagex Limited (workable:jagex-limited)",
+   "SAP Fioneer (workable:fioneer)",
+   "QADInc (smartrecruiters:QADInc)",
+   "Fastned (recruitee:fastned)"
   ],
-  "stopped_early": true
+  "errors": [
+   "site:job-boards.greenhouse.io (\"Strategy Manager\" OR \"Corpor\u2026: DDGSException: No results found.",
+   "site:keka.com/careers (\"Strategy Manager\" OR \"Corporate Stra\u2026: DDGSException: No results found.",
+   "site:boards.greenhouse.io (\"Strategy Manager\" OR \"Corporate \u2026: DDGSException: No results found."
+  ],
+  "stopped_early": false,
+  "vetting": {
+   "checked": 38,
+   "kept": 11,
+   "unreadable": 8,
+   "no_matching_role": [
+    "Ashby",
+    "Hopper",
+    "Pebl",
+    "Nemera",
+    "KOSTALGroup",
+    "Smart Working Solutions",
+    "Assorthealth",
+    "New Era Technology",
+    "InMarket",
+    "Whalar Group",
+    "RTB House",
+    "Synquery",
+    "Zoox",
+    "TrueML",
+    "Wpromote",
+    "Hinge Health",
+    "CreditorWatch",
+    "Virgin",
+    "Mgid"
+   ]
+  }
  },
  "descriptions": {
-  "careers portal": 5,
-  "linkedin": 78,
+  "careers portal": 19,
+  "linkedin": 53,
   "iimjobs": 6
  },
  "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 20,
+  "got_429": 14,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 4102,
-   "after_filters": 541,
-   "kept_new": 16
+   "raw": 4728,
+   "after_filters": 584,
+   "kept_new": 32
   },
   "linkedin": {
-   "raw": 1152,
-   "after_filters": 514,
-   "kept_new": 49
+   "raw": 1228,
+   "after_filters": 558,
+   "kept_new": 40
   },
   "indeed": {
-   "raw": 1047,
+   "raw": 1041,
    "after_filters": 407,
-   "kept_new": 3
+   "kept_new": 6
   },
   "iimjobs": {
-   "raw": 1551,
-   "after_filters": 145,
-   "kept_new": 4
+   "raw": 1580,
+   "after_filters": 150,
+   "kept_new": 6
   },
   "hirist": {
    "raw": 76,
    "after_filters": 16
   },
   "instahyre": {
-   "raw": 1410,
+   "raw": 1416,
    "after_filters": 463,
    "kept_new": 8
   }
@@ -1216,32 +1314,22 @@
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Toprankers",
-   "Techify Care",
-   "AdmitKard",
-   "System Engineers Cutting & Welding Pvt Ltd",
-   "Edwil Pharmaceuticals",
-   "Exito Security Services",
-   "WeLearn India",
-   "UCMT Labs",
-   "CINCINNUS.shop",
-   "Zen Peoplecraft India",
-   "Skillventory",
-   "Kiddo"
+   "TE Connectivity",
+   "M&G"
   ],
-  "with_portal": 42
+  "with_portal": 41
  },
  "counts": {
-  "raw": 9338,
-  "after_filters": 2086,
-  "judged": 262,
-  "kept": 80,
-  "duplicates_folded": 29,
-  "on_dashboard": 1250,
+  "raw": 10069,
+  "after_filters": 2178,
+  "judged": 201,
+  "kept": 92,
+  "duplicates_folded": 31,
+  "on_dashboard": 1309,
   "companies_scanned": {
    "curated": 145,
    "seed": 122,
-   "auto": 400
+   "auto": 411
   }
  }
 }

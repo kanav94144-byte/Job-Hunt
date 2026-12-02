@@ -1,4 +1,21 @@
 {
+ "100": {
+  "first_seen": "2026-12-02",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Senior Manager – Partnerships & Fundraising",
+   "Business Analyst – Partnerships & Growth (Social Impact Focus)",
+   "Executive – Fundraising & Corporate Partnerships"
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "keka",
+   "tenant": "100",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "6sense": {
   "first_seen": "2026-11-16",
   "hits": 2,
@@ -64,7 +81,7 @@
  },
  "ARDEM Incorporated": {
   "first_seen": "2026-12-01",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Sales – Business Development Executive"
@@ -127,7 +144,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 103,
+  "hits": 105,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -188,6 +205,23 @@
   ],
   "last_hit": "2026-11-21"
  },
+ "Anaplan": {
+  "first_seen": "2026-12-02",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Coupa Program Manager (Afternoon Shift)",
+   "Strategic Account Executive, Banking",
+   "Strategic Account Executive, UKI"
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "anaplan",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Angel One": {
   "first_seen": "2026-11-27",
   "hits": 2,
@@ -223,15 +257,6 @@
    "Product Manager"
   ],
   "last_hit": "2026-11-26"
- },
- "Arborvitae": {
-  "first_seen": "2026-11-13",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "Manager - Strategy & Operations"
-  ],
-  "last_hit": "2026-11-19"
  },
  "Arcler projects llp": {
   "first_seen": "2026-11-23",
@@ -728,15 +753,6 @@
   ],
   "last_hit": "2026-11-27"
  },
- "Digiaccel Learning": {
-  "first_seen": "2026-11-19",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Strategy Lead"
-  ],
-  "last_hit": "2026-11-19"
- },
  "Doceree": {
   "first_seen": "2026-11-26",
   "hits": 2,
@@ -802,7 +818,7 @@
  },
  "EbizON": {
   "first_seen": "2026-11-18",
-  "hits": 19,
+  "hits": 20,
   "band": "unknown",
   "titles": [
    "Business Development Associate ll Noida"
@@ -899,15 +915,6 @@
   ],
   "last_hit": "2026-11-29"
  },
- "Exploring Infinities Edtech": {
-  "first_seen": "2026-11-19",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Growth Analyst - Product"
-  ],
-  "last_hit": "2026-11-19"
- },
  "FIELDWRIGHT PARTNERS": {
   "first_seen": "2026-11-23",
   "hits": 1,
@@ -935,14 +942,20 @@
   ],
   "last_hit": "2026-11-27"
  },
- "Fast&Up India": {
-  "first_seen": "2026-11-05",
-  "hits": 3,
+ "Fastned": {
+  "first_seen": "2026-12-02",
+  "hits": 0,
   "band": "unknown",
   "titles": [
-   "Growth Product Manager - Beverages"
+   "Business Development Manager UK"
   ],
-  "last_hit": "2026-11-19"
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "recruitee",
+   "tenant": "fastned",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "FatakSecure": {
   "first_seen": "2026-11-21",
@@ -988,6 +1001,23 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-11-23"
+ },
+ "Fireworks": {
+  "first_seen": "2026-12-02",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Partnerships Lead",
+   "AI Deployment Strategist (EMEA)",
+   "Business Development Representative (BDR), EMEA "
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "ashby",
+   "tenant": "fireworks",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Firstprinciple Appsforbharat": {
   "first_seen": "2026-11-30",
@@ -1196,15 +1226,6 @@
   ],
   "last_hit": "2026-12-01"
  },
- "HEVO TECHNOLOGIES INDIA PRIVATE LIMITED": {
-  "first_seen": "2026-11-17",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Strategy & Operations - Founder's Office"
-  ],
-  "last_hit": "2026-11-19"
- },
  "HMD Global": {
   "first_seen": "2026-11-24",
   "hits": 1,
@@ -1331,15 +1352,6 @@
   ],
   "last_hit": "2026-11-29"
  },
- "Inc42 Media": {
-  "first_seen": "2026-11-19",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Correspondent- AI"
-  ],
-  "last_hit": "2026-11-19"
- },
  "Indegene": {
   "first_seen": "2026-10-30",
   "hits": 5,
@@ -1387,7 +1399,7 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 24,
+  "hits": 25,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
@@ -1484,6 +1496,21 @@
    "Product Manager"
   ],
   "last_hit": "2026-11-21"
+ },
+ "Jagex Limited": {
+  "first_seen": "2026-12-02",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Strategy Manager"
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "workable",
+   "tenant": "jagex-limited",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Jaipur Rugs": {
   "first_seen": "2026-11-17",
@@ -1702,6 +1729,16 @@
   ],
   "last_hit": "2026-11-24"
  },
+ "M&G": {
+  "first_seen": "2026-12-02",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Category Manager - Enterprise Infrastructure",
+   "Category Manager - Marketing & Customer Comms"
+  ],
+  "last_hit": "2026-12-02"
+ },
  "M.E CONSULTING®": {
   "first_seen": "2026-11-26",
   "hits": 1,
@@ -1900,15 +1937,6 @@
   ],
   "last_hit": "2026-11-24"
  },
- "Mingrow™": {
-  "first_seen": "2026-11-12",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "office Business Development Executive"
-  ],
-  "last_hit": "2026-11-19"
- },
  "MobiKwik": {
   "first_seen": "2026-11-25",
   "hits": 1,
@@ -2091,7 +2119,7 @@
  },
  "NoBrokerHood": {
   "first_seen": "2026-12-02",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Regional Manager - Brand Partnerships"
@@ -2296,16 +2324,6 @@
   ],
   "last_hit": "2026-11-20"
  },
- "Prequate Advisory": {
-  "first_seen": "2026-11-19",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Associate - GET Consulting",
-   "Associate - Growth, Efficiency, Transactions"
-  ],
-  "last_hit": "2026-11-19"
- },
  "Priceline": {
   "first_seen": "2026-11-12",
   "hits": 7,
@@ -2359,6 +2377,25 @@
    "New Business Development Manager"
   ],
   "last_hit": "2026-11-23"
+ },
+ "QADInc": {
+  "first_seen": "2026-12-02",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Support AI Operations Manager",
+   "Sr. Product Manager",
+   "Sr. Product Manager"
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "QADInc",
+   "harvested": true,
+   "company_id": "QADInc",
+   "country": "in"
+  },
+  "via": "ats-dork"
  },
  "QUYNT": {
   "first_seen": "2026-12-02",
@@ -2504,6 +2541,23 @@
   ],
   "last_hit": "2026-11-27"
  },
+ "SAP Fioneer": {
+  "first_seen": "2026-12-02",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Business Module Expert - Banking Functional Consultant-Bangalore, India",
+   "Business Module Expert- Banking Technical Consultant- Bangalore, India",
+   "Engagement Lead - Core Banking & Payments Transformation"
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "workable",
+   "tenant": "fioneer",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "SARATHY GROUP": {
   "first_seen": "2026-11-30",
   "hits": 1,
@@ -2548,6 +2602,23 @@
    "Product Manager"
   ],
   "last_hit": "2026-11-28"
+ },
+ "Salesdemo": {
+  "first_seen": "2026-12-02",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Presales Solutioning Consultant",
+   "Business Development Executive",
+   "Business Development Executive"
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "keka",
+   "tenant": "salesdemo",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Samarthya Financial Services Pvt Ltd": {
   "first_seen": "2026-11-27",
@@ -2611,6 +2682,25 @@
    "Manager, Strategic Projects – Executive Office"
   ],
   "last_hit": "2026-11-26"
+ },
+ "ServiceNow": {
+  "first_seen": "2026-12-02",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Sr Staff Inbound Product Manager",
+   "Sr. Advisory Solution Consultant - CRM & Industry Workflows (BFSI)",
+   "Advisory Specialist Solutions Consultant"
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "ServiceNow",
+   "harvested": true,
+   "company_id": "ServiceNow",
+   "country": "in"
+  },
+  "via": "ats-dork"
  },
  "Shopee": {
   "first_seen": "2026-11-18",
@@ -2722,7 +2812,7 @@
  },
  "SquadStack": {
   "first_seen": "2026-11-30",
-  "hits": 7,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "AI Agent Product Manager"
@@ -2783,6 +2873,23 @@
   ],
   "last_hit": "2026-12-02"
  },
+ "Systemiq": {
+  "first_seen": "2026-12-02",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Strategy Associate ",
+   "Strategy Associate- Interim",
+   "Strategy & Programme Lead- India"
+  ],
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "systemiq",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "TAAS Partners": {
   "first_seen": "2026-10-11",
   "hits": 6,
@@ -2800,6 +2907,15 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-11-28"
+ },
+ "TE Connectivity": {
+  "first_seen": "2026-12-02",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "PROGRAM MANAGER IV"
+  ],
+  "last_hit": "2026-12-02"
  },
  "TELUS Digital": {
   "first_seen": "2026-11-28",
@@ -2937,14 +3053,22 @@
   ],
   "last_hit": "2026-12-01"
  },
- "The Force CT GmbH": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
+ "The Economist Group": {
+  "first_seen": "2026-12-02",
+  "hits": 2,
   "band": "unknown",
   "titles": [
-   "BUSINESS DEVELOPMENT MANAGER (M/F/X) – Mumbai/hybrid"
+   "Business Development Manager – Academic & Government",
+   "Creative Strategy Manager, Events",
+   "Strategic Partnerships Manager - B2B2C Subscriptions"
   ],
-  "last_hit": "2026-11-20"
+  "last_hit": "2026-12-02",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "theeconomistgroup",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "The GetEvents": {
   "first_seen": "2026-11-29",
@@ -2990,15 +3114,6 @@
    "Business Development Executive"
   ],
   "last_hit": "2026-12-01"
- },
- "Thrivus Partners": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager – Online Business"
-  ],
-  "last_hit": "2026-11-20"
  },
  "TikTok": {
   "first_seen": "2026-11-15",
@@ -3129,7 +3244,7 @@
  },
  "USHRAMEDGE TECHNOLOGIES PRIVATE LIMITED": {
   "first_seen": "2026-10-26",
-  "hits": 35,
+  "hits": 36,
   "band": "unknown",
   "titles": [
    "Manager - Business Development/Sales",
@@ -3228,15 +3343,6 @@
   ],
   "last_hit": "2026-11-29"
  },
- "Vector Consulting": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Consultant"
-  ],
-  "last_hit": "2026-11-20"
- },
  "Vedantu": {
   "first_seen": "2026-11-10",
   "hits": 8,
@@ -3254,15 +3360,6 @@
    "Key Account Manager - Enterprise Product"
   ],
   "last_hit": "2026-11-28"
- },
- "VerifyAll": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Sales And Business Development Executive"
-  ],
-  "last_hit": "2026-11-20"
  },
  "Virya Autonomous Technologies": {
   "first_seen": "2026-11-21",
@@ -3282,15 +3379,6 @@
    "Program Manager – OPD Operations"
   ],
   "last_hit": "2026-12-02"
- },
- "VuduCom": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Chief of Staff - Founder's Office"
-  ],
-  "last_hit": "2026-11-20"
  },
  "WINGS PHARMACEUTICALS PRIVATE LIMITED": {
   "first_seen": "2026-11-25",
