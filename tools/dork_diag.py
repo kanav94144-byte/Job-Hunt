@@ -1,20 +1,23 @@
-"""One-off: which search backends / query shapes return results from GitHub's servers?"""
-import time
-from ddgs import DDGS
+"""One-off: run the real discovery code from GitHub's servers, then read what it found."""
+import json, sys
+from pathlib import Path
+import yaml
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from scraper import dorks, sources as src
+from scraper.core import in_scope_location
 
-QUERIES = {
-    "simple": 'site:jobs.lever.co strategy manager bangalore',
-    "one_role_one_city": 'site:jobs.lever.co "Strategy Manager" "Bangalore"',
-    "short_or": 'site:jobs.lever.co ("Strategy Manager" OR "Chief of Staff") ("Bangalore" OR "Bengaluru")',
-    "full": 'site:jobs.lever.co ("Strategy Manager" OR "Corporate Strategy" OR "Strategy & Operations" OR "Strategy Associate" OR "Business Strategy") ("Bangalore" OR "Bengaluru")',
-}
-for backend in ["auto", "duckduckgo", "bing", "brave", "google", "yahoo", "mojeek", "yandex"]:
-    for name, q in QUERIES.items():
-        for tl in (None, "w"):
-            try:
-                r = DDGS().text(q, region="in-en", timelimit=tl, max_results=20, backend=backend)
-                urls = [x.get("href", "") for x in r]
-                print(f"{backend:10} {name:18} tl={tl or '-':2} -> {len(r):2} results; ats={sum('lever.co' in u for u in urls)}", flush=True)
-            except Exception as e:
-                print(f"{backend:10} {name:18} tl={tl or '-':2} -> ERR {type(e).__name__}: {str(e)[:110]}", flush=True)
-            time.sleep(2)
+root = Path(__file__).resolve().parent.parent
+cfg = yaml.safe_load((root / "config/companies.yml").read_text())["ats_dorks"]
+profile = yaml.safe_load((root / "config/profile.yml").read_text())
+cfg["max_queries_per_run"] = 24
+new, state, h = dorks.discover(cfg, {}, set(), [], src.days_ago(0))
+print("HEALTH", json.dumps({k: v for k, v in h.items() if k != "added"}), flush=True)
+print("NEW", len(new), flush=True)
+for c in new[:40]:
+    ats = c["ats"]
+    try:
+        jobs = src.ATS[ats["type"]][0](ats)
+        india = [j for j in jobs if in_scope_location(j.location, profile)]
+        print(f"CO {c['name']} ({ats['type']}:{ats['tenant']}) hits={c['hits']} roles={len(jobs)} india={len(india)} e.g. {[j.title for j in india[:3]]}", flush=True)
+    except Exception as e:
+        print(f"CO {c['name']} ({ats['type']}:{ats['tenant']}) READ FAILED {type(e).__name__}: {str(e)[:80]}", flush=True)

@@ -186,7 +186,7 @@ def test_dork_discover_filters_and_state():
         return hits
 
     new, state, h = dorks.discover(cfg, {}, {"lever:beta"}, ["Gamma"], "2026-12-02", provider=provider, sleep=lambda *a: None)
-    assert len(calls) == 2 and calls[0][1] == "w" and state["cursor"] == 2
+    assert len(calls) == 2 and calls[0][1] == (DORK_CFG.get("timelimit") or None) and state["cursor"] == 2
     names = [c["name"] for c in new]
     assert names == ["Alpha", "Delta"], names                  # most-hit first; beta known by key, gamma known by name; cap = 2
     assert h["skipped_known"] == 2 and h["tenants_found"] == 4 and h["queries_run"] == 2
@@ -493,10 +493,10 @@ def test_end_to_end():
         assert "Talent Hunt Recruiters" not in auto and not any("hunt" in n.lower() for n in auto)
         assert "Chargebee" not in auto                                   # already a seed company
         dh = health["ats_dorks"]
-        assert dh["queries_run"] == 12 and dh["tenants_found"] == 3 and dh["skipped_known"] == 1, dh
+        assert dh["queries_run"] == DORK_CFG["max_queries_per_run"] and dh["tenants_found"] == 3 and dh["skipped_known"] == 1, dh
         assert any("Pinecone Labs" in a for a in dh["added"]), dh
         state = data("dork_state.json")
-        assert state["cursor"] == 12 and "lever:pineconelabs" in state["seen"], state
+        assert state["cursor"] == DORK_CFG["max_queries_per_run"] and "lever:pineconelabs" in state["seen"], state
 
         # a dork-found company that never yields a good role is dropped after its probation
         auto["Ghost Co"] = {"first_seen": src.days_ago(30), "hits": 0, "band": "unknown", "titles": [], "last_hit": src.days_ago(30),
@@ -506,7 +506,7 @@ def test_end_to_end():
         # ---- second run the same day: watchlist portals are read; known roles are not re-fetched
         calls2 = run_scan(root)
         assert "Ghost Co" not in data("companies_auto.json") and "Pinecone Labs" in data("companies_auto.json")
-        assert data("dork_state.json")["cursor"] == 24
+        assert data("dork_state.json")["cursor"] == 2 * DORK_CFG["max_queries_per_run"]
         jobs2 = {(j["company"], j["title"]): j for j in data("jobs.json")["jobs"]}
         health2 = data("health.json")
         assert ("lever", "rocketcommerce") in calls2["portal"] and ("lever", "nimbussaas") in calls2["portal"]
