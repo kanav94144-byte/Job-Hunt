@@ -331,6 +331,11 @@ ats_dorks:
   # A new company is added to the watchlist only if its own board has a role in scope whose title matches this (and passes the
   # normal title filter, which already removes engineering titles). Deliberately narrower than the scan's general title list:
   # no "AI", "product manager", "B2B", "key account" or "consultant", which let in SaaS / IT companies.
+  # ...and is not one of these (sales, recruiting, technical and support titles that happen to contain a matching word):
+  vet_exclude_pattern: >-
+    account (executive|manager|director)|sales|\bsdr\b|\bbdr\b|business development (executive|representative)|recruit|talent|
+    engineer|developer|architect|designer|devops|data (scientist|engineer)|solutions?|presales|pre-sales|customer (success|support)|
+    support|technical|assistant|intern\b
   vet_title_pattern: >-
     strateg|founder|chief of staff|generalist|business (manager|operations|head|excellence|analyst)|special projects|initiatives|
     growth|retention|lifecycle|loyalty|category|brand manager|city (manager|head|lead|launch)|cluster|expansion|new market|

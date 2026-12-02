@@ -39,7 +39,7 @@ LOCATION_FILTERED_ATS = {"greenhouse", "lever", "ashby", "workable", "recruitee"
 # names that are recruiters / placeholders, never worth adding to the auto-watchlist
 NOT_A_COMPANY = re.compile(r"recruit|staffing|placement|manpower|consultan(?:cy|ts)\b|\bhr\b|talent|hiring|\bjobs?\b|"
                            r"headhunt|search\b|confidential|^mnc$|independent|stealth|^company$|client of|people\b|"
-                           r"careers?\b|jobgether|executive search|outsourc", re.I)
+                           r"careers?\b|jobgether|executive search|outsourc|^weekday|instahyre|cutshort|wellfound|hirist|toptal|crossover", re.I)
 
 
 def load(path, default):
@@ -172,6 +172,8 @@ def main():
 
         vet_rx = re.compile(re.sub(r"\s*\|\s*", "|", (dork_cfg.get("vet_title_pattern") or "").strip()) or ev.strong_title.pattern, re.I)
 
+        vet_ex = re.compile(re.sub(r"\s*\|\s*", "|", (dork_cfg.get("vet_exclude_pattern") or "").strip()) or r"(?!)", re.I)
+
         def vet(c):
             try:
                 js = src.ATS[c["ats"]["type"]][0](c["ats"])
@@ -179,7 +181,7 @@ def main():
                 return c, None
             if c["ats"]["type"] in LOCATION_FILTERED_ATS:
                 js = [j for j in js if in_scope_location(j.location, profile)]
-            return c, [j.title for j in js if ev.title_ok(j.title) and vet_rx.search(j.title or "")]
+            return c, [j.title for j in js if ev.title_ok(j.title) and vet_rx.search(j.title or "") and not vet_ex.search(j.title or "")]
 
         with ThreadPoolExecutor(max_workers=profile.get("portal_workers", 8)) as pool:
             vetted = list(pool.map(vet, new_cos))
