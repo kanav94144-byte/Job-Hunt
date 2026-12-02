@@ -141,7 +141,8 @@ def test_dork_queries():
     n = len(DORK_CFG["sites"]) * len(DORK_CFG["role_groups"]) * len(DORK_CFG["location_groups"])
     assert len(qs) == n and len(set(qs)) == n
     q = qs[0]
-    assert q.startswith("site:") and '("Strategy Manager" OR ' in q and '("Bangalore" OR "Bengaluru")' in q, q
+    first_role = DORK_CFG["role_groups"][0]
+    assert q.startswith("site:") and '("%s" OR "%s")' % tuple(first_role[:2]) in q and '("Bangalore" OR "Bengaluru")' in q, q
     assert "\u201c" not in "".join(qs) and "\u201d" not in "".join(qs)       # straight quotes only
     # neighbouring queries differ in site, so any slice covers several ATSs
     assert len({x.split()[0] for x in qs[:len(DORK_CFG["sites"])]}) == len(DORK_CFG["sites"])
