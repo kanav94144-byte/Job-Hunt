@@ -17,15 +17,17 @@ from scraper.core import Evaluator
 from scraper.run import LOCATION_FILTERED_ATS
 import re
 ev = Evaluator(profile)
+from scraper.run import NOT_A_COMPANY
+vet_ex = re.compile(re.sub(r'\s*\|\s*', '|', cfg['vet_exclude_pattern'].strip()), re.I)
 vet_rx = re.compile(re.sub(r'\s*\|\s*', '|', cfg['vet_title_pattern'].strip()), re.I)
 kept = 0
-for c in new:
+for c in [c for c in new if not NOT_A_COMPANY.search(c['name'])]:
     ats = c["ats"]
     try:
         js = src.ATS[ats["type"]][0](ats)
         if ats["type"] in LOCATION_FILTERED_ATS:
             js = [j for j in js if in_scope_location(j.location, profile)]
-        good = [j.title for j in js if ev.title_ok(j.title) and vet_rx.search(j.title or "")]
+        good = [j.title for j in js if ev.title_ok(j.title) and vet_rx.search(j.title or "") and not vet_ex.search(j.title or "")]
     except Exception as e:
         print(f"CO {c['name']} UNREADABLE {type(e).__name__}", flush=True); continue
     kept += bool(good)
