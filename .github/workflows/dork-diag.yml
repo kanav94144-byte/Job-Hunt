@@ -1,6 +1,7 @@
 name: Dork diagnose
 on:
-  workflow_dispatch:
+  push:
+    branches: [dork-diagnose]
 jobs:
   diag:
     runs-on: ubuntu-latest
