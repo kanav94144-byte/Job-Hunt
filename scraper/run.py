@@ -26,7 +26,7 @@ from pathlib import Path
 
 import yaml
 
-from . import sources as src
+from . import dorks, sources as src
 from .core import (Evaluator, Job, SOURCE_RANK, collapse, dedupe_key, in_scope_location, merge_locations, norm,
                    norm_company, today)
 
@@ -109,8 +109,11 @@ def build_universe(cfg: dict, seeds: list[dict], auto: dict) -> list[dict]:
     for name, rec in auto.items():
         if norm(name) in names:
             continue
-        universe.append({"name": name, "aliases": [name], "group": "watchlist", "band": rec.get("band", "unknown"),
-                         "_kind": "auto", "probe_global": False})
+        entry = {"name": name, "aliases": [name], "group": "watchlist", "band": rec.get("band", "unknown"),
+                 "_kind": "auto", "probe_global": False}
+        if rec.get("ats"):                       # portal already known (found by the ATS dork search)
+            entry["ats"] = rec["ats"]
+        universe.append(entry)
         names.add(norm(name))
     return universe
 
@@ -149,6 +152,27 @@ def main():
         else:
             h["ok"] += 1
             h["jobs"] += n or 0
+
+    # ---------------------------------------------------------------- 0) find new companies on the ATS sites (Boolean dorks)
+    dork_cfg = cfg.get("ats_dorks") or {}
+    dork_state = load(DATA / "dork_state.json", {})
+    if dork_cfg.get("enabled") and not args.no_discovery and not args.only:
+        known = build_universe(cfg, seeds, auto)
+        known_keys = {dorks.tenant_key(c["ats"]) for c in known if (c.get("ats") or {}).get("tenant")}
+        known_keys |= {dorks.tenant_key(p) for p in portals_cache.values() if p.get("type") and p.get("tenant")}
+        known_names = [n for c in known for n in [c["name"], *(c.get("aliases") or [])]]
+        try:
+            new_cos, dork_state, dh = dorks.discover(dork_cfg, dork_state, known_keys, known_names, t)
+        except Exception as e:                      # never let discovery stop the scan
+            new_cos, dh = [], {"errors": [f"{type(e).__name__}: {e}"]}
+        for c in new_cos:
+            if c["name"] in auto or len(norm(c["name"])) < 3 or NOT_A_COMPANY.search(c["name"]):
+                continue
+            auto[c["name"]] = {"first_seen": t, "hits": 0, "band": "unknown", "titles": c["titles"][-3:], "last_hit": t,
+                               "ats": c["ats"], "via": "ats-dork"}
+        health["ats_dorks"] = dh
+        print(f"ats dorks: {dh.get('queries_run', 0)}/{dh.get('queries_total', 0)} queries, "
+              f"{dh.get('tenants_found', 0)} portals seen, {len(dh.get('added', []))} new companies", flush=True)
 
     universe = build_universe(cfg, seeds, auto)
     only = {norm(x) for x in args.only.split(",") if x.strip()}
@@ -474,6 +498,11 @@ def main():
                 portals_cache[name] = dict(harvested[name], checked=t)
         expire = src.days_ago(wl.get("expire_days", 45))
         auto = {n: r for n, r in auto.items() if (r.get("last_hit") or "") >= expire}
+        # a company found by the ATS dork search must produce a good role within a few days, or it is dropped
+        # (dork_state.json remembers it, so it is not re-added straight away)
+        probation = src.days_ago((dork_cfg or {}).get("probation_days", 10))
+        auto = {n: r for n, r in auto.items()
+                if not (r.get("via") == "ats-dork" and r.get("hits", 0) == 0 and (r.get("first_seen") or "") < probation)}
         cap = wl.get("max_companies", 400)
         if len(auto) > cap:
             auto = dict(sorted(auto.items(), key=lambda kv: (kv[1].get("last_hit", ""), kv[1].get("hits", 0)), reverse=True)[:cap])
@@ -546,6 +575,7 @@ def main():
     (DATA / "blocked_portals.json").write_text(json.dumps(dict(sorted(blocked.items())), indent=1, ensure_ascii=False))
     (DATA / "portals.json").write_text(json.dumps(dict(sorted(portals_cache.items())), indent=1))
     (DATA / "companies_auto.json").write_text(json.dumps(dict(sorted(auto.items())), indent=1, ensure_ascii=False))
+    (DATA / "dork_state.json").write_text(json.dumps(dork_state, indent=0))
     (DATA / "rejected.json").write_text(json.dumps(rejected, indent=0))
     (DATA / "seen.json").write_text(json.dumps(seen, indent=0))
     (DATA / "health.json").write_text(json.dumps(health, indent=1))
@@ -565,6 +595,13 @@ def write_summary(payload, health=None):
         w = health.get("watchlist", {})
         lines += ["", f"Auto-watchlist: {w.get('size', 0)} companies ({w.get('with_portal', 0)} with a readable portal)"
                   + (f" · added: {', '.join(w.get('added_this_run', [])[:15])}" if w.get("added_this_run") else ""), ""]
+    dk = health.get("ats_dorks")
+    if dk:
+        lines += [f"ATS search ({dk.get('provider', '?')}): {dk.get('queries_run', 0)}/{dk.get('queries_total', 0)} queries run "
+                  f"({dk.get('queries_failed', 0)} failed), {dk.get('tenants_found', 0)} portals seen, "
+                  f"{len(dk.get('added', []))} new companies"
+                  + (f" · {', '.join(dk['added'][:10])}" if dk.get("added") else "")
+                  + (" · STOPPED EARLY (search engine limiting us)" if dk.get("stopped_early") else ""), ""]
     for tier in "ABC":
         rows = [d for d in new if d["tier"] == tier]
         if not rows:

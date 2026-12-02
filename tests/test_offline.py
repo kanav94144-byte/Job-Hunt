@@ -14,7 +14,7 @@ import yaml
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
-from scraper import run, sources as src          # noqa: E402
+from scraper import dorks, run, sources as src   # noqa: E402
 from scraper.core import Evaluator, Job, in_scope_location   # noqa: E402
 
 PROFILE = yaml.safe_load((REPO / "config/profile.yml").read_text())
@@ -130,6 +130,104 @@ class Resp:
     def raise_for_status(self):
         if self.status_code >= 400:
             raise RuntimeError(f"HTTP {self.status_code}")
+
+
+# ------------------------------------------------------------------ ATS dork discovery (scraper/dorks.py)
+DORK_CFG = yaml.safe_load((REPO / "config/companies.yml").read_text())["ats_dorks"]
+
+
+def test_dork_queries():
+    qs = dorks.build_queries(DORK_CFG)
+    n = len(DORK_CFG["sites"]) * len(DORK_CFG["role_groups"]) * len(DORK_CFG["location_groups"])
+    assert len(qs) == n and len(set(qs)) == n
+    q = qs[0]
+    assert q.startswith("site:") and '("Strategy Manager" OR ' in q and '("Bangalore" OR "Bengaluru")' in q, q
+    assert "\u201c" not in "".join(qs) and "\u201d" not in "".join(qs)       # straight quotes only
+    # neighbouring queries differ in site, so any slice covers several ATSs
+    assert len({x.split()[0] for x in qs[:len(DORK_CFG["sites"])]}) == len(DORK_CFG["sites"])
+
+
+def test_dork_rotation_covers_everything():
+    qs = [f"q{i}" for i in range(10)]
+    seen, cur = [], 0
+    for _ in range(4):
+        got, cur = dorks.pick_slice(qs, cur, 3)
+        seen += got
+    assert set(seen) == set(qs) and cur == 2, (seen, cur)          # 12 picks over 10 queries: wraps, nothing skipped
+    assert dorks.pick_slice([], 5, 3) == ([], 5)
+
+
+def test_dork_tenants_and_names():
+    hits = [{"url": "https://jobs.lever.co/pinecone-labs/abc-123", "title": "Pinecone Labs - Strategy Manager"},
+            {"url": "https://jobs.lever.co/pinecone-labs/def-456", "title": "Pinecone Labs - Chief of Staff"},
+            {"url": "https://boards.greenhouse.io/novapay/jobs/77", "title": "Job Application for Chief of Staff at NovaPay"},
+            {"url": "https://jobs.ashbyhq.com/Zeta-Labs/xyz", "title": "Growth Manager @ Zeta Labs"},
+            {"url": "https://www.linkedin.com/jobs/view/1", "title": "not an ATS"},
+            {"url": "https://jobs.lever.co/", "title": "Lever landing page"}]
+    found = dorks.extract_tenants(hits)
+    assert set(found) == {"lever:pineconelabs", "greenhouse:novapay", "ashby:zetalabs"}, set(found)
+    assert found["lever:pineconelabs"]["count"] == 2
+    assert dorks.company_from_title("Pinecone Labs - Strategy Manager", "pinecone-labs") == "Pinecone Labs"
+    assert dorks.company_from_title("Job Application for Chief of Staff at NovaPay", "novapay") == "NovaPay"
+    assert dorks.company_from_title("Growth Manager @ Zeta Labs", "Zeta-Labs") == "Zeta Labs"
+    # a title that does not resemble the slug is not trusted; fall back to the slug
+    assert dorks.company_from_title("Some Recruiter - Strategy Manager", "acme") is None
+    assert dorks.prettify_slug("acme-inc") == "Acme Inc"
+
+
+def test_dork_discover_filters_and_state():
+    hits = [{"url": f"https://jobs.lever.co/{t}/1", "title": f"{t.title()} - Strategy Manager"}
+            for t in ("alpha", "beta", "gamma", "delta")] + [{"url": "https://jobs.lever.co/alpha/2", "title": "Alpha - CoS"}]
+    cfg = dict(DORK_CFG, max_queries_per_run=2, max_new_companies_per_run=2, pause_seconds=[0, 0])
+    calls = []
+
+    def provider(q, n, tl):
+        calls.append((q, tl))
+        return hits
+
+    new, state, h = dorks.discover(cfg, {}, {"lever:beta"}, ["Gamma"], "2026-12-02", provider=provider, sleep=lambda *a: None)
+    assert len(calls) == 2 and calls[0][1] == "w" and state["cursor"] == 2
+    names = [c["name"] for c in new]
+    assert names == ["Alpha", "Delta"], names                  # most-hit first; beta known by key, gamma known by name; cap = 2
+    assert h["skipped_known"] == 2 and h["tenants_found"] == 4 and h["queries_run"] == 2
+    # same companies are not re-added for `recheck_days`, but are once that has passed
+    new2, state2, h2 = dorks.discover(cfg, state, set(), [], "2026-12-10", provider=provider, sleep=lambda *a: None)
+    assert "Alpha" not in [c["name"] for c in new2] and h2["skipped_recent"] >= 2, h2
+    new3, _, _ = dorks.discover(cfg, state, set(), [], "2027-03-01", provider=provider, sleep=lambda *a: None)
+    assert "Alpha" in [c["name"] for c in new3]
+
+
+def test_dork_search_failure_is_contained():
+    def boom(q, n, tl):
+        raise dorks.SearchError("429 rate limited")
+
+    cfg = dict(DORK_CFG, pause_seconds=[0, 0], stop_after_failures=3)
+    new, state, h = dorks.discover(cfg, {}, set(), [], "2026-12-02", provider=boom, sleep=lambda *a: None)
+    assert new == [] and h["stopped_early"] and h["queries_failed"] == 3 and "rate limited" in h["errors"][-1]
+    new, _, h = dorks.discover(dict(cfg, provider="nope"), {}, set(), [], "2026-12-02")
+    assert new == [] and "unknown provider" in h["errors"][0]
+
+
+def test_brave_provider_parses_results():
+    class R:
+        status_code = 200
+        text = ""
+        def json(self):
+            return {"web": {"results": [{"url": "https://jobs.lever.co/acme/1", "title": "Acme - PM", "description": "d"}]}}
+
+    seen = {}
+    import os
+    old_get, old_key = dorks.requests.get, os.environ.get("BRAVE_API_KEY")
+    dorks.requests.get = lambda url, **kw: (seen.update(kw), R())[1]
+    try:
+        os.environ["BRAVE_API_KEY"] = "k"
+        rows = dorks.search_brave("site:jobs.lever.co x", 5, "w")
+    finally:
+        dorks.requests.get = old_get
+        os.environ.pop("BRAVE_API_KEY", None) if old_key is None else os.environ.__setitem__("BRAVE_API_KEY", old_key)
+    assert rows == [{"url": "https://jobs.lever.co/acme/1", "title": "Acme - PM", "snippet": "d"}]
+    assert seen["params"]["freshness"] == "pw" and seen["headers"]["X-Subscription-Token"] == "k"
+    assert raises(lambda: dorks.search_brave("q", 5, "w"), "BRAVE_API_KEY")
 
 
 def with_fake_http(responses, fn):
@@ -311,8 +409,20 @@ def fake_sources():
     return patches, ats, calls
 
 
+def fake_dork_search(q, n, timelimit):
+    """Stands in for the search engine: lists portals the way `site:<ats> ...` would."""
+    if "site:jobs.lever.co" in q:
+        return [{"url": "https://jobs.lever.co/pinecone-labs/a1", "title": "Pinecone Labs - Strategy Manager", "snippet": ""},
+                {"url": "https://jobs.lever.co/talenthuntrecruiters/b2", "title": "Talent Hunt Recruiters - Strategy Manager", "snippet": ""}]
+    if "site:boards.greenhouse.io" in q:
+        return [{"url": "https://boards.greenhouse.io/chargebee/jobs/9", "title": "Job Application for GTM at Chargebee", "snippet": ""}]
+    return []
+
+
 def run_scan(root: Path, ats_override: dict | None = None):
     patches, ats, calls = fake_sources()
+    saved_providers = dict(dorks.PROVIDERS)
+    dorks.PROVIDERS["ddgs"] = fake_dork_search
     ats.update(ats_override or {})
     saved = {k: getattr(src, k) for k in patches}
     saved_ats = dict(src.ATS)
@@ -329,6 +439,7 @@ def run_scan(root: Path, ats_override: dict | None = None):
         for k, v in saved.items():
             setattr(src, k, v)
         src.ATS.clear(); src.ATS.update(saved_ats)
+        dorks.PROVIDERS.clear(); dorks.PROVIDERS.update(saved_providers)
         run.ROOT, run.DATA, run.DOCS, run.CONFIG = saved_paths
         sys.argv = saved_argv
     return calls
@@ -341,7 +452,7 @@ def test_end_to_end():
             shutil.copytree(REPO / d, root / d)
         # start from a clean portal cache so probing / negative caching is exercised
         (root / "data/portals.json").write_text("{}")
-        for f in ("companies_auto.json", "rejected.json"):
+        for f in ("companies_auto.json", "rejected.json", "dork_state.json"):
             (root / "data" / f).unlink(missing_ok=True)
         # keep 'seen' non-empty so this is a normal (not first) run
         calls1 = run_scan(root)
@@ -374,8 +485,28 @@ def test_end_to_end():
         assert portals["Nimbus SaaS"]["tenant"] == "nimbussaas"
         assert health["watchlist"]["size"] >= 3 and health["funnel"]["linkedin"]["raw"] >= 2
 
+        # ATS dork discovery: a company only seen in a `site:jobs.lever.co ...` search joins the watchlist with its portal,
+        # whose roles are then read through the API; recruiters and companies already tracked are not added
+        assert auto["Pinecone Labs"]["via"] == "ats-dork" and auto["Pinecone Labs"]["ats"]["tenant"] == "pinecone-labs", auto
+        assert ("lever", "pinecone-labs") in calls1["portal"]
+        assert jobs[("Pinecone Labs", "Business Operations Manager")]["group"] == "watchlist"
+        assert "Talent Hunt Recruiters" not in auto and not any("hunt" in n.lower() for n in auto)
+        assert "Chargebee" not in auto                                   # already a seed company
+        dh = health["ats_dorks"]
+        assert dh["queries_run"] == 12 and dh["tenants_found"] == 3 and dh["skipped_known"] == 1, dh
+        assert any("Pinecone Labs" in a for a in dh["added"]), dh
+        state = data("dork_state.json")
+        assert state["cursor"] == 12 and "lever:pineconelabs" in state["seen"], state
+
+        # a dork-found company that never yields a good role is dropped after its probation
+        auto["Ghost Co"] = {"first_seen": src.days_ago(30), "hits": 0, "band": "unknown", "titles": [], "last_hit": src.days_ago(30),
+                            "ats": {"type": "workable", "tenant": "ghostco"}, "via": "ats-dork"}
+        (root / "data/companies_auto.json").write_text(json.dumps(auto))
+
         # ---- second run the same day: watchlist portals are read; known roles are not re-fetched
         calls2 = run_scan(root)
+        assert "Ghost Co" not in data("companies_auto.json") and "Pinecone Labs" in data("companies_auto.json")
+        assert data("dork_state.json")["cursor"] == 24
         jobs2 = {(j["company"], j["title"]): j for j in data("jobs.json")["jobs"]}
         health2 = data("health.json")
         assert ("lever", "rocketcommerce") in calls2["portal"] and ("lever", "nimbussaas") in calls2["portal"]
