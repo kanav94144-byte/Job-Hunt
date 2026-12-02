@@ -393,6 +393,9 @@ def fake_sources():
 
     def lever(cfg):
         calls["portal"].append(("lever", cfg["tenant"]))
+        if cfg["tenant"] == "norolesco":                 # a company whose board has nothing we go for
+            return [Job(company="", title="Warehouse Associate", location="Mumbai", source="careers portal",
+                        url="https://jobs.lever.co/norolesco/1", posted=TODAY, description=JD)]
         return [Job(company="", title="Business Operations Manager", location="Mumbai", source="careers portal",
                     url=f"https://jobs.lever.co/{cfg['tenant']}/2", posted=src.days_ago(20), description=JD)]
 
@@ -413,6 +416,7 @@ def fake_dork_search(q, n, timelimit):
     """Stands in for the search engine: lists portals the way `site:<ats> ...` would."""
     if "site:jobs.lever.co" in q:
         return [{"url": "https://jobs.lever.co/pinecone-labs/a1", "title": "Pinecone Labs - Strategy Manager", "snippet": ""},
+                {"url": "https://jobs.lever.co/norolesco/c3", "title": "Norolesco - Strategy Manager", "snippet": ""},
                 {"url": "https://jobs.lever.co/talenthuntrecruiters/b2", "title": "Talent Hunt Recruiters - Strategy Manager", "snippet": ""}]
     if "site:boards.greenhouse.io" in q:
         return [{"url": "https://boards.greenhouse.io/chargebee/jobs/9", "title": "Job Application for GTM at Chargebee", "snippet": ""}]
@@ -492,8 +496,9 @@ def test_end_to_end():
         assert jobs[("Pinecone Labs", "Business Operations Manager")]["group"] == "watchlist"
         assert "Talent Hunt Recruiters" not in auto and not any("hunt" in n.lower() for n in auto)
         assert "Chargebee" not in auto                                   # already a seed company
+        assert "Norolesco" not in auto and "Norolesco" in health["ats_dorks"]["vetting"]["no_matching_role"]   # nothing we go for
         dh = health["ats_dorks"]
-        assert dh["queries_run"] == DORK_CFG["max_queries_per_run"] and dh["tenants_found"] == 3 and dh["skipped_known"] == 1, dh
+        assert dh["queries_run"] == DORK_CFG["max_queries_per_run"] and dh["tenants_found"] == 4 and dh["skipped_known"] == 1, dh
         assert any("Pinecone Labs" in a for a in dh["added"]), dh
         state = data("dork_state.json")
         assert state["cursor"] == DORK_CFG["max_queries_per_run"] and "lever:pineconelabs" in state["seen"], state

@@ -302,7 +302,7 @@ ats_dorks:
   pause_seconds: [2.0, 4.0]
   stop_after_failures: 5         # engine is rate-limiting us: stop for this run
   max_new_companies_per_run: 40
-  recheck_days: 60               # a portal already added or dropped is not re-added for this long
+  recheck_days: 30               # a portal already added or checked-and-rejected is not looked at again for this long
   probation_days: 10
   # Only ATS hosts the scan can read. Keep each OR group to 2-3 terms: long groups (5 terms) returned nothing in tests.
   # (Workday, iCIMS, BambooHR, Jobvite are left out: Workday is read slowly one tenant at a time; the others have no connector.)

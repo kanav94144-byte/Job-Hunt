@@ -13,11 +13,19 @@ cfg["max_queries_per_run"] = 24
 new, state, h = dorks.discover(cfg, {}, set(), [], src.days_ago(0))
 print("HEALTH", json.dumps({k: v for k, v in h.items() if k != "added"}), flush=True)
 print("NEW", len(new), flush=True)
-for c in new[:40]:
+from scraper.core import Evaluator
+from scraper.run import LOCATION_FILTERED_ATS
+ev = Evaluator(profile)
+kept = 0
+for c in new:
     ats = c["ats"]
     try:
-        jobs = src.ATS[ats["type"]][0](ats)
-        india = [j for j in jobs if in_scope_location(j.location, profile)]
-        print(f"CO {c['name']} ({ats['type']}:{ats['tenant']}) hits={c['hits']} roles={len(jobs)} india={len(india)} e.g. {[j.title for j in india[:3]]}", flush=True)
+        js = src.ATS[ats["type"]][0](ats)
+        if ats["type"] in LOCATION_FILTERED_ATS:
+            js = [j for j in js if in_scope_location(j.location, profile)]
+        good = [j.title for j in js if ev.title_ok(j.title) and ev.strong_title.search(j.title or "")]
     except Exception as e:
-        print(f"CO {c['name']} ({ats['type']}:{ats['tenant']}) READ FAILED {type(e).__name__}: {str(e)[:80]}", flush=True)
+        print(f"CO {c['name']} UNREADABLE {type(e).__name__}", flush=True); continue
+    kept += bool(good)
+    print(f"CO {'KEEP' if good else 'drop'} {c['name']} ({ats['type']}:{ats['tenant']}) matching={len(good)} e.g. {good[:3]}", flush=True)
+print("KEPT", kept, "of", len(new), flush=True)
