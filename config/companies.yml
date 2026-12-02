@@ -286,6 +286,39 @@ discovery_searches:
     - {term: "strategy manager MBA", location: "Singapore"}
     - {term: "chief of staff", location: "Singapore"}
 
+# ATS discovery by Boolean search (scraper/dorks.py). Searches the ATS sites themselves for your roles + cities, e.g.
+#   site:jobs.lever.co ("Strategy Manager" OR "Chief of Staff") ("Bangalore" OR "Bengaluru")
+# The hits are used to FIND COMPANIES: each new employer joins the auto-watchlist and its whole portal is then read
+# through the ATS's API. A company that produces no good role within `probation_days` is dropped again.
+# Google itself can't be used (its search API is closed to new customers and ends 1 Jan 2027).
+ats_dorks:
+  enabled: true
+  provider: ddgs                 # ddgs = free, no key | brave = needs BRAVE_API_KEY as a repo secret
+  timelimit: w                   # past week (d / w / m / y)
+  results_per_query: 30
+  max_queries_per_run: 12        # a rotating slice, so every query gets its turn over a few days (3 scans a day)
+  pause_seconds: [2.0, 5.0]
+  stop_after_failures: 3         # engine is rate-limiting us: stop for this run
+  max_new_companies_per_run: 40
+  recheck_days: 60               # a portal already added or dropped is not re-added for this long
+  probation_days: 10
+  # Only ATS hosts the scan can read. Straight quotes only if you edit the terms below.
+  # (Workday, iCIMS, BambooHR, Jobvite are left out: Workday is read slowly one tenant at a time; the others have no connector.)
+  sites: [jobs.lever.co, boards.greenhouse.io, job-boards.greenhouse.io, jobs.ashbyhq.com, apply.workable.com,
+          jobs.smartrecruiters.com, recruitee.com, darwinbox.in, keka.com/careers]
+  role_groups:
+    - ["Strategy Manager", "Corporate Strategy", "Strategy & Operations", "Strategy Associate", "Business Strategy"]
+    - ["Founder's Office", "Chief of Staff", "CEO Office"]
+    - ["Growth Manager", "Growth Strategy", "Retention Manager", "Lifecycle Marketing", "Revenue Growth"]
+    - ["Business Operations", "BizOps", "Revenue Operations", "GTM Strategy", "Go-to-Market"]
+    - ["Business Development Manager", "Strategic Partnerships", "Strategic Alliances", "Corporate Development"]
+    - ["Program Manager", "Strategic Initiatives", "Special Projects", "Category Manager", "Brand Manager"]
+  location_groups:                # Chennai left out on purpose (excluded in profile.yml)
+    - ["Bangalore", "Bengaluru"]
+    - ["Gurgaon", "Gurugram", "Delhi", "Noida", "NCR"]
+    - ["Mumbai", "Pune", "Hyderabad"]
+    - ["India", "Remote India", "Remote - India"]
+
 # Hirist (same company as iimjobs, tech-side listings) and Instahyre. Neither gives a job description here, so roles at
 # companies you don't already track are kept only if the search result itself states pay or an MBA.
 hirist_searches:
