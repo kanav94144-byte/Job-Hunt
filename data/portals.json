@@ -1567,6 +1567,10 @@
   "type": null,
   "checked": "2026-10-31"
  },
+ "DEC PROPERTY MANAGEMENT INDIA PVT. LTD": {
+  "type": null,
+  "checked": "2026-12-02"
+ },
  "DEPT\u00ae": {
   "type": null,
   "checked": "2026-11-02"
@@ -4593,8 +4597,12 @@
   "checked": "2026-10-19"
  },
  "Nagarro": {
-  "type": null,
-  "checked": "2026-11-29"
+  "type": "smartrecruiters",
+  "tenant": "Nagarro1",
+  "harvested": true,
+  "company_id": "Nagarro1",
+  "country": "in",
+  "checked": "2026-12-02"
  },
  "NalandaWay Foundation": {
   "type": null,
@@ -7406,6 +7414,10 @@
  "VEGROW": {
   "type": null,
   "checked": "2026-09-30"
+ },
+ "VERONA JUPITER PRIVATE LIMITED": {
+  "type": null,
+  "checked": "2026-12-02"
  },
  "VGreen Technology Solutions (VGreenTEK)": {
   "type": null,

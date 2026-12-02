@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 81,
+   "jobs": 91,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -51,7 +51,7 @@
   "portal:urbancompany:Urban Company": {
    "ok": 1,
    "failed": 0,
-   "jobs": 9,
+   "jobs": 10,
    "errors": []
   },
   "portal:google:Google": {
@@ -61,10 +61,12 @@
    "errors": []
   },
   "portal:workday:Walmart": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 170,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   ]
   },
   "portal:workday:Visa": {
    "ok": 0,
@@ -91,7 +93,7 @@
   "portal:smartrecruiters:PhonePe": {
    "ok": 1,
    "failed": 0,
-   "jobs": 170,
+   "jobs": 173,
    "errors": []
   },
   "portal:darwinbox:boAt": {
@@ -113,7 +115,7 @@
   "portal:makemytrip:MakeMyTrip": {
    "ok": 1,
    "failed": 0,
-   "jobs": 45,
+   "jobs": 46,
    "errors": []
   },
   "portal:keka:SolarSquare": {
@@ -185,7 +187,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workday:PwC India": {
@@ -237,7 +239,7 @@
   "portal:lever:Meesho": {
    "ok": 1,
    "failed": 0,
-   "jobs": 64,
+   "jobs": 63,
    "errors": []
   },
   "portal:darwinbox:Purplle": {
@@ -407,7 +409,7 @@
   "portal:smartrecruiters:Freshworks": {
    "ok": 1,
    "failed": 0,
-   "jobs": 27,
+   "jobs": 22,
    "errors": []
   },
   "portal:workday:BrowserStack": {
@@ -497,7 +499,7 @@
   "portal:greenhouse:Zenoti": {
    "ok": 1,
    "failed": 0,
-   "jobs": 33,
+   "jobs": 34,
    "errors": []
   },
   "portal:lever:Hevo Data": {
@@ -575,7 +577,7 @@
   "portal:keka:Signzy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 13,
+   "jobs": 14,
    "errors": []
   },
   "portal:darwinbox:M2P Fintech": {
@@ -845,7 +847,7 @@
   "portal:smartrecruiters:Bosch": {
    "ok": 1,
    "failed": 0,
-   "jobs": 705,
+   "jobs": 693,
    "errors": []
   },
   "portal:keka:CloudThat": {
@@ -857,7 +859,7 @@
   "portal:smartrecruiters:Colliers": {
    "ok": 1,
    "failed": 0,
-   "jobs": 40,
+   "jobs": 39,
    "errors": []
   },
   "portal:workday:DBS Bank": {
@@ -921,7 +923,7 @@
   "portal:keka:Inc42 Media": {
    "ok": 1,
    "failed": 0,
-   "jobs": 30,
+   "jobs": 28,
    "errors": []
   },
   "portal:workday:Ingram Micro": {
@@ -971,13 +973,13 @@
   "portal:keka:NYU SOFT SOLUTIONS": {
    "ok": 1,
    "failed": 0,
-   "jobs": 8,
+   "jobs": 7,
    "errors": []
   },
   "portal:greenhouse:NiCE": {
    "ok": 1,
    "failed": 0,
-   "jobs": 61,
+   "jobs": 59,
    "errors": []
   },
   "portal:keka:Onsitego": {
@@ -1027,7 +1029,7 @@
   "portal:keka:Scimplify": {
    "ok": 1,
    "failed": 0,
-   "jobs": 109,
+   "jobs": 111,
    "errors": []
   },
   "portal:keka:TechDome": {
@@ -1039,25 +1041,25 @@
   "portal:keka:The/Nudge": {
    "ok": 1,
    "failed": 0,
-   "jobs": 38,
+   "jobs": 36,
    "errors": []
   },
   "portal:keka:The/Nudge Institute": {
    "ok": 1,
    "failed": 0,
-   "jobs": 38,
+   "jobs": 36,
    "errors": []
   },
   "portal:keka:TrueFan": {
    "ok": 1,
    "failed": 0,
-   "jobs": 14,
+   "jobs": 11,
    "errors": []
   },
   "portal:lever:Weekday (YC W21)": {
    "ok": 1,
    "failed": 0,
-   "jobs": 54,
+   "jobs": 52,
    "errors": []
   },
   "portal:workday:ZEISS Group": {
@@ -1071,13 +1073,13 @@
   "portal:darwinbox:ZYDUS LIFESCIENCES LTD": {
    "ok": 1,
    "failed": 0,
-   "jobs": 47,
+   "jobs": 48,
    "errors": []
   },
   "portal:darwinbox:Zydus Group": {
    "ok": 1,
    "failed": 0,
-   "jobs": 47,
+   "jobs": 48,
    "errors": []
   },
   "portal:keka:eloelo": {
@@ -1087,21 +1089,21 @@
    "errors": []
   },
   "linkedin": {
-   "ok": 123,
+   "ok": 124,
    "failed": 0,
-   "jobs": 198,
+   "jobs": 305,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 260,
+   "jobs": 818,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1060,
+   "jobs": 1051,
    "errors": []
   },
   "discovery:google": {
@@ -1113,19 +1115,19 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1160,
+   "jobs": 1476,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 56,
+   "jobs": 76,
    "errors": []
   },
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1409,
+   "jobs": 1410,
    "errors": []
   },
   "naukri (browser)": {
@@ -1136,62 +1138,79 @@
   }
  },
  "descriptions": {
-  "careers portal": 2,
-  "linkedin": 10,
-  "iimjobs": 11
+  "careers portal": 24,
+  "linkedin": 145,
+  "iimjobs": 16
  },
- "linkedin_detail_blocked": true,
+ "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 17,
+  "got_429": 9,
   "stopped_early": true
  },
- "portals_learned_from_links": 0,
+ "portals_learned_from_links": 1,
  "funnel": {
   "careers portal": {
-   "raw": 3846,
-   "after_filters": 531,
-   "kept_new": 13
+   "raw": 3664,
+   "after_filters": 522,
+   "kept_new": 34
   },
   "linkedin": {
-   "raw": 458,
-   "after_filters": 231,
-   "kept_new": 17
+   "raw": 1123,
+   "after_filters": 497,
+   "kept_new": 60
   },
   "indeed": {
-   "raw": 1060,
-   "after_filters": 424,
-   "kept_new": 2
+   "raw": 1051,
+   "after_filters": 410,
+   "kept_new": 3
   },
   "iimjobs": {
-   "raw": 1160,
-   "after_filters": 93,
-   "kept_new": 5
+   "raw": 1476,
+   "after_filters": 135,
+   "kept_new": 7
   },
   "hirist": {
-   "raw": 56,
-   "after_filters": 11
+   "raw": 76,
+   "after_filters": 17
   },
   "instahyre": {
-   "raw": 1409,
-   "after_filters": 466,
+   "raw": 1410,
+   "after_filters": 464,
    "kept_new": 8
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "DEC PROPERTY MANAGEMENT INDIA PVT. LTD",
-   "VERONA JUPITER PRIVATE LIMITED"
+   "Golden Home Access",
+   "Heads Up For Tails",
+   "House of AA",
+   "Tenneco",
+   "Emapta Global",
+   "sparkle\u2605minds",
+   "Mellow Designs",
+   "Ounsh Ventures",
+   "NoBrokerHood",
+   "Socio Impulse",
+   "Visit Health",
+   "Travellers Kitty",
+   "BharatScales",
+   "QUYNT",
+   "Dr. Reddy's Laboratories",
+   "Keppel Technology Solutions",
+   "Cushman Wakefield India Pvt Ltd",
+   "Waferwire Technology Solutions",
+   "Corvi Technologies"
   ],
-  "with_portal": 40
+  "with_portal": 42
  },
  "counts": {
-  "raw": 7989,
-  "after_filters": 1756,
-  "judged": 162,
-  "kept": 45,
-  "duplicates_folded": 24,
-  "on_dashboard": 1137,
+  "raw": 8800,
+  "after_filters": 2045,
+  "judged": 506,
+  "kept": 112,
+  "duplicates_folded": 26,
+  "on_dashboard": 1215,
   "companies_scanned": {
    "curated": 145,
    "seed": 122,
