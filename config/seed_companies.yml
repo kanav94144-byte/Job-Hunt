@@ -147,3 +147,15 @@ companies:
   - {name: Zouk, slugs: [zouk], group: startup, band: d2c}
   - {name: Nua, aliases: ["Nua", "Nua Woman"], slugs: [nuawoman], group: startup, band: d2c}
   - {name: Lahori Zeera, aliases: ["Lahori", "Lahori Zeera", "Archian Foods"], slugs: [lahori, archianfoods], group: startup, band: d2c}
+
+  # ======================= added 2 Dec 2026: D2C / quick-commerce / consumer gaps found by web search =======================
+  - {name: DaMENSCH, aliases: ["DaMENSCH", "Damensch", "Dollar Industries"], slugs: [damensch], group: startup, band: d2c}
+  - {name: Knya, aliases: ["Knya"], slugs: [knya], group: startup, band: d2c}
+  - {name: Clinikally, aliases: ["Clinikally"], slugs: [clinikally], group: startup, band: d2c}
+  - {name: Newme, aliases: ["Newme", "NEWME"], slugs: [newme], group: startup, band: d2c}
+  - {name: Pomoro, aliases: ["Pomoro"], slugs: [pomoro], group: startup, band: d2c}
+  - {name: SleepyCat, aliases: ["SleepyCat", "Sleepycat"], slugs: [sleepycat], group: startup, band: d2c}
+  - {name: Sleepyowl, aliases: ["Sleepyowl", "Sleepyowl Coffee"], slugs: [sleepyowl], group: startup, band: d2c}
+  - {name: FreshToHome, aliases: ["FreshToHome", "Fresh To Home"], slugs: [freshtohome], group: startup, band: funded_startup}
+  - {name: Zippee, aliases: ["Zippee"], slugs: [zippee], group: startup, band: funded_startup}
+  - {name: Slikk, aliases: ["Slikk"], slugs: [slikk], group: startup, band: d2c}
