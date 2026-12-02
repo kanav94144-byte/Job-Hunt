@@ -165,14 +165,36 @@ def main():
             new_cos, dork_state, dh = dorks.discover(dork_cfg, dork_state, known_keys, known_names, t)
         except Exception as e:                      # never let discovery stop the scan
             new_cos, dh = [], {"errors": [f"{type(e).__name__}: {e}"]}
-        for c in new_cos:
-            if c["name"] in auto or len(norm(c["name"])) < 3 or NOT_A_COMPANY.search(c["name"]):
+        # Search engines largely ignore the role / city words, so many hits are companies with nothing for us. Only a company
+        # whose own board lists an in-scope-location role with a title we go for (the "strong title" list) joins the watchlist.
+        new_cos = [c for c in new_cos if c["name"] not in auto and len(norm(c["name"])) >= 3
+                   and not NOT_A_COMPANY.search(c["name"]) and not ev.company_excluded(c["name"])]
+
+        def vet(c):
+            try:
+                js = src.ATS[c["ats"]["type"]][0](c["ats"])
+            except Exception:
+                return c, None
+            if c["ats"]["type"] in LOCATION_FILTERED_ATS:
+                js = [j for j in js if in_scope_location(j.location, profile)]
+            return c, [j.title for j in js if ev.title_ok(j.title) and ev.strong_title.search(j.title or "")]
+
+        with ThreadPoolExecutor(max_workers=profile.get("portal_workers", 8)) as pool:
+            vetted = list(pool.map(vet, new_cos))
+        dh["vetting"] = {"checked": len(vetted), "kept": sum(1 for _, g in vetted if g),
+                         "unreadable": sum(1 for _, g in vetted if g is None),
+                         "no_matching_role": [c["name"] for c, g in vetted if g == []][:40]}
+        dh["added"] = []
+        for c, good in vetted:
+            if not good:
                 continue
-            auto[c["name"]] = {"first_seen": t, "hits": 0, "band": "unknown", "titles": c["titles"][-3:], "last_hit": t,
+            auto[c["name"]] = {"first_seen": t, "hits": 0, "band": "unknown", "titles": good[:3], "last_hit": t,
                                "ats": c["ats"], "via": "ats-dork"}
+            dh["added"].append(f"{c['name']} ({c['ats']['type']}:{c['ats']['tenant']})")
         health["ats_dorks"] = dh
         print(f"ats dorks: {dh.get('queries_run', 0)}/{dh.get('queries_total', 0)} queries, "
-              f"{dh.get('tenants_found', 0)} portals seen, {len(dh.get('added', []))} new companies", flush=True)
+              f"{dh.get('tenants_found', 0)} portals seen, {(dh.get('vetting') or {}).get('checked', 0)} checked, "
+              f"{len(dh.get('added', []))} added", flush=True)
 
     universe = build_universe(cfg, seeds, auto)
     only = {norm(x) for x in args.only.split(",") if x.strip()}
