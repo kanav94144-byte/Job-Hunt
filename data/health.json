@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 88,
+   "jobs": 92,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -39,7 +39,7 @@
   "portal:smartrecruiters:Swiggy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 150,
+   "jobs": 146,
    "errors": []
   },
   "portal:recruitee:Lenskart": {
@@ -67,10 +67,12 @@
    "errors": []
   },
   "portal:workday:Visa": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 86,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+   ]
   },
   "portal:darwinbox:Tata 1mg": {
    "ok": 0,
@@ -89,7 +91,7 @@
   "portal:smartrecruiters:PhonePe": {
    "ok": 1,
    "failed": 0,
-   "jobs": 173,
+   "jobs": 177,
    "errors": []
   },
   "portal:darwinbox:boAt": {
@@ -135,10 +137,12 @@
    "errors": []
   },
   "portal:workday:Mastercard": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 98,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+   ]
   },
   "portal:lever:CRED": {
    "ok": 1,
@@ -189,7 +193,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:amazon:Amazon": {
@@ -203,7 +207,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workday:Adobe": {
@@ -233,7 +237,7 @@
   "portal:lever:Meesho": {
    "ok": 1,
    "failed": 0,
-   "jobs": 63,
+   "jobs": 62,
    "errors": []
   },
   "portal:darwinbox:Purplle": {
@@ -279,7 +283,7 @@
   "portal:smartrecruiters:ixigo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 7,
+   "jobs": 8,
    "errors": []
   },
   "portal:darwinbox:OYO": {
@@ -391,7 +395,7 @@
   "portal:keka:Wishlink": {
    "ok": 1,
    "failed": 0,
-   "jobs": 7,
+   "jobs": 8,
    "errors": []
   },
   "portal:keka:Meolaa": {
@@ -511,7 +515,7 @@
   "portal:ashby:Atlan": {
    "ok": 1,
    "failed": 0,
-   "jobs": 4,
+   "jobs": 5,
    "errors": []
   },
   "portal:keka:Spyne": {
@@ -523,7 +527,7 @@
   "portal:ashby:Sarvam AI": {
    "ok": 1,
    "failed": 0,
-   "jobs": 41,
+   "jobs": 46,
    "errors": []
   },
   "portal:greenhouse:Observe.AI": {
@@ -828,6 +832,12 @@
    "jobs": 99,
    "errors": []
   },
+  "portal:keka:Accops": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 30,
+   "errors": []
+  },
   "portal:darwinbox:Airtel": {
    "ok": 0,
    "failed": 1,
@@ -845,7 +855,7 @@
   "portal:greenhouse:Anaplan": {
    "ok": 1,
    "failed": 0,
-   "jobs": 61,
+   "jobs": 59,
    "errors": []
   },
   "portal:darwinbox:Angel One": {
@@ -856,10 +866,22 @@
     "skipped: careers site refused automated requests on 2026-11-27"
    ]
   },
+  "portal:greenhouse:BGBx Consulting": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 4,
+   "errors": []
+  },
   "portal:smartrecruiters:Bosch": {
    "ok": 1,
    "failed": 0,
-   "jobs": 693,
+   "jobs": 687,
+   "errors": []
+  },
+  "portal:keka:Brandstory": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 17,
    "errors": []
   },
   "portal:keka:CloudThat": {
@@ -871,7 +893,7 @@
   "portal:smartrecruiters:Colliers": {
    "ok": 1,
    "failed": 0,
-   "jobs": 39,
+   "jobs": 42,
    "errors": []
   },
   "portal:workday:DBS Bank": {
@@ -893,13 +915,13 @@
   "portal:keka:Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
    "ok": 1,
    "failed": 0,
-   "jobs": 10,
+   "jobs": 13,
    "errors": []
   },
   "portal:smartrecruiters:Dr. Reddy's Laboratories": {
    "ok": 1,
    "failed": 0,
-   "jobs": 55,
+   "jobs": 57,
    "errors": []
   },
   "portal:keka:E2M Solutions": {
@@ -908,10 +930,22 @@
    "jobs": 30,
    "errors": []
   },
+  "portal:greenhouse:EBANX": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 13,
+   "errors": []
+  },
   "portal:keka:Etrade Marketing": {
    "ok": 1,
    "failed": 0,
    "jobs": 19,
+   "errors": []
+  },
+  "portal:keka:Fairdealmarket": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 26,
    "errors": []
   },
   "portal:recruitee:Fastned": {
@@ -941,6 +975,12 @@
    "errors": [
     "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
+  },
+  "portal:ashby:Harvey": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 39,
+   "errors": []
   },
   "portal:workday:Huron Consulting Group": {
    "ok": 0,
@@ -972,6 +1012,12 @@
    "jobs": 4,
    "errors": []
   },
+  "portal:workable:Lokal App": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 77,
+   "errors": []
+  },
   "portal:darwinbox:Masters Union": {
    "ok": 0,
    "failed": 1,
@@ -983,7 +1029,7 @@
   "portal:keka:Material Depot": {
    "ok": 1,
    "failed": 0,
-   "jobs": 23,
+   "jobs": 22,
    "errors": []
   },
   "portal:keka:Mellow Designs": {
@@ -1009,13 +1055,13 @@
   "portal:smartrecruiters:Nagarro": {
    "ok": 1,
    "failed": 0,
-   "jobs": 195,
+   "jobs": 198,
    "errors": []
   },
   "portal:greenhouse:NiCE": {
    "ok": 1,
    "failed": 0,
-   "jobs": 58,
+   "jobs": 57,
    "errors": []
   },
   "portal:keka:Onsitego": {
@@ -1074,22 +1120,34 @@
    "jobs": 27,
    "errors": []
   },
+  "portal:smartrecruiters:SAPITBusinessSysteme": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 54,
+   "errors": []
+  },
   "portal:keka:Salesdemo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 169,
+   "jobs": 170,
    "errors": []
   },
   "portal:keka:Scimplify": {
    "ok": 1,
    "failed": 0,
-   "jobs": 111,
+   "jobs": 112,
    "errors": []
   },
   "portal:smartrecruiters:ServiceNow": {
    "ok": 1,
    "failed": 0,
    "jobs": 76,
+   "errors": []
+  },
+  "portal:greenhouse:Smartsheet": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 34,
    "errors": []
   },
   "portal:greenhouse:Systemiq": {
@@ -1101,7 +1159,7 @@
   "portal:keka:TechDome": {
    "ok": 1,
    "failed": 0,
-   "jobs": 32,
+   "jobs": 38,
    "errors": []
   },
   "portal:greenhouse:The Economist Group": {
@@ -1113,13 +1171,13 @@
   "portal:keka:The/Nudge": {
    "ok": 1,
    "failed": 0,
-   "jobs": 36,
+   "jobs": 34,
    "errors": []
   },
   "portal:keka:The/Nudge Institute": {
    "ok": 1,
    "failed": 0,
-   "jobs": 36,
+   "jobs": 34,
    "errors": []
   },
   "portal:keka:Toprankers": {
@@ -1131,13 +1189,19 @@
   "portal:keka:TrueFan": {
    "ok": 1,
    "failed": 0,
-   "jobs": 11,
+   "jobs": 12,
+   "errors": []
+  },
+  "portal:greenhouse:Truecaller": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 13,
    "errors": []
   },
   "portal:lever:Weekday (YC W21)": {
    "ok": 1,
    "failed": 0,
-   "jobs": 58,
+   "jobs": 56,
    "errors": []
   },
   "portal:workday:ZEISS Group": {
@@ -1166,76 +1230,106 @@
    "jobs": 41,
    "errors": []
   },
-  "portal:ashby:Harvey": {
+  "portal:workable:Capula Investment Management Ltd": {
    "ok": 1,
    "failed": 0,
-   "jobs": 39,
+   "jobs": 10,
    "errors": []
   },
-  "portal:smartrecruiters:SAPITBusinessSysteme": {
+  "portal:workable:Leucine": {
    "ok": 1,
    "failed": 0,
-   "jobs": 55,
+   "jobs": 9,
    "errors": []
   },
-  "portal:workable:Lokal App": {
+  "portal:recruitee:TransPerfect": {
    "ok": 1,
    "failed": 0,
-   "jobs": 77,
+   "jobs": 111,
    "errors": []
   },
-  "portal:keka:Fairdealmarket": {
+  "portal:recruitee:Framestore": {
    "ok": 1,
    "failed": 0,
-   "jobs": 25,
+   "jobs": 12,
    "errors": []
   },
-  "portal:keka:Brandstory": {
+  "portal:lever:Gohighlevel": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 67,
+   "errors": []
+  },
+  "portal:lever:AHEAD": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 53,
+   "errors": []
+  },
+  "portal:lever:Drivetrain": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 24,
+   "errors": []
+  },
+  "portal:greenhouse:Deliveroo": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 161,
+   "errors": []
+  },
+  "portal:greenhouse:G-P": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 14,
+   "errors": []
+  },
+  "portal:greenhouse:Grafana Labs": {
    "ok": 1,
    "failed": 0,
    "jobs": 17,
    "errors": []
   },
-  "portal:greenhouse:Smartsheet": {
+  "portal:ashby:Qlub": {
    "ok": 1,
    "failed": 0,
-   "jobs": 32,
+   "jobs": 11,
    "errors": []
   },
-  "portal:greenhouse:BGBx Consulting": {
+  "portal:keka:TVS NEXT": {
    "ok": 1,
    "failed": 0,
-   "jobs": 4,
+   "jobs": 39,
    "errors": []
   },
-  "portal:keka:Accops": {
+  "portal:ashby:Cynlr": {
    "ok": 1,
    "failed": 0,
-   "jobs": 30,
+   "jobs": 35,
    "errors": []
   },
-  "portal:greenhouse:Truecaller": {
+  "portal:workable:Richpanel 1": {
    "ok": 1,
    "failed": 0,
-   "jobs": 13,
+   "jobs": 10,
    "errors": []
   },
   "linkedin": {
-   "ok": 121,
+   "ok": 123,
    "failed": 0,
-   "jobs": 255,
+   "jobs": 336,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 886,
+   "jobs": 560,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1045,
+   "jobs": 1055,
    "errors": []
   },
   "discovery:google": {
@@ -1247,19 +1341,19 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1152,
+   "jobs": 1526,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 45,
+   "jobs": 63,
    "errors": []
   },
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1401,
+   "jobs": 1464,
    "errors": []
   },
   "naukri (browser)": {
@@ -1267,127 +1361,136 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
-  },
-  "descriptions": {
-   "ok": 0,
-   "failed": 16,
-   "jobs": 0,
-   "errors": [
-    "Mastercard Senior Specialist - Global Product Management - Data Analytics and Agentic AI: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Mastercard Senior Specialist Product Manager: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Mastercard Manager, Business Administration: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 18,
-  "queries_failed": 12,
-  "results": 104,
-  "ats_links": 99,
-  "tenants_found": 45,
-  "skipped_known": 12,
-  "skipped_recent": 10,
+  "queries_run": 15,
+  "queries_failed": 15,
+  "results": 94,
+  "ats_links": 90,
+  "tenants_found": 63,
+  "skipped_known": 6,
+  "skipped_recent": 2,
   "added": [
-   "Harvey (ashby:harvey)",
-   "SAPITBusinessSysteme (smartrecruiters:SAPITBusinessSysteme)",
-   "Lokal App (workable:lokal-app)",
-   "Fairdealmarket (keka:fairdealmarket)",
-   "Brandstory (keka:brandstory)",
-   "Smartsheet (greenhouse:smartsheet)",
-   "BGBx Consulting (greenhouse:bgbxconsulting)",
-   "Accops (keka:accops)",
-   "Truecaller (greenhouse:truecaller)"
+   "Capula Investment Management Ltd (workable:capula-investment-management-ltd)",
+   "Leucine (workable:leucine)",
+   "TransPerfect (recruitee:transperfect)",
+   "Framestore (recruitee:framestore)",
+   "Gohighlevel (lever:gohighlevel)",
+   "AHEAD (lever:thinkahead)",
+   "Drivetrain (lever:drivetrain)",
+   "Deliveroo (greenhouse:deliveroo)",
+   "G-P (greenhouse:globalizationpartners)",
+   "Grafana Labs (greenhouse:grafanalabs)",
+   "Qlub (ashby:qlub)",
+   "TVS NEXT (keka:tvsnext)",
+   "Cynlr (ashby:cynlr)",
+   "Richpanel 1 (workable:richpanel-1)"
   ],
   "errors": [
-   "site:boards.greenhouse.io (\"Strategy Manager\" OR \"Strategy A\u2026: DDGSException: No results found.",
-   "site:recruitee.com (\"Strategy Manager\" OR \"Strategy Associat\u2026: DDGSException: No results found.",
-   "site:keka.com/careers (\"Strategy Manager\" OR \"Strategy Assoc\u2026: DDGSException: No results found."
+   "site:jobs.lever.co (\"Generalist\" OR \"Business Manager\") (\"De\u2026: DDGSException: No results found.",
+   "site:boards.greenhouse.io (\"Generalist\" OR \"Business Manager\u2026: DDGSException: No results found.",
+   "site:jobs.smartrecruiters.com (\"Generalist\" OR \"Business Man\u2026: DDGSException: No results found."
   ],
   "stopped_early": false,
   "vetting": {
-   "checked": 20,
-   "kept": 9,
-   "unreadable": 0,
+   "checked": 37,
+   "kept": 14,
+   "unreadable": 1,
    "no_matching_role": [
-    "Singulier",
-    "PatientIQ",
-    "Evolv Technology",
-    "Ohme",
-    "ClipboardHealth",
-    "Curri",
-    "D Matrix",
-    "Hive",
-    "Lever",
-    "Find",
-    "Addepar"
+    "Generalist",
+    "Assured",
+    "Surge AI",
+    "When",
+    "PDI Technologies",
+    "Aikido Security",
+    "Affidea Ireland",
+    "Crossing",
+    "Zack D Films LLC",
+    "Endex",
+    "Nogigiddy",
+    "Apply Digital",
+    "Envoy Global, Inc.",
+    "Cohere Health",
+    "GitLab",
+    "YipitData",
+    "Liveramp Inc",
+    "Searchable",
+    "Buspatrol",
+    "Weloglobal",
+    "Offchain",
+    "Tekion"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 16,
-  "linkedin": 53,
-  "iimjobs": 1
+  "careers portal": 19,
+  "linkedin": 65,
+  "iimjobs": 19
  },
  "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 12,
+  "got_429": 11,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 5230,
-   "after_filters": 658,
-   "kept_new": 49
+   "raw": 5649,
+   "after_filters": 740,
+   "kept_new": 84
   },
   "linkedin": {
-   "raw": 1141,
-   "after_filters": 565,
-   "kept_new": 25
+   "raw": 896,
+   "after_filters": 456,
+   "kept_new": 46
   },
   "indeed": {
-   "raw": 1045,
-   "after_filters": 400,
-   "kept_new": 6
+   "raw": 1055,
+   "after_filters": 417,
+   "kept_new": 7
   },
   "iimjobs": {
-   "raw": 1152,
-   "after_filters": 76,
-   "kept_new": 1
+   "raw": 1526,
+   "after_filters": 120,
+   "kept_new": 4
   },
   "hirist": {
-   "raw": 45,
-   "after_filters": 13
+   "raw": 63,
+   "after_filters": 21
   },
   "instahyre": {
-   "raw": 1401,
-   "after_filters": 455,
-   "kept_new": 8
+   "raw": 1464,
+   "after_filters": 487,
+   "kept_new": 13
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Feathertouch Daycare",
-   "KALPVRAKSH TECHNOLOGY PRIVATE LIMITED",
-   "Jeena Sikho Lifecare Limited",
-   "EBANX"
+   "iKure Techsoft Pvt. Ltd.",
+   "PaySprint Private Limited",
+   "Kissht",
+   "NHG Polyclinics",
+   "BEHTAR TECHNOLOGY PRIVATE LIMITED",
+   "Abhibus",
+   "Crystal Cold Chain Solution"
   ],
-  "with_portal": 42
+  "with_portal": 43
  },
  "counts": {
-  "raw": 10014,
-  "after_filters": 2167,
-  "judged": 214,
-  "kept": 89,
-  "duplicates_folded": 26,
-  "on_dashboard": 1227,
+  "raw": 10653,
+  "after_filters": 2241,
+  "judged": 870,
+  "kept": 154,
+  "duplicates_folded": 33,
+  "on_dashboard": 1327,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 408
+   "auto": 413
   }
  }
 }
