@@ -1,61 +1,64 @@
-# Job Hunt – 2026-12-02 18:09 UTC
+# Job Hunt – 2026-12-03 03:55 UTC
 
-**30 new roles today** · 1309 active on the dashboard
+**33 new roles today** · 1227 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 4728 | 584 | 32 |
-| hirist | 76 | 16 | 0 |
-| iimjobs | 1580 | 150 | 6 |
-| indeed | 1041 | 407 | 6 |
-| instahyre | 1416 | 463 | 8 |
-| linkedin | 1228 | 558 | 40 |
+| careers portal | 5230 | 658 | 49 |
+| hirist | 45 | 13 | 0 |
+| iimjobs | 1152 | 76 | 1 |
+| indeed | 1045 | 400 | 6 |
+| instahyre | 1401 | 455 | 8 |
+| linkedin | 1141 | 565 | 25 |
 
-Auto-watchlist: 400 companies (41 with a readable portal) · added: TE Connectivity, M&G
+Auto-watchlist: 400 companies (42 with a readable portal) · added: Feathertouch Daycare, KALPVRAKSH TECHNOLOGY PRIVATE LIMITED, Jeena Sikho Lifecare Limited, EBANX
 
-ATS search (ddgs): 17/495 queries run (13 failed), 55 portals seen, 11 new companies · Fireworks (ashby:fireworks), ServiceNow (smartrecruiters:ServiceNow), Anaplan (greenhouse:anaplan), Systemiq (greenhouse:systemiq), The Economist Group (greenhouse:theeconomistgroup), Salesdemo (keka:salesdemo), 100 (keka:100), Jagex Limited (workable:jagex-limited), SAP Fioneer (workable:fioneer), QADInc (smartrecruiters:QADInc)
+ATS search (ddgs): 18/440 queries run (12 failed), 45 portals seen, 9 new companies · Harvey (ashby:harvey), SAPITBusinessSysteme (smartrecruiters:SAPITBusinessSysteme), Lokal App (workable:lokal-app), Fairdealmarket (keka:fairdealmarket), Brandstory (keka:brandstory), Smartsheet (greenhouse:smartsheet), BGBx Consulting (greenhouse:bgbxconsulting), Accops (keka:accops), Truecaller (greenhouse:truecaller)
 
-## Tier A (7)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| M&G | Category Manager - Marketing & Customer Comms | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Mumbai/Category-Manager---Marketing---Customer-Comms_R21016) |
-| M&G | Category Manager - Enterprise Infrastructure | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Mumbai/Category-Manager---Enterprise-Infrastructure_R21028) |
-| Alvarez & Marsal | Senior Associate, Logistics (Supply Chain) - Global Capability Center | Gurugram | 3-8 yrs | Yes | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497644030) |
-| Accenture Strategy | AADC-Industry & Functions-AI & Data-FS Banking-Senior Manager | Bengaluru | not stated | Yes | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497668894) |
-| TE Connectivity | PROGRAM MANAGER IV | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497643107) |
-| PwC India | IN_Senior Associate_Business Analyst_FS Tech_Advisory_Mumbai | Mumbai | 3-5 yrs | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497656160) |
-| Systemiq | Strategy Associate  | London · Nairobi · Kenya | 2-5 yrs | Yes | not stated | [open](https://job-boards.eu.greenhouse.io/systemiq/jobs/5003633101) |
-
-## Tier B (9)
+## Tier A (6)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| The Economist Group | Business Development Manager – Academic & Government | London Commercial | not stated | – | not stated | [open](https://job-boards.eu.greenhouse.io/theeconomistgroup/jobs/4983448101) |
-| Purplle | Lead Growth Marketing - Faces | Mumbai | not stated | – | ~₹36–55 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4493437525) |
-| QADInc | Support AI Operations Manager | Pimpri Chinchwad | 2-3 yrs | – | ~₹18–32 LPA (est.) | [open](https://jobs.smartrecruiters.com/QADInc/744000164609803-support-ai-operations-manager) |
-| CarDekho | Product Analyst - AI Native | Gurugram | 4-6 yrs | – | ~₹16–26 LPA (est.) | [open](https://www.iimjobs.com/j/cardekho-com-product-analyst-ai-native-1749554) |
-| The Economist Group | Creative Strategy Manager, Events | London Commercial | not stated | – | not stated | [open](https://job-boards.eu.greenhouse.io/theeconomistgroup/jobs/4934009101) |
-| Jagex Limited | Strategy Manager | Cambridge | not stated | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/46CB2A4974) |
-| QADInc | AI Operations Lead | Pune | not stated | – | ~₹28–45 LPA (est.) | [open](https://jobs.smartrecruiters.com/QADInc/744000162333601-ai-operations-lead) |
-| Systemiq | Strategy Associate- Interim | Amsterdam · Netherlands · London · Nairobi · Kenya | not stated | – | not stated | [open](https://job-boards.eu.greenhouse.io/systemiq/jobs/4977815101) |
-| Anaplan | Strategic Account Executive, Banking | London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/anaplan/jobs/8890868002) |
+| Feathertouch Daycare | Business Development Manager | Bengaluru | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497108068) |
+| EBANX | Group Product Manager, Payments APAC | Singapore | not stated | Yes | not stated | [open](https://www.linkedin.com/jobs/view/4497859464) |
+| McKinsey & Company | Knowledge Analyst - Underground Mining Operations | Gurugram | 3+ yrs | Yes | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497691779) |
+| KALPVRAKSH TECHNOLOGY PRIVATE LIMITED | Business Development Manager | Faridabad | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496278196) |
+| Jeena Sikho Lifecare Limited | Product Manager – Ayurvedic / Herbal / Pharma | Chandigarh | 4-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496293300) |
+| Fairdealmarket | Program Manager - Category Analytics | Gurugram | 4-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://fairdealmarket.keka.com/careers/jobdetails/167770) |
 
-## Tier C (14)
+## Tier B (21)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Visa | Senior Manager, Deal Excellence | India | 5+ yrs | Yes | ~₹45–75 LPA (est.) | [open](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Senior-Manager--Deal-Excellence_REF091001W) |
-| OSI Maritime Systems | Business Development Manager | India | 5+ yrs | – | ₹20–27 LPA | [open](https://jobs.dayforcehcm.com/en-CA/osimaritime/CANDIDATEPORTAL/jobs/3277) |
-| Excelerate Energy LP | Business Development Analyst | Dubai · Du · United Arab Emirates | 5+ yrs | Yes | not stated | [open](https://excelerateenergy.wd503.myworkdayjobs.com/en-US/ExcelerateEnergy/job/United-Arab-Emirates---Dubai/Business-Development-Analyst_JR100176) |
-| Amazon | Senior Product Manager - Tech, Transportation Financial Systems | Bengaluru | 5+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10619005/senior-product-manager-tech-transportation-financial-systems) |
-| Purplle | Influencer Marketing | Mumbai | 1-5 yrs | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495403704) |
-| PwC India | IN_Manager– Business Analyst– GCC– Advisory – Bangalore | Bengaluru | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497608388) |
-| PwC India | IN_Manager_MDM– Data Governance_ GCC_Advisory_ Gurgaon | Gurugram | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497297592) |
-| PwC India | IN_Manager_SAP PM_SAP_Advisory_Bangalore | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497607378) |
-| T&M Services Consulting Pvt Ltd | Business Operations Manager | Mumbai | 5+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494812719) |
-| Medium Healthcare | Engagement Manager - Performance Transformation & Patient Experience | Hyderabad · Bengaluru | 5-8 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/engagement-manager-performance-transformation-patient-experience-healthcare-1749550) |
-| CarDekho | Senior Product Manager | Gurugram · Jaipur | 5-8 yrs | Yes | ~₹25–40 LPA (est.) | [open](https://www.iimjobs.com/j/cardekho-com-senior-product-manager-iimfmsmdixlri-5-8-yrs-1749553) |
-| SAP Fioneer | Business Module Expert- Banking Technical Consultant- Bangalore, India | Bengaluru | 5-15 yrs | – | ~₹10–20 LPA (est.) | [open](https://apply.workable.com/j/B87EB521D3) |
-| ServiceNow | Advisory Specialist Solutions Consultant | Bengaluru · Gurugram · Mumbai | 5+ yrs | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/ServiceNow/744000162289699-advisory-specialist-solutions-consultant) |
-| SAP Fioneer | Business Module Expert - Banking Functional Consultant-Bangalore, India | Bengaluru | 5+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://apply.workable.com/j/F2DBABA906) |
+| Uplers | Founding Account Manager – Amazon (AI-native agency) | India | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497870287) |
+| Amazon | Business Development Manager, Value Added Services | Bengaluru | 3+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497802941) |
+| Heads Up For Tails | Manager – Growth, Quick Commerce | Gurugram | 2-4 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496957412) |
+| EY GDS | TS - Learning Deployment Specialist- Supervising Associate | India | not stated | – | ~₹16–24 LPA (est.) | [open](https://careers.ey.com/ey/job/Kochi-TS-Learning-Deployment-Specialist-Supervising-Associate-KL-682313/1462448433/) |
+| Salesforce | Senior Technical Consultant – Salesforce Revenue Cloud | CPQ Experience Mandatory | Pune · Gurugram | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497625179) |
+| TikTok | Industry Operations Manager - Go-To-Market, Singapore | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4496940941) |
+| Brandstory | Junior Associate – AI-First Editor | India | 1-3 yrs | – | ~₹10–20 LPA (est.) | [open](https://brandstory.keka.com/careers/jobdetails/98700) |
+| SAPITBusinessSysteme | Senior Adoption Strategy Manager | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164001169-senior-adoption-strategy-manager) |
+| SAPITBusinessSysteme | Business Processes Consultant | Bangalore Devanahalli | 4-7 yrs | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000163860064-business-processes-consultant) |
+| Harvey | GTM Strategy and Operations, APAC | Singapore · London | 2+ yrs | – | not stated | [open](https://jobs.ashbyhq.com/harvey/0f979347-a9f9-4aa3-8689-b2a14a7675bf) |
+| SAPITBusinessSysteme | Solution Sales Expert (AI Expertise)  | Gurugram | not stated | – | ~₹18–32 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161720569-solution-sales-expert-ai-expertise-) |
+| Fairdealmarket | Product Marketing Executive – Revenue & Growth | Gurugram | 1-3 yrs | – | ~₹10–20 LPA (est.) | [open](https://fairdealmarket.keka.com/careers/jobdetails/170385) |
+| SAPITBusinessSysteme | Solution Advisor Expert- (AI Expertise) | Pune · Kolkata | not stated | – | ~₹18–32 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161726069-solution-advisor-expert-ai-expertise-) |
+| SAPITBusinessSysteme | Sales Development Associate-(AI Expertise) | Bengaluru | not stated | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161726670-sales-development-associate-ai-expertise-) |
+| SAPITBusinessSysteme | Sales Development Specialist (AI Expertise) | Bengaluru | not stated | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161726221-sales-development-specialist-ai-expertise-) |
+| SAPITBusinessSysteme | Territory Ecosystem Mgmt Specialist - AI Expertise | Mumbai | not stated | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161673149-territory-ecosystem-mgmt-specialist-ai-expertise) |
+| SAPITBusinessSysteme | Senior Solution Sales Executive (AI Expertise) | Mumbai · Gurugram | not stated | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161673159-senior-solution-sales-executive-ai-expertise-) |
+| SAPITBusinessSysteme | Solution Advisor Senior Specialist (AI Expertise) | Bengaluru · Mumbai · Gurugram | not stated | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000161673094-solution-advisor-senior-specialist-ai-expertise-) |
+| BGBx Consulting | Fall 2027 Associate Consultant, Life Sciences Strategy | London | 0-2 yrs | – | not stated | [open](https://job-boards.greenhouse.io/bgbxconsulting/jobs/8214140) |
+| BGBx Consulting | Summer Associate Consultant, Life Sciences Strategy | London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/bgbxconsulting/jobs/8214206) |
+| Harvey | GTM Systems Administrator, EMEA | London | 4-8 yrs | – | not stated | [open](https://jobs.ashbyhq.com/harvey/cf7e31c1-d44a-4453-977c-c8270ad274bf) |
+
+## Tier C (6)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| EY GDS | EY - GDS Consulting - AIA -Generative AI - Senior | India | 5-8 yrs | Yes | ~₹26–42 LPA (est.) | [open](https://careers.ey.com/ey/job/Kolkata-EY-GDS-Consulting-AIA-Generative-AI-Senior-WB-700091/1403658333/) |
+| Grace International Education and Migration | Business Development Manager | South West Delhi · Delhi | 5-6 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495186077) |
+| Vestas | Category Lead | Jk | 5+ yrs | Yes | ~₹28–45 LPA (est.) | [open](https://careers.vestas.com/job/Le%C3%A7a-do-Balio-Category-Lead-Gran-4465-671/1462691633) |
+| PwC India | R&R_ Data Analyst- Banking Operations – Associate – Bangalore | Bengaluru East | 4-6 yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495422123) |
+| Hindustan Unilever | Assistant Manager- Distribution Planning | Mumbai | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496982333) |
+| Fairdealmarket | Product Marketing Manager – Revenue & Growth | Gurugram | 5-7 yrs | – | ~₹18–32 LPA (est.) | [open](https://fairdealmarket.keka.com/careers/jobdetails/170384) |

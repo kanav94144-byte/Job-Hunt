@@ -81,12 +81,27 @@
  },
  "ARDEM Incorporated": {
   "first_seen": "2026-12-01",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Sales – Business Development Executive"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-03"
+ },
+ "Accops": {
+  "first_seen": "2026-12-03",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Business Operations & Analytics"
+  ],
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "keka",
+   "tenant": "accops",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Accordion India": {
   "first_seen": "2026-11-21",
@@ -144,12 +159,12 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 105,
+  "hits": 107,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-03"
  },
  "Allegiance Water Private Limited": {
   "first_seen": "2026-11-29",
@@ -303,6 +318,22 @@
   ],
   "last_hit": "2026-11-26"
  },
+ "BGBx Consulting": {
+  "first_seen": "2026-12-03",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Fall 2027 Associate Consultant, Life Sciences Strategy",
+   "Summer Associate Consultant, Life Sciences Strategy"
+  ],
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "bgbxconsulting",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "BabySatwa | Ayurvedic Baby Care Brand | Suvarna Prashan & Natural Baby Products": {
   "first_seen": "2026-11-26",
   "hits": 1,
@@ -410,6 +441,21 @@
    "Key Account_Deputy Manager/ Manager"
   ],
   "last_hit": "2026-11-28"
+ },
+ "Brandstory": {
+  "first_seen": "2026-12-03",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Marketing & Partnerships Manager"
+  ],
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "keka",
+   "tenant": "brandstory",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Bridging Gaps": {
   "first_seen": "2026-11-25",
@@ -789,6 +835,15 @@
   ],
   "last_hit": "2026-11-28"
  },
+ "EBANX": {
+  "first_seen": "2026-12-03",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Group Product Manager, Payments APAC"
+  ],
+  "last_hit": "2026-12-03"
+ },
  "ESDS Software Solution Limited": {
   "first_seen": "2026-11-24",
   "hits": 1,
@@ -818,12 +873,12 @@
  },
  "EbizON": {
   "first_seen": "2026-11-18",
-  "hits": 20,
+  "hits": 21,
   "band": "unknown",
   "titles": [
    "Business Development Associate ll Noida"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-03"
  },
  "Edwil Pharmaceuticals": {
   "first_seen": "2026-12-02",
@@ -942,6 +997,23 @@
   ],
   "last_hit": "2026-11-27"
  },
+ "Fairdealmarket": {
+  "first_seen": "2026-12-03",
+  "hits": 3,
+  "band": "unknown",
+  "titles": [
+   "Product Marketing Executive – Revenue & Growth",
+   "Product Marketing Manager – Revenue & Growth",
+   "Program Manager - Category Analytics"
+  ],
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "keka",
+   "tenant": "fairdealmarket",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Fastned": {
   "first_seen": "2026-12-02",
   "hits": 0,
@@ -966,6 +1038,15 @@
   ],
   "last_hit": "2026-11-21"
  },
+ "Feathertouch Daycare": {
+  "first_seen": "2026-12-03",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-03"
+ },
  "Fidius Advisory": {
   "first_seen": "2026-11-19",
   "hits": 2,
@@ -983,15 +1064,6 @@
    "Founder’s Office | Mumbai | 0–2 years"
   ],
   "last_hit": "2026-11-26"
- },
- "FigHire": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Growth Marketing Manager"
-  ],
-  "last_hit": "2026-11-20"
  },
  "Fingent": {
   "first_seen": "2026-11-23",
@@ -1172,24 +1244,6 @@
   ],
   "last_hit": "2026-11-26"
  },
- "Gretex Share Broking Limited": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-11-20"
- },
- "Growing Product based Fintech - B2B": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Chief of Staff"
-  ],
-  "last_hit": "2026-11-20"
- },
  "Growqai": {
   "first_seen": "2026-11-17",
   "hits": 3,
@@ -1262,14 +1316,30 @@
   ],
   "last_hit": "2026-11-30"
  },
+ "Harvey": {
+  "first_seen": "2026-12-03",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "GTM Strategy and Operations, APAC",
+   "GTM Strategy & Operations, EMEA"
+  ],
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "ashby",
+   "tenant": "harvey",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Heads Up For Tails": {
   "first_seen": "2026-12-02",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Founder's Office"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-03"
  },
  "Health1 Super Speciality Hospitals": {
   "first_seen": "2026-11-30",
@@ -1399,12 +1469,12 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 25,
+  "hits": 26,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-03"
  },
  "Innovatiview India Ltd": {
   "first_seen": "2026-11-26",
@@ -1414,15 +1484,6 @@
    "Product Manager"
   ],
   "last_hit": "2026-11-26"
- },
- "Insight Advisors": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Manager/Assistant Manager - Inside Sales/Business Development - International Sales"
-  ],
-  "last_hit": "2026-11-20"
  },
  "Insira": {
   "first_seen": "2026-11-24",
@@ -1530,6 +1591,15 @@
   ],
   "last_hit": "2026-12-01"
  },
+ "Jeena Sikho Lifecare Limited": {
+  "first_seen": "2026-12-03",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Product Manager – Ayurvedic / Herbal / Pharma"
+  ],
+  "last_hit": "2026-12-03"
+ },
  "JioStar": {
   "first_seen": "2026-09-23",
   "hits": 43,
@@ -1574,6 +1644,15 @@
    "Program Manager"
   ],
   "last_hit": "2026-11-22"
+ },
+ "KALPVRAKSH TECHNOLOGY PRIVATE LIMITED": {
+  "first_seen": "2026-12-03",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-03"
  },
  "KITES INDIA": {
   "first_seen": "2026-11-27",
@@ -1692,14 +1771,21 @@
   ],
   "last_hit": "2026-11-27"
  },
- "Luminous Power Technologies": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
+ "Lokal App": {
+  "first_seen": "2026-12-03",
+  "hits": 0,
   "band": "unknown",
   "titles": [
-   "Manager - Category Management"
+   "Strategy Manager Gyan TV ( Growth & Revenue )",
+   "Video Content Creator & Content Strategist -Matrimony"
   ],
-  "last_hit": "2026-11-20"
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "workable",
+   "tenant": "lokal-app",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Luna Technologies Pvt. Ltd.": {
   "first_seen": "2026-11-15",
@@ -1792,24 +1878,6 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-11-25"
- },
- "MVP Consults Private Limited": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager (Quantitative Research)"
-  ],
-  "last_hit": "2026-11-20"
- },
- "Maakhan Bhog": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Consultant - Sales / Marketing / Operations"
-  ],
-  "last_hit": "2026-11-20"
  },
  "Magic EdTech": {
   "first_seen": "2026-12-01",
@@ -1982,15 +2050,6 @@
   ],
   "last_hit": "2026-11-22"
  },
- "MyDigitalWork": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Growth Manager (Acquisition)"
-  ],
-  "last_hit": "2026-11-20"
- },
  "NTT DATA": {
   "first_seen": "2026-10-27",
   "hits": 7,
@@ -2119,12 +2178,12 @@
  },
  "NoBrokerHood": {
   "first_seen": "2026-12-02",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Regional Manager - Brand Partnerships"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-03"
  },
  "Northern Trust Corp.": {
   "first_seen": "2026-11-30",
@@ -2179,15 +2238,6 @@
    "Product Manager - FMCG"
   ],
   "last_hit": "2026-11-25"
- },
- "OUTLEAP TECHNOLOGIES PRIVATE LIMITED": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Program Manager"
-  ],
-  "last_hit": "2026-11-20"
  },
  "OWLSTIP TECHNOLOGIES LLP": {
   "first_seen": "2026-11-25",
@@ -2251,15 +2301,6 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-11-27"
- },
- "PB Partners": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Product Manager - Deal Management System"
-  ],
-  "last_hit": "2026-11-20"
  },
  "PTC": {
   "first_seen": "2026-12-01",
@@ -2478,15 +2519,6 @@
   ],
   "last_hit": "2026-11-22"
  },
- "RMI": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Associate, Mobility - India Program"
-  ],
-  "last_hit": "2026-11-20"
- },
  "Rama vision limited": {
   "first_seen": "2026-11-26",
   "hits": 1,
@@ -2504,15 +2536,6 @@
    "Business Analyst - Strategy & Consulting"
   ],
   "last_hit": "2026-11-30"
- },
- "ReelSaga Innovations Private Limited": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Product Manager"
-  ],
-  "last_hit": "2026-11-20"
  },
  "Relinns Technologies": {
   "first_seen": "2026-11-25",
@@ -2555,6 +2578,23 @@
    "type": "workable",
    "tenant": "fioneer",
    "harvested": true
+  },
+  "via": "ats-dork"
+ },
+ "SAPITBusinessSysteme": {
+  "first_seen": "2026-12-03",
+  "hits": 10,
+  "band": "unknown",
+  "titles": [
+   "Senior Adoption Strategy Manager"
+  ],
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "SAPITBusinessSysteme",
+   "harvested": true,
+   "company_id": "SAPITBusinessSysteme",
+   "country": "in"
   },
   "via": "ats-dork"
  },
@@ -2765,6 +2805,22 @@
   ],
   "last_hit": "2026-12-02"
  },
+ "Smartsheet": {
+  "first_seen": "2026-12-03",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "SEO & AEO Strategist (Hybrid - Bangalore)",
+   "Sr. Manager, Strategy and Business Operations"
+  ],
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "smartsheet",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Socio Impulse": {
   "first_seen": "2026-12-02",
   "hits": 1,
@@ -2812,12 +2868,12 @@
  },
  "SquadStack": {
   "first_seen": "2026-11-30",
-  "hits": 8,
+  "hits": 9,
   "band": "unknown",
   "titles": [
    "AI Agent Product Manager"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-03"
  },
  "Square Yards": {
   "first_seen": "2026-11-14",
@@ -3035,15 +3091,6 @@
   ],
   "last_hit": "2026-12-02"
  },
- "The Art of Living": {
-  "first_seen": "2026-11-20",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager - BFSI Recruitment & Staffing"
-  ],
-  "last_hit": "2026-11-20"
- },
  "The Digital Fifth": {
   "first_seen": "2026-12-01",
   "hits": 1,
@@ -3117,12 +3164,12 @@
  },
  "TikTok": {
   "first_seen": "2026-11-15",
-  "hits": 6,
+  "hits": 7,
   "band": "unknown",
   "titles": [
    "Monetization Strategy & Operations (MSO) - Strategy Associate - GBS"
   ],
-  "last_hit": "2026-12-01"
+  "last_hit": "2026-12-03"
  },
  "Time Hack": {
   "first_seen": "2026-11-23",
@@ -3206,6 +3253,21 @@
   ],
   "last_hit": "2026-11-25"
  },
+ "Truecaller": {
+  "first_seen": "2026-12-03",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Ads Strategy Manager – Pricing & Revenue"
+  ],
+  "last_hit": "2026-12-03",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "truecaller",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Truevisory Realty": {
   "first_seen": "2026-11-29",
   "hits": 1,
@@ -3273,12 +3335,12 @@
  },
  "Uplers": {
   "first_seen": "2026-10-05",
-  "hits": 18,
+  "hits": 19,
   "band": "unknown",
   "titles": [
    "Product Manager - AI Initiatives (Reggi)"
   ],
-  "last_hit": "2026-12-01"
+  "last_hit": "2026-12-03"
  },
  "Urban Vault": {
   "first_seen": "2026-11-24",
