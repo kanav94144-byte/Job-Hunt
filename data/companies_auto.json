@@ -134,6 +134,25 @@
   },
   "via": "ats-dork"
  },
+ "AccorHotel": {
+  "first_seen": "2026-12-05",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager ",
+   "Operations Manager @ ibis Mumbai BKC",
+   "Operations Manager at ibis Navi Mumbai"
+  ],
+  "last_hit": "2026-12-05",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "AccorHotel",
+   "harvested": true,
+   "company_id": "AccorHotel",
+   "country": "in"
+  },
+  "via": "ats-dork"
+ },
  "Accordion India": {
   "first_seen": "2026-11-21",
   "hits": 2,
@@ -190,7 +209,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 121,
+  "hits": 123,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -285,6 +304,15 @@
    "Product Manager"
   ],
   "last_hit": "2026-12-04"
+ },
+ "Arrowster": {
+  "first_seen": "2026-12-05",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "GTM Leader (Edtech) - Founding member"
+  ],
+  "last_hit": "2026-12-05"
  },
  "Articore Group": {
   "first_seen": "2026-12-04",
@@ -433,6 +461,15 @@
   ],
   "last_hit": "2026-12-02"
  },
+ "Bhavya Steel": {
+  "first_seen": "2026-12-05",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Export Business Development Manager"
+  ],
+  "last_hit": "2026-12-05"
+ },
  "Billion BaseCamp": {
   "first_seen": "2026-11-25",
   "hits": 1,
@@ -510,6 +547,15 @@
    "Category Manager - Demand"
   ],
   "last_hit": "2026-12-03"
+ },
+ "BuyBuyCart": {
+  "first_seen": "2026-12-05",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-05"
  },
  "CINCINNUS.shop": {
   "first_seen": "2026-12-02",
@@ -723,6 +769,15 @@
   ],
   "last_hit": "2026-12-02"
  },
+ "Cybrilla": {
+  "first_seen": "2026-12-05",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Associate Product Manager"
+  ],
+  "last_hit": "2026-12-05"
+ },
  "Cynlr": {
   "first_seen": "2026-12-03",
   "hits": 0,
@@ -823,7 +878,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 38,
+  "hits": 41,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -876,7 +931,7 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 156,
+  "hits": 158,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
@@ -1294,15 +1349,6 @@
   ],
   "last_hit": "2026-12-04"
  },
- "Genrichers Innovation": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Growth Hacker"
-  ],
-  "last_hit": "2026-11-24"
- },
  "Glomo": {
   "first_seen": "2026-12-01",
   "hits": 1,
@@ -1406,15 +1452,6 @@
   ],
   "last_hit": "2026-11-24"
  },
- "Guardian Public School(GPS)": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-11-24"
- },
  "HCLTech": {
   "first_seen": "2026-10-29",
   "hits": 18,
@@ -1423,15 +1460,6 @@
    "AI Advisory -Deputy Manager"
   ],
   "last_hit": "2026-12-04"
- },
- "HMD Global": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Product Program Manager"
-  ],
-  "last_hit": "2026-11-24"
  },
  "HSBC": {
   "first_seen": "2026-11-07",
@@ -1572,6 +1600,21 @@
   ],
   "last_hit": "2026-12-03"
  },
+ "Identixweb": {
+  "first_seen": "2026-12-05",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Business Analyst Job In Surat"
+  ],
+  "last_hit": "2026-12-05",
+  "ats": {
+   "type": "keka",
+   "tenant": "identixweb",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Indegene": {
   "first_seen": "2026-10-30",
   "hits": 5,
@@ -1619,7 +1662,7 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 30,
+  "hits": 31,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
@@ -1634,15 +1677,6 @@
    "Product Manager"
   ],
   "last_hit": "2026-11-26"
- },
- "Insira": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Associate Consultant, Commercial Consulting"
-  ],
-  "last_hit": "2026-11-24"
  },
  "Intas Pharmaceuticals Ltd": {
   "first_seen": "2026-11-26",
@@ -1797,7 +1831,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 11,
+  "hits": 12,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -1996,15 +2030,6 @@
   ],
   "last_hit": "2026-11-29"
  },
- "M O L E D R O ®": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Junior Brand Strategist"
-  ],
-  "last_hit": "2026-11-24"
- },
  "M&G": {
   "first_seen": "2026-12-02",
   "hits": 2,
@@ -2041,15 +2066,6 @@
    "Associate / Senior Associate – Strategy"
   ],
   "last_hit": "2026-11-27"
- },
- "MIT ADT University": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager (MIT School of Holistic Development)"
-  ],
-  "last_hit": "2026-11-24"
  },
  "MRB India": {
   "first_seen": "2026-11-25",
@@ -2177,6 +2193,21 @@
   ],
   "last_hit": "2026-12-02"
  },
+ "Metropolis": {
+  "first_seen": "2026-12-05",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Senior Data Program Manager"
+  ],
+  "last_hit": "2026-12-05",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "metropolis",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Michael Page": {
   "first_seen": "2026-11-19",
   "hits": 5,
@@ -2185,15 +2216,6 @@
    "AGM/DGM: Corporate Strategy & New Projects"
   ],
   "last_hit": "2026-12-01"
- },
- "Milacron": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Strategic Supply Chain - Sourcing Manager (IND)"
-  ],
-  "last_hit": "2026-11-24"
  },
  "MobiKwik": {
   "first_seen": "2026-11-25",
@@ -2292,15 +2314,6 @@
    "Program Manager"
   ],
   "last_hit": "2026-12-04"
- },
- "Nasugroup": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Executive"
-  ],
-  "last_hit": "2026-11-24"
  },
  "Neemtree": {
   "first_seen": "2026-11-25",
@@ -2418,15 +2431,6 @@
   ],
   "last_hit": "2026-11-28"
  },
- "Nysom": {
-  "first_seen": "2026-11-24",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Performance Marketing and Growth Manager"
-  ],
-  "last_hit": "2026-11-24"
- },
  "OLIVER - APAC": {
   "first_seen": "2026-12-04",
   "hits": 3,
@@ -2524,6 +2528,23 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-12-03"
+ },
+ "Paytm Payments Services": {
+  "first_seen": "2026-12-05",
+  "hits": 17,
+  "band": "unknown",
+  "titles": [
+   "Business Analyst - DM - Noida",
+   "Business Operations Associate- KYC_Noida",
+   "Cluster Manager -  Manager - QR - Chandigarh"
+  ],
+  "last_hit": "2026-12-05",
+  "ats": {
+   "type": "lever",
+   "tenant": "paytmpayments",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Pfizer": {
   "first_seen": "2026-12-04",
@@ -2630,7 +2651,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 7,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2750,6 +2771,21 @@
   ],
   "last_hit": "2026-11-30"
  },
+ "Reddit": {
+  "first_seen": "2026-12-05",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Growth Manager (Contract)"
+  ],
+  "last_hit": "2026-12-05",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "reddit",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Relinns Technologies": {
   "first_seen": "2026-11-25",
   "hits": 1,
@@ -2821,7 +2857,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 16,
+  "hits": 17,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3097,7 +3133,7 @@
  },
  "SquadStack": {
   "first_seen": "2026-11-30",
-  "hits": 15,
+  "hits": 16,
   "band": "unknown",
   "titles": [
    "AI Agent Product Manager"
@@ -3115,12 +3151,12 @@
  },
  "Sunstone": {
   "first_seen": "2026-11-27",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Growth Marketing Manager"
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-05"
  },
  "Swissport": {
   "first_seen": "2026-12-03",
@@ -3740,14 +3776,14 @@
  },
  "WPP": {
   "first_seen": "2026-12-03",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Analyst - Strategic Sourcing & Procurement",
    "Cloud Operations Lead",
    "Global Programme Manager - Enterprise Data"
   ],
-  "last_hit": "2026-12-03",
+  "last_hit": "2026-12-05",
   "ats": {
    "type": "greenhouse",
    "tenant": "wpp",

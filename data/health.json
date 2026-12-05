@@ -39,7 +39,7 @@
   "portal:smartrecruiters:Swiggy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 141,
+   "jobs": 140,
    "errors": []
   },
   "portal:recruitee:Lenskart": {
@@ -49,10 +49,12 @@
    "errors": []
   },
   "portal:urbancompany:Urban Company": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 10,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 500 Server Error: Internal Server Error for url: https://www.urbanclap.com/api/v2/platform-gateway/getAllJobs"
+   ]
   },
   "portal:google:Google": {
    "ok": 1,
@@ -69,12 +71,10 @@
    ]
   },
   "portal:workday:Visa": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 89,
+   "errors": []
   },
   "portal:darwinbox:Tata 1mg": {
    "ok": 0,
@@ -139,12 +139,10 @@
    "errors": []
   },
   "portal:workday:Mastercard": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 93,
+   "errors": []
   },
   "portal:lever:CRED": {
    "ok": 1,
@@ -195,7 +193,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
    ]
   },
   "portal:amazon:Amazon": {
@@ -205,19 +203,17 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 95,
+   "errors": []
   },
   "portal:workday:Adobe": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
    ]
   },
   "portal:darwinbox:Zepto": {
@@ -263,7 +259,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -417,7 +413,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -913,7 +909,7 @@
   "portal:smartrecruiters:Bosch": {
    "ok": 1,
    "failed": 0,
-   "jobs": 693,
+   "jobs": 695,
    "errors": []
   },
   "portal:keka:Brandstory": {
@@ -983,7 +979,7 @@
   "portal:smartrecruiters:Dr. Reddy's Laboratories": {
    "ok": 1,
    "failed": 0,
-   "jobs": 99,
+   "jobs": 98,
    "errors": []
   },
   "portal:lever:Drivetrain": {
@@ -1157,7 +1153,7 @@
   "portal:workable:Lokal App": {
    "ok": 1,
    "failed": 0,
-   "jobs": 80,
+   "jobs": 68,
    "errors": []
   },
   "portal:workday:MAERSK": {
@@ -1455,13 +1451,13 @@
   "portal:smartrecruiters:WNSGlobalServices144": {
    "ok": 1,
    "failed": 0,
-   "jobs": 76,
+   "jobs": 78,
    "errors": []
   },
   "portal:greenhouse:WPP": {
    "ok": 1,
    "failed": 0,
-   "jobs": 126,
+   "jobs": 120,
    "errors": []
   },
   "portal:lever:Weekday (YC W21)": {
@@ -1484,22 +1480,52 @@
    "jobs": 41,
    "errors": []
   },
-  "linkedin": {
-   "ok": 124,
+  "portal:lever:Paytm Payments Services": {
+   "ok": 1,
    "failed": 0,
-   "jobs": 205,
+   "jobs": 565,
+   "errors": []
+  },
+  "portal:greenhouse:Metropolis": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 6,
+   "errors": []
+  },
+  "portal:greenhouse:Reddit": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 15,
+   "errors": []
+  },
+  "portal:smartrecruiters:AccorHotel": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 780,
+   "errors": []
+  },
+  "portal:keka:Identixweb": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 17,
+   "errors": []
+  },
+  "linkedin": {
+   "ok": 122,
+   "failed": 0,
+   "jobs": 172,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 467,
+   "jobs": 370,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1019,
+   "jobs": 1011,
    "errors": []
   },
   "discovery:google": {
@@ -1511,7 +1537,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1518,
+   "jobs": 1583,
    "errors": []
   },
   "hirist": {
@@ -1531,63 +1557,95 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
+  },
+  "descriptions": {
+   "ok": 0,
+   "failed": 25,
+   "jobs": 0,
+   "errors": [
+    "Salesforce Senior Technical Consultant - Revenue/Fins/Communications/Health Cloud: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Salesforce Senior Technical Consultant -Migration-Marketing Cloud: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Salesforce Senior Technical Consultant - B2B: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 22,
-  "queries_failed": 8,
-  "results": 220,
-  "ats_links": 0,
-  "tenants_found": 0,
-  "skipped_known": 0,
-  "skipped_recent": 0,
-  "added": [],
-  "errors": [
-   "site:boards.greenhouse.io (\"City Manager\" OR \"Cluster Manage\u2026: DDGSException: No results found.",
-   "site:job-boards.greenhouse.io (\"City Manager\" OR \"Cluster Ma\u2026: DDGSException: No results found.",
-   "site:apply.workable.com (\"City Manager\" OR \"Cluster Manager\"\u2026: DDGSException: No results found."
+  "queries_run": 9,
+  "queries_failed": 12,
+  "results": 54,
+  "ats_links": 52,
+  "tenants_found": 33,
+  "skipped_known": 8,
+  "skipped_recent": 4,
+  "added": [
+   "Paytm Payments Services (lever:paytmpayments)",
+   "Metropolis (greenhouse:metropolis)",
+   "Reddit (greenhouse:reddit)",
+   "AccorHotel (smartrecruiters:AccorHotel)",
+   "Identixweb (keka:identixweb)"
   ],
-  "stopped_early": false,
+  "errors": [
+   "site:recruitee.com (\"City Manager\" OR \"Cluster Manager\") (\"M\u2026: DDGSException: No results found.",
+   "site:keka.com/careers (\"City Manager\" OR \"Cluster Manager\") \u2026: DDGSException: No results found.",
+   "site:jobs.lever.co (\"City Manager\" OR \"Cluster Manager\") (\"H\u2026: DDGSException: No results found."
+  ],
+  "stopped_early": true,
   "vetting": {
-   "checked": 0,
-   "kept": 0,
-   "unreadable": 0,
-   "no_matching_role": []
+   "checked": 21,
+   "kept": 5,
+   "unreadable": 1,
+   "no_matching_role": [
+    "Gostops",
+    "Leverdemo 8",
+    "Collective",
+    "Assembledhq",
+    "Cityflo",
+    "Remote Positions",
+    "Cresta",
+    "Customer.io",
+    "Quartermaster",
+    "Complete",
+    "Schrder",
+    "Linqapp",
+    "Junction",
+    "Pulse",
+    "Uniti"
+   ]
   }
  },
  "descriptions": {
-  "careers portal": 12,
-  "linkedin": 16,
-  "iimjobs": 15
+  "careers portal": 10,
+  "linkedin": 43,
+  "iimjobs": 2
  },
  "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 15,
+  "got_429": 26,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 6685,
-   "after_filters": 924,
-   "kept_new": 28
+   "raw": 8319,
+   "after_filters": 1066,
+   "kept_new": 69
   },
   "linkedin": {
-   "raw": 672,
-   "after_filters": 331,
-   "kept_new": 18
+   "raw": 542,
+   "after_filters": 269,
+   "kept_new": 33
   },
   "indeed": {
-   "raw": 1019,
-   "after_filters": 410,
-   "kept_new": 7
+   "raw": 1011,
+   "after_filters": 397,
+   "kept_new": 1
   },
   "iimjobs": {
-   "raw": 1518,
-   "after_filters": 109,
-   "kept_new": 14
+   "raw": 1583,
+   "after_filters": 118,
+   "kept_new": 2
   },
   "hirist": {
    "raw": 51,
@@ -1596,31 +1654,30 @@
   "instahyre": {
    "raw": 1703,
    "after_filters": 525,
-   "kept_new": 18
+   "kept_new": 7
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Univest",
-   "Rethink Passion",
-   "WappCloud Innovations Pvt Ltd",
-   "Beshak Solutions Private Limited",
-   "Skema"
+   "Arrowster",
+   "BuyBuyCart",
+   "Bhavya Steel",
+   "Cybrilla"
   ],
   "with_portal": 46
  },
  "counts": {
-  "raw": 11648,
-  "after_filters": 2306,
-  "judged": 425,
-  "kept": 85,
-  "duplicates_folded": 29,
-  "on_dashboard": 1299,
+  "raw": 13209,
+  "after_filters": 2382,
+  "judged": 333,
+  "kept": 112,
+  "duplicates_folded": 44,
+  "on_dashboard": 1359,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 400
+   "auto": 405
   }
  }
 }

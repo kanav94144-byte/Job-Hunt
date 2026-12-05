@@ -1,64 +1,59 @@
-# Job Hunt – 2026-12-05 13:21 UTC
+# Job Hunt – 2026-12-05 18:24 UTC
 
-**33 new roles today** · 1299 active on the dashboard
+**28 new roles today** · 1359 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 6685 | 924 | 28 |
+| careers portal | 8319 | 1066 | 69 |
 | hirist | 51 | 7 | 0 |
-| iimjobs | 1518 | 109 | 14 |
-| indeed | 1019 | 410 | 7 |
-| instahyre | 1703 | 525 | 18 |
-| linkedin | 672 | 331 | 18 |
+| iimjobs | 1583 | 118 | 2 |
+| indeed | 1011 | 397 | 1 |
+| instahyre | 1703 | 525 | 7 |
+| linkedin | 542 | 269 | 33 |
 
-Auto-watchlist: 400 companies (46 with a readable portal) · added: Univest, Rethink Passion, WappCloud Innovations Pvt Ltd, Beshak Solutions Private Limited, Skema
+Auto-watchlist: 400 companies (46 with a readable portal) · added: Arrowster, BuyBuyCart, Bhavya Steel, Cybrilla
 
-ATS search (ddgs): 22/440 queries run (8 failed), 0 portals seen, 0 new companies
+ATS search (ddgs): 9/440 queries run (12 failed), 33 portals seen, 5 new companies · Paytm Payments Services (lever:paytmpayments), Metropolis (greenhouse:metropolis), Reddit (greenhouse:reddit), AccorHotel (smartrecruiters:AccorHotel), Identixweb (keka:identixweb) · STOPPED EARLY (search engine limiting us)
 
-## Tier A (4)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Skema | Business Development Manager - Global Executive MBA (GEMBA) | Dubai · Du · United Arab Emirates | not stated | Yes | not stated | [open](https://careers.flatchr.io/vacancy/xzbpjpoz8219y51y-business-development-manager-global-executive-mba-gemba?partner=32&source=Indeed) |
-| WappCloud Innovations Pvt Ltd | Growth & Customer Success Associate | India | 1+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://in.indeed.com/viewjob?jk=05c02425e511c834) |
-| PepsiCo | Field Sales Management Asst CoordSales | Hp | not stated | Yes | ~₹30–50 LPA (est.) | [open](https://pepsicojobs.com/jobs/488065/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) |
-| PwC India | IN-Manager_SAP PPQM _Enterprise Apps-SAP_ Advisory _Mumbai | Goregaon | not stated | Yes | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498539576) |
-
-## Tier B (17)
+## Tier A (5)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Beshak Solutions Private Limited | Strategy & Special Projects Lead, Beshak | India | 2-4 yrs | – | ₹20–24 LPA | [open](https://in.indeed.com/viewjob?jk=131cf25a5a3623b4) |
-| ReNew | Deputy Manager - B2B Business | Gurugram | not stated | – | ~₹16–26 LPA (est.) | [open](https://www.instahyre.com/job-531013-deputy-manager-b2b-business-at-renew-power-gurgaon/) |
-| Square Yards | Business Development Manager - B2C Sales | Noida | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.instahyre.com/job-535348-business-development-manager-b2c-sales-at-square-yards-noida/) |
-| PhonePe | Manager - Bank Partnerships | Bengaluru | not stated | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4480059159) |
-| EY GDS | Consultant - Business Consulting Risk - National - CNS | Noida | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.instahyre.com/job-538281-consultant-business-consulting-risk-national-cns-at-ey-noida/) |
-| Attero Recycling | Business Development Manager - Non Ferrous Metals | Noida | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.instahyre.com/job-539643-business-development-manager-non-ferrous-metals-at-attero-recycling-noida/) |
-| McKinsey & Company | Delivery Consultant - Product Development | Gurugram | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.instahyre.com/job-532010-delivery-consultant-product-development-at-mckinsey-company-gurgaon/) |
-| EY GDS | Quality Analyst | Gurugram | 0-3 yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497516741) |
-| Heads Up For Tails | Manager - Growth | Gurugram | 2-4 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/heads-up-for-tails-manager-growth-quick-commerce-1750272) |
-| Heads Up For Tails | Associate/Manager - Founder's Office | Gurugram | 2-4 yrs | – | ~₹10–20 LPA (est.) | [open](https://www.iimjobs.com/j/heads-up-for-tails-founders-office-role-strategy-operations-1750278) |
-| Bask HR Consulting | Brand Manager - Innovation & Growth | Bengaluru | 3-6 yrs | – | ₹20–25 LPA | [open](https://www.iimjobs.com/j/brand-manager-innovation-growth-fmcg-1750240) |
-| Rethink Passion | Product Manager | Dubai | 3-12 yrs | – | ₹30–40 LPA | [open](https://www.iimjobs.com/j/rethink-passion-product-manager-fintech-1750318) |
-| BEHTAR TECHNOLOGY PRIVATE LIMITED | Product Manager II / Senior Product Manager | Bengaluru | 4-8 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/lokal-product-manager-iisenior-product-manager-1750253) |
-| Rethink Passion | Business Development Manager | Overseas · International · Dubai | 4-10 yrs | – | not stated | [open](https://www.iimjobs.com/j/rethink-passion-manager-business-development-1750269) |
-| Univest | Growth Manager | Gurugram | 2-3 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/univest-growth-manager-1750181) |
-| EY GDS | Associate Consultant - Assurance - CHS - ASU - TR - Technology Risk - Gurgaon | India | not stated | – | ~₹16–24 LPA (est.) | [open](https://careers.ey.com/ey/job/Gurugram-Associate-Consultant-Assurance-CHS-ASU-TR-Technology-Risk-Gurgaon-HR-122003/1463079833/) |
-| Gramik® | Business Development Executive | Lucknow | 0-1 yrs | – | ~₹10–20 LPA (est.) | [open](https://gramik.keka.com/careers/jobdetails/172548) |
+| Bhavya Steel | Export Business Development Manager | Mumbai | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494255006) |
+| Cybrilla | Associate Product Manager | India | 3+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://cybrilla.recruiterbox.com/jobs/fk0pec5?fjb_hash=ezLpq610) |
+| Arrowster | GTM Leader (Edtech) - Founding member | Bengaluru | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497511446) |
+| Paytm Payments Services | Key Account Manager - Associate - MMB Core - Bengaluru | Bengaluru · Mumbai · Mysore · Pune · Chitradurga · Davanagere · Dharwad · Jagtial · Raichur · Rangareddy · Satara · Belgaum · Bellary | not stated | Yes | ~₹10–20 LPA (est.) | [open](https://jobs.lever.co/paytmpayments/334cb92c-941d-4db3-b00d-e96ed9bb4b13) |
+| Paytm Payments Services | Key Account Manager - Manager -MMB 4, Gurugram | Gurugram | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://jobs.lever.co/paytmpayments/9ba6099f-1f5f-4f24-b220-c5a0821e38bb) |
 
-## Tier C (12)
+## Tier B (13)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| NetCom Learning | Senior Product Manager | India | 5-12 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://netcomlearning.keka.com/careers/jobdetails/149290?source=indeed%20job%20posts) |
-| Deloitte USI | Analyst | Business Analyst | Gurugram | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.instahyre.com/job-531371-analyst-business-analyst-at-deloitte-gurgaon/) |
-| MakeMyTrip | Assistant Manager - CLM Marketing | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.instahyre.com/job-538006-assistant-manager-clm-marketing-at-makemytrip-bangalore/) |
-| Deloitte USI | SR&T Manager, Regulatory & Financial Risk (SG) | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4445725301) |
-| EY GDS | GCET - Associate Analyst | Gurugram | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.instahyre.com/job-535905-gcet-associate-analyst-at-ey-gurgaon/) |
-| Accenture Strategy | Supply Chain Plan&Analyt Associate | Bengaluru | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.instahyre.com/job-535096-supply-chain-plananalyt-associate-at-accenture-2-bangalore/) |
-| KPMG India | Pre-sales Manager | Bengaluru · Gurugram | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.instahyre.com/job-535575-pre-sales-manager-at-kpmg-2-bangalore-gurgaon/) |
-| EY GDS | EY - GDS Consulting - AI And DATA -Azure Databricks-Senior | Bengaluru | 5-8 yrs | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496125491) |
-| Recruise India Consulting | Consultant - IT Deal Advisory | Bengaluru | 5-10 yrs | – | ~₹10–20 LPA (est.) | [open](https://www.iimjobs.com/j/consultant-it-deal-advisory-1750317) |
-| Accenture Strategy | Campaign Management Manager | Mumbai Metropolitan | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498290310) |
-| EY GDS | Assistant Manager - Commercial Contracting | India | 5-8 yrs | – | ~₹26–42 LPA (est.) | [open](https://careers.ey.com/ey/job/Gurgaon-Assistant-Manager-Commercial-Contracting-HR-122010/1462850733/) |
-| MakeMyTrip | Manager - Marketing Analytics | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4490339158) |
+| Accenture Strategy | AADC-Industry & Function-AI & Data-FS Insurance-Associate Manager | Hyderabad | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4490750377) |
+| Flipkart | Assistan Manager-Business Development | Bengaluru | 3-5 yrs | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497727368) |
+| EY GDS | EY-Parthenon Manager, Strategy - Healthcare | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4385030870) |
+| Meta | Account Executive, Model AI API (India) | Gurugram | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498856889) |
+| Accenture Strategy | AADC-Industry & Function-AI & Data-Life Sciences-Consultant | Bengaluru | 4+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498804929) |
+| Sunstone | Program Manager | Gurugram | 1-3 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497524824) |
+| HiringBlaze | Partnerships & Growth Associate | Bengaluru | 1-4 yrs | – | ₹15–28 LPA | [open](https://www.iimjobs.com/j/partnerships-growth-associate-edtech-1750325) |
+| Visa | Sr. Consultant, Technical Product Management (8 to 12 years, Card) | In Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W) |
+| Accenture Strategy | AADC-Industry & Function-AI & Data-CMT Hi-Tech-Manager | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498805817) |
+| Accenture Strategy | AADC-Industry & Function-AI & Data-Retail-Senior Manager | Bengaluru | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498821471) |
+| Paytm Payments Services | Key Account Manager - Team Lead - EDC Premium - Delhi | Delhi · Hyderabad · Tirunelveli | not stated | – | ~₹28–45 LPA (est.) | [open](https://jobs.lever.co/paytmpayments/87536af1-02be-48d3-87e5-9be0446aa9ef) |
+| WPP | Analyst - Strategic Sourcing & Procurement | Andheri · Mumbai | not stated | – | ~₹10–20 LPA (est.) | [open](https://job-boards.greenhouse.io/wpp/jobs/8785658002) |
+| Metropolis | Senior Data Program Manager | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://job-boards.greenhouse.io/metropolis/jobs/7833757003) |
+
+## Tier C (10)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Kwan Ventures | Senior Program Manager – Business Operations | Mumbai Metropolitan | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497740411) |
+| bluCursor Infotech Pvt Ltd | Business Development Manager | Indore | 5+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497728629) |
+| PwC India | Business Analyst  -Technology -Senior Associate-Bangalore | Bengaluru East | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4454117419) |
+| Boston Consulting Group | IT Business & Technical Analysis Manager | Gurugram | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4472578893) |
+| Value Lane Consulting | Business Development Manager | Mumbai | 5-12 yrs | – | ₹15–30 LPA | [open](https://www.iimjobs.com/j/business-development-manager-bporetailecommerce-sales-usuk-markets-1750328) |
+| PwC India | R&R_ Lending Operations – Associate / Senior Associate – Bangalore | Bengaluru East | 3+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4488529914) |
+| Alvarez & Marsal | Manager, Restructuring, BTS - Global Capability Center | Gurugram | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4480516642) |
+| AccorHotel | Business Development Manager  | Mumbai | 5+ yrs | – | ~₹18–32 LPA (est.) | [open](https://jobs.smartrecruiters.com/AccorHotel/744000164488599-business-development-manager-) |
+| Reddit | Growth Manager (Contract) | Remote United Kingdom | 5+ yrs | – | not stated | [open](https://job-boards.greenhouse.io/reddit/jobs/8143702) |
+| Salesforce | Agentforce and Data360 Consumption Lead | India Mumbai | not stated | – | ~₹45–75 LPA (est.) | [open](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Agentforce-and-Data360-Consumption-Lead_JR367548) |
