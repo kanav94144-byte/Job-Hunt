@@ -1,59 +1,70 @@
-# Job Hunt – 2026-12-05 18:24 UTC
+# Job Hunt – 2026-12-05 22:20 UTC
 
-**28 new roles today** · 1359 active on the dashboard
+**39 new roles today** · 1389 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 8319 | 1066 | 69 |
-| hirist | 51 | 7 | 0 |
-| iimjobs | 1583 | 118 | 2 |
-| indeed | 1011 | 397 | 1 |
+| careers portal | 8812 | 1126 | 72 |
+| hirist | 25 | 7 | 0 |
+| iimjobs | 1023 | 118 | 0 |
+| indeed | 1005 | 388 | 1 |
 | instahyre | 1703 | 525 | 7 |
-| linkedin | 542 | 269 | 33 |
+| linkedin | 727 | 372 | 25 |
 
-Auto-watchlist: 400 companies (46 with a readable portal) · added: Arrowster, BuyBuyCart, Bhavya Steel, Cybrilla
+Auto-watchlist: 400 companies (44 with a readable portal) · added: Yani Green Industries, MIT ADT University, futurejobs.ai, Pandit Ventures Private Limited, Route Mobile Limited, Cornwill Realty
 
-ATS search (ddgs): 9/440 queries run (12 failed), 33 portals seen, 5 new companies · Paytm Payments Services (lever:paytmpayments), Metropolis (greenhouse:metropolis), Reddit (greenhouse:reddit), AccorHotel (smartrecruiters:AccorHotel), Identixweb (keka:identixweb) · STOPPED EARLY (search engine limiting us)
+ATS search (ddgs): 17/440 queries run (13 failed), 68 portals seen, 12 new companies · Adalvo (recruitee:adalvo), Metyisag (recruitee:metyisag), AiDASH, Inc. (greenhouse:aidashinc), dunnhumby (greenhouse:dunnhumby), Innovaccer Analytics (workable:innovaccer-analytics), Valsoft Corp (workable:valsoft-corp), INDEGENELIMITED (smartrecruiters:INDEGENELIMITED), Brillio (lever:brillio-2), Razorpay Software Private Limited (greenhouse:razorpaysoftwareprivatelimited), Capco (greenhouse:capco)
 
-## Tier A (5)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Bhavya Steel | Export Business Development Manager | Mumbai | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494255006) |
-| Cybrilla | Associate Product Manager | India | 3+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://cybrilla.recruiterbox.com/jobs/fk0pec5?fjb_hash=ezLpq610) |
-| Arrowster | GTM Leader (Edtech) - Founding member | Bengaluru | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497511446) |
-| Paytm Payments Services | Key Account Manager - Associate - MMB Core - Bengaluru | Bengaluru · Mumbai · Mysore · Pune · Chitradurga · Davanagere · Dharwad · Jagtial · Raichur · Rangareddy · Satara · Belgaum · Bellary | not stated | Yes | ~₹10–20 LPA (est.) | [open](https://jobs.lever.co/paytmpayments/334cb92c-941d-4db3-b00d-e96ed9bb4b13) |
-| Paytm Payments Services | Key Account Manager - Manager -MMB 4, Gurugram | Gurugram | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://jobs.lever.co/paytmpayments/9ba6099f-1f5f-4f24-b220-c5a0821e38bb) |
-
-## Tier B (13)
+## Tier A (6)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Accenture Strategy | AADC-Industry & Function-AI & Data-FS Insurance-Associate Manager | Hyderabad | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4490750377) |
-| Flipkart | Assistan Manager-Business Development | Bengaluru | 3-5 yrs | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497727368) |
-| EY GDS | EY-Parthenon Manager, Strategy - Healthcare | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4385030870) |
-| Meta | Account Executive, Model AI API (India) | Gurugram | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498856889) |
-| Accenture Strategy | AADC-Industry & Function-AI & Data-Life Sciences-Consultant | Bengaluru | 4+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498804929) |
-| Sunstone | Program Manager | Gurugram | 1-3 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497524824) |
-| HiringBlaze | Partnerships & Growth Associate | Bengaluru | 1-4 yrs | – | ₹15–28 LPA | [open](https://www.iimjobs.com/j/partnerships-growth-associate-edtech-1750325) |
-| Visa | Sr. Consultant, Technical Product Management (8 to 12 years, Card) | In Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Consultant--Technical-Product-Management--8-to-12-years--Card-Issuance-_REF090961W) |
-| Accenture Strategy | AADC-Industry & Function-AI & Data-CMT Hi-Tech-Manager | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498805817) |
-| Accenture Strategy | AADC-Industry & Function-AI & Data-Retail-Senior Manager | Bengaluru | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498821471) |
-| Paytm Payments Services | Key Account Manager - Team Lead - EDC Premium - Delhi | Delhi · Hyderabad · Tirunelveli | not stated | – | ~₹28–45 LPA (est.) | [open](https://jobs.lever.co/paytmpayments/87536af1-02be-48d3-87e5-9be0446aa9ef) |
-| WPP | Analyst - Strategic Sourcing & Procurement | Andheri · Mumbai | not stated | – | ~₹10–20 LPA (est.) | [open](https://job-boards.greenhouse.io/wpp/jobs/8785658002) |
-| Metropolis | Senior Data Program Manager | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://job-boards.greenhouse.io/metropolis/jobs/7833757003) |
+| Pandit Ventures Private Limited | Business Growth | Ahmedabad | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498896965) |
+| Cornwill Realty | Analyst – Founder's Office | Mumbai | 0-3 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496152636) |
+| futurejobs.ai | Senior Product Manager – Resident App | Consumer Product | Bengaluru | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496164907) |
+| Yani Green Industries | Business Development Manager | Bikaner | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496135489) |
+| MIT ADT University | Program Manager - Research Alliances | Pune | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497387187) |
+| Drishti IAS | Executive - Business Development | India | 0-4 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://jobs.pitchnhire.com/groupdrishti.in/executive-business-development-JlZtx/019ea5ca-a9d7-7ca7-9ea7-809a5a5c1c7d) |
 
-## Tier C (10)
+## Tier B (25)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Kwan Ventures | Senior Program Manager – Business Operations | Mumbai Metropolitan | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497740411) |
-| bluCursor Infotech Pvt Ltd | Business Development Manager | Indore | 5+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497728629) |
-| PwC India | Business Analyst  -Technology -Senior Associate-Bangalore | Bengaluru East | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4454117419) |
-| Boston Consulting Group | IT Business & Technical Analysis Manager | Gurugram | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4472578893) |
-| Value Lane Consulting | Business Development Manager | Mumbai | 5-12 yrs | – | ₹15–30 LPA | [open](https://www.iimjobs.com/j/business-development-manager-bporetailecommerce-sales-usuk-markets-1750328) |
-| PwC India | R&R_ Lending Operations – Associate / Senior Associate – Bangalore | Bengaluru East | 3+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4488529914) |
-| Alvarez & Marsal | Manager, Restructuring, BTS - Global Capability Center | Gurugram | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4480516642) |
-| AccorHotel | Business Development Manager  | Mumbai | 5+ yrs | – | ~₹18–32 LPA (est.) | [open](https://jobs.smartrecruiters.com/AccorHotel/744000164488599-business-development-manager-) |
-| Reddit | Growth Manager (Contract) | Remote United Kingdom | 5+ yrs | – | not stated | [open](https://job-boards.greenhouse.io/reddit/jobs/8143702) |
-| Salesforce | Agentforce and Data360 Consumption Lead | India Mumbai | not stated | – | ~₹45–75 LPA (est.) | [open](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Mumbai/Agentforce-and-Data360-Consumption-Lead_JR367548) |
+| Kissht | Product Manager | Mumbai | 1-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498547225) |
+| Capco | Knowledge Graph & Semantics Consultant | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8258685) |
+| FRND | Product Manager | Bengaluru | 3-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498504621) |
+| Capco | Lead Data Analytics Consultant | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/7573808) |
+| Capco | Senior Data Modelling Consultant | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/7570751) |
+| Vedantu | Growth Product Manager | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497509115) |
+| Capco | Senior AI Product Manager - Product & Experience | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/7838505) |
+| Capco | AI Business Consulting Lead- Wealth & Asset Management  | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/7988635) |
+| Capco | AI Programme Manager - Wealth & Asset Management  | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/7988542) |
+| Capco | Transformation Consultant – Corporate & Institutional Banking and Lending | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8303213) |
+| Capco | AI Business Consultant / Senior Consultant -Wealth & Asset Management  | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/7988554) |
+| Capco | CX Transformation Specialist  - Product & Experience | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8088975) |
+| Capco | Aladdin platform consultant  | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8001028) |
+| Capco | Platform consultant - BA/PM | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8102924) |
+| Capco | Management Consultant – Commercial & Specialty Insurance | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/7658016) |
+| Capco | Management Consultant - AML Investigations, Sanctions & Fraud | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8416581) |
+| Capco | Management Consultant - Financial Risk | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8416615) |
+| Capco | AI Governance / Ethical AI Specialist | India | not stated | – | ~₹10–20 LPA (est.) | [open](https://job-boards.greenhouse.io/capco/jobs/8284202) |
+| Capco | Management Consultant - Non-Financial / Operational Risk  | Uk London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8416623) |
+| Capco | Associate Talent Programme 2027 | Singapore Singapore | not stated | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8333467) |
+| Infopro Learning | Programme Manager, Learning Change and Transformation | Onsite - Noida, India | Open to India-based candidates only | Noida | not stated | – | ~₹18–32 LPA (est.) | [open](https://infoprolearning.recruitee.com/o/programme-manager-learning-change-and-transformation-onsite-noida-india-open-to-india-based-candidates-only) |
+| Razorpay Software Private Limited | Product Manager II | Bengaluru | 4+ yrs | – | ~₹18–32 LPA (est.) | [open](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751768005) |
+| Razorpay Software Private Limited | Product Manager II - AI  | Bengaluru | 3-6 yrs | – | ~₹18–32 LPA (est.) | [open](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005) |
+| dunnhumby | Strategic Projects & Analytics Lead - Tesco Media | London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/dunnhumby/jobs/8003826003) |
+| INDEGENELIMITED | AI/NLP Manager  | Bengaluru | 4-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://jobs.smartrecruiters.com/INDEGENELIMITED/6000000001583844-ai-nlp-manager-) |
+
+## Tier C (8)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Amazon | Area Manager, Inbound Operations | Hyderabad | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4455780846) |
+| PepsiCo | Senior Manager - GCC Network Design Modeler | Hyderabad | not stated | – | ~₹45–75 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4476028884) |
+| Capco | Data & AI Strategy Consultant - Manager/Senior Manager | Uk London | 5+ yrs | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/7570849) |
+| Capco | Senior Consultant - AI Product Owner | Singapore | 5+ yrs | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8280794) |
+| Capco | Senior Custody Transformation Project Manager | Singapore | 5+ yrs | – | not stated | [open](https://job-boards.greenhouse.io/capco/jobs/8385115) |
+| Capco | Product Manager | India Bengaluru | 5-8 yrs | – | ~₹18–32 LPA (est.) | [open](https://job-boards.greenhouse.io/capco/jobs/8045191) |
+| Valsoft Corp | Business Development (Europe) - Exeevo Lifesciences CRM |  | 5-10 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/8F25AD8453) |
+| Valsoft Corp | Business Development Manager |  | 5+ yrs | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/69CEE28337) |
