@@ -231,7 +231,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 130,
+  "hits": 132,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -626,7 +626,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 24,
+  "hits": 25,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -726,15 +726,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "CloudThat": {
-  "first_seen": "2026-11-25",
-  "hits": 4,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager - B2B (Individual Contributor) WFO"
-  ],
-  "last_hit": "2026-11-25"
  },
  "Coats": {
   "first_seen": "2026-12-04",
@@ -908,7 +899,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 50,
+  "hits": 53,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -961,7 +952,7 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 164,
+  "hits": 166,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
@@ -1021,6 +1012,24 @@
    "Group Product Manager, Payments APAC"
   ],
   "last_hit": "2026-12-03"
+ },
+ "EVERSANA": {
+  "first_seen": "2026-12-06",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Associate Consultant-HTA"
+  ],
+  "last_hit": "2026-12-06"
+ },
+ "EXL": {
+  "first_seen": "2026-12-06",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Project Manager with AI Skills"
+  ],
+  "last_hit": "2026-12-06"
  },
  "Eaton": {
   "first_seen": "2026-10-17",
@@ -1454,15 +1463,6 @@
   ],
   "last_hit": "2026-12-04"
  },
- "HSBC": {
-  "first_seen": "2026-11-07",
-  "hits": 5,
-  "band": "unknown",
-  "titles": [
-   "Product Manager - Global Trade Solutions"
-  ],
-  "last_hit": "2026-11-25"
- },
  "Handshake": {
   "first_seen": "2026-11-30",
   "hits": 1,
@@ -1541,15 +1541,6 @@
    "Assistant Manager – Studio Operations & Founder's Office"
   ],
   "last_hit": "2026-12-02"
- },
- "HriZen": {
-  "first_seen": "2026-11-24",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Product Owner"
-  ],
-  "last_hit": "2026-11-25"
  },
  "HyrMe": {
   "first_seen": "2026-10-21",
@@ -1690,7 +1681,7 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 34,
+  "hits": 35,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
@@ -1786,12 +1777,12 @@
  },
  "JioStar": {
   "first_seen": "2026-09-23",
-  "hits": 45,
+  "hits": 46,
   "band": "unknown",
   "titles": [
    "Senior Product Manager (Ads)"
   ],
-  "last_hit": "2026-12-04"
+  "last_hit": "2026-12-06"
  },
  "Jobizo": {
   "first_seen": "2026-11-30",
@@ -1867,7 +1858,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 15,
+  "hits": 16,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2328,15 +2319,6 @@
   ],
   "last_hit": "2026-12-03"
  },
- "NTT DATA": {
-  "first_seen": "2026-10-27",
-  "hits": 7,
-  "band": "unknown",
-  "titles": [
-   "Business Development Advisor"
-  ],
-  "last_hit": "2026-11-25"
- },
  "NYU SOFT SOLUTIONS": {
   "first_seen": "2026-11-30",
   "hits": 1,
@@ -2580,7 +2562,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 57,
+  "hits": 70,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2691,7 +2673,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 11,
+  "hits": 12,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2929,7 +2911,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 20,
+  "hits": 21,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3204,7 +3186,7 @@
  },
  "SquadStack": {
   "first_seen": "2026-11-30",
-  "hits": 19,
+  "hits": 20,
   "band": "unknown",
   "titles": [
    "AI Agent Product Manager"
@@ -3634,6 +3616,21 @@
   },
   "via": "ats-dork"
  },
+ "Twilio": {
+  "first_seen": "2026-12-06",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Senior Manager, Strategic Accounts Asia"
+  ],
+  "last_hit": "2026-12-06",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "twilio",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "UCMT Labs": {
   "first_seen": "2026-12-02",
   "hits": 1,
@@ -3662,6 +3659,15 @@
    "Client Partnerships Professional"
   ],
   "last_hit": "2026-12-04"
+ },
+ "USP": {
+  "first_seen": "2026-12-06",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Associate Product Manager/Product Manager (Reference Standards)"
+  ],
+  "last_hit": "2026-12-06"
  },
  "Uffizio": {
   "first_seen": "2026-12-03",
