@@ -25,15 +25,6 @@
   ],
   "last_hit": "2026-11-26"
  },
- "8th Element": {
-  "first_seen": "2026-11-25",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Product Manager - AI Solutions"
-  ],
-  "last_hit": "2026-11-25"
- },
  "8views": {
   "first_seen": "2026-12-03",
   "hits": 0,
@@ -240,7 +231,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 128,
+  "hits": 130,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -255,15 +246,6 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-11-29"
- },
- "Allergan Aesthetics, an AbbVie Company": {
-  "first_seen": "2026-11-25",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "AA Product Manager"
-  ],
-  "last_hit": "2026-11-25"
  },
  "Allkenso": {
   "first_seen": "2026-11-27",
@@ -453,6 +435,21 @@
   },
   "via": "ats-dork"
  },
+ "BLAST": {
+  "first_seen": "2026-12-06",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Operations Manager"
+  ],
+  "last_hit": "2026-12-06",
+  "ats": {
+   "type": "workable",
+   "tenant": "blast",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "BabySatwa | Ayurvedic Baby Care Brand | Suvarna Prashan & Natural Baby Products": {
   "first_seen": "2026-11-26",
   "hits": 1,
@@ -525,15 +522,6 @@
   ],
   "last_hit": "2026-12-05"
  },
- "Billion BaseCamp": {
-  "first_seen": "2026-11-25",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Associate: Founder's Office"
-  ],
-  "last_hit": "2026-11-25"
- },
  "BitScale": {
   "first_seen": "2026-11-27",
   "hits": 1,
@@ -542,15 +530,6 @@
    "Sales Manager - B2B SaaS"
   ],
   "last_hit": "2026-11-27"
- },
- "Biz2X": {
-  "first_seen": "2026-11-25",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Product Manager – Business Credit Cards & Lending (US)"
-  ],
-  "last_hit": "2026-11-25"
  },
  "Blue Dart": {
   "first_seen": "2026-12-03",
@@ -647,7 +626,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 23,
+  "hits": 24,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -929,7 +908,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 47,
+  "hits": 50,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -982,7 +961,7 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 162,
+  "hits": 164,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
@@ -1168,12 +1147,12 @@
  },
  "Expertrons": {
   "first_seen": "2026-11-12",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Business Co-founder"
   ],
-  "last_hit": "2026-11-29"
+  "last_hit": "2026-12-06"
  },
  "FRND": {
   "first_seen": "2026-10-30",
@@ -1711,7 +1690,7 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 33,
+  "hits": 34,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
@@ -1888,7 +1867,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 14,
+  "hits": 15,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2070,12 +2049,12 @@
  },
  "Loan2grow Fincap Pvt Ltd": {
   "first_seen": "2026-11-27",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Business Development Manager – Education Fee Financing"
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-06"
  },
  "Lokal App": {
   "first_seen": "2026-12-03",
@@ -2545,6 +2524,15 @@
   ],
   "last_hit": "2026-11-29"
  },
+ "Otavo.ai": {
+  "first_seen": "2026-12-06",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Founder's office"
+  ],
+  "last_hit": "2026-12-06"
+ },
  "Ounsh Ventures": {
   "first_seen": "2026-12-02",
   "hits": 1,
@@ -2592,7 +2580,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 44,
+  "hits": 57,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2703,7 +2691,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 10,
+  "hits": 11,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2941,7 +2929,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 19,
+  "hits": 20,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3216,7 +3204,7 @@
  },
  "SquadStack": {
   "first_seen": "2026-11-30",
-  "hits": 18,
+  "hits": 19,
   "band": "unknown",
   "titles": [
    "AI Agent Product Manager"
@@ -3551,6 +3539,15 @@
    "Alliances & Partnerships Manager"
   ],
   "last_hit": "2026-12-02"
+ },
+ "TransGanization": {
+  "first_seen": "2026-12-06",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Management Consultant"
+  ],
+  "last_hit": "2026-12-06"
  },
  "TransPerfect": {
   "first_seen": "2026-12-03",
@@ -3899,6 +3896,23 @@
   "ats": {
    "type": "greenhouse",
    "tenant": "wpp",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
+ "WPP Media": {
+  "first_seen": "2026-12-06",
+  "hits": 9,
+  "band": "unknown",
+  "titles": [
+   "Associate, Marketplace and Partnerships",
+   "Manager, Marketplace and Partnerships",
+   "Manager, Marketplace &Partnership, India"
+  ],
+  "last_hit": "2026-12-06",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "wppmedia",
    "harvested": true
   },
   "via": "ats-dork"
