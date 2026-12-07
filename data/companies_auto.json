@@ -16,15 +16,6 @@
   },
   "via": "ats-dork"
  },
- "6sense": {
-  "first_seen": "2026-11-16",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Product Manager III"
-  ],
-  "last_hit": "2026-11-26"
- },
  "8views": {
   "first_seen": "2026-12-03",
   "hits": 0,
@@ -239,7 +230,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 135,
+  "hits": 138,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -263,6 +254,23 @@
    "Quantum Academy & Learning Strategy Lead (Equity Only | Founding Team Member)"
   ],
   "last_hit": "2026-11-27"
+ },
+ "AlphaSense": {
+  "first_seen": "2026-12-07",
+  "hits": 4,
+  "band": "unknown",
+  "titles": [
+   "Business Analyst II",
+   "Business Analyst II",
+   "Business Analyst II"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "alphasense",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Altroz Technologies Pvt Ltd.": {
   "first_seen": "2026-11-17",
@@ -352,12 +360,12 @@
  },
  "Articore Group": {
   "first_seen": "2026-12-04",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Brand Manager"
   ],
-  "last_hit": "2026-12-04",
+  "last_hit": "2026-12-07",
   "ats": {
    "type": "workable",
    "tenant": "articore-group",
@@ -505,12 +513,12 @@
  },
  "BitScale": {
   "first_seen": "2026-11-27",
-  "hits": 1,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Sales Manager - B2B SaaS"
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-07"
  },
  "Blue Dart": {
   "first_seen": "2026-12-03",
@@ -529,6 +537,25 @@
    "Product Manager - Transactions"
   ],
   "last_hit": "2026-12-01"
+ },
+ "BlueberryLabsPrivateLimited": {
+  "first_seen": "2026-12-07",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Business analyst",
+   "Business analyst ( Team Lead)",
+   "Business analyst Keywords ( Team Lead)"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "BlueberryLabsPrivateLimited",
+   "harvested": true,
+   "company_id": "BlueberryLabsPrivateLimited",
+   "country": "in"
+  },
+  "via": "ats-dork"
  },
  "Bosch": {
   "first_seen": "2026-11-09",
@@ -607,7 +634,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 26,
+  "hits": 27,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -664,6 +691,21 @@
   ],
   "last_hit": "2026-12-04"
  },
+ "Ciff": {
+  "first_seen": "2026-12-07",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Partnerships Manager, Climate"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "workable",
+   "tenant": "ciff",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Cisco": {
   "first_seen": "2026-12-01",
   "hits": 2,
@@ -701,7 +743,7 @@
  },
  "Cloudstuff": {
   "first_seen": "2026-12-07",
-  "hits": 0,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Performance Marketing Lead (Growth & Operations) - B.Tech"
@@ -812,15 +854,6 @@
   },
   "via": "ats-dork"
  },
- "DBS Bank": {
-  "first_seen": "2026-10-09",
-  "hits": 399,
-  "band": "unknown",
-  "titles": [
-   "Senior Associate, Product Manager Loan Against Property , Consumer Banking Group"
-  ],
-  "last_hit": "2026-11-26"
- },
  "DEC PROPERTY MANAGEMENT INDIA PVT. LTD": {
   "first_seen": "2026-12-02",
   "hits": 1,
@@ -877,7 +910,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 55,
+  "hits": 58,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -919,9 +952,24 @@
   ],
   "last_hit": "2026-11-27"
  },
+ "DoorDash India": {
+  "first_seen": "2026-12-07",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Operations Manager, Customer Experience"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "doordashindia",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 168,
+  "hits": 170,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
@@ -1071,6 +1119,21 @@
   ],
   "last_hit": "2026-12-02"
  },
+ "Emergent Labs": {
+  "first_seen": "2026-12-07",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Growth Manager - Performance (YouTube & Programmatic)"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "emergentlabsinc",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Emma Sleep": {
   "first_seen": "2026-12-04",
   "hits": 2,
@@ -1083,6 +1146,38 @@
   "ats": {
    "type": "lever",
    "tenant": "emma-sleep",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
+ "Enterpret": {
+  "first_seen": "2026-12-07",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Founder’s Office: Revenue Operations & Systems (RevOps)"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "enterpret",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
+ "Ethos Life": {
+  "first_seen": "2026-12-07",
+  "hits": 3,
+  "band": "unknown",
+  "titles": [
+   "Customer Operations Lead",
+   "Lifecycle Operations Manager",
+   "Manager, Strategy & Business Operations"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "ethoslife",
    "harvested": true
   },
   "via": "ats-dork"
@@ -1107,12 +1202,12 @@
  },
  "Expertrons": {
   "first_seen": "2026-11-12",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Business Co-founder"
   ],
-  "last_hit": "2026-12-06"
+  "last_hit": "2026-12-07"
  },
  "FRND": {
   "first_seen": "2026-10-30",
@@ -1199,15 +1294,6 @@
   ],
   "last_hit": "2026-12-07"
  },
- "Forasoftware Group": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Marketing Strategist"
-  ],
-  "last_hit": "2026-11-27"
- },
  "Foyr": {
   "first_seen": "2026-12-01",
   "hits": 1,
@@ -1229,6 +1315,21 @@
   "ats": {
    "type": "recruitee",
    "tenant": "framestore",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
+ "Freehand": {
+  "first_seen": "2026-12-07",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "AI Deployment Strategist (India)"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "ashby",
+   "tenant": "freehand",
    "harvested": true
   },
   "via": "ats-dork"
@@ -1395,15 +1496,6 @@
   ],
   "last_hit": "2026-12-05"
  },
- "GrayQuest": {
-  "first_seen": "2026-11-17",
-  "hits": 4,
-  "band": "unknown",
-  "titles": [
-   "Senior Business Development Manager"
-  ],
-  "last_hit": "2026-11-26"
- },
  "Greenecolink Private Limited": {
   "first_seen": "2026-12-04",
   "hits": 1,
@@ -1415,12 +1507,12 @@
  },
  "HCLTech": {
   "first_seen": "2026-10-29",
-  "hits": 18,
+  "hits": 19,
   "band": "unknown",
   "titles": [
    "AI Advisory -Deputy Manager"
   ],
-  "last_hit": "2026-12-04"
+  "last_hit": "2026-12-07"
  },
  "Handshake": {
   "first_seen": "2026-11-30",
@@ -1595,12 +1687,12 @@
  },
  "Indegene": {
   "first_seen": "2026-10-30",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Associate Manager - Strategic Initiatives"
   ],
-  "last_hit": "2026-11-30"
+  "last_hit": "2026-12-07"
  },
  "Indofast Energy": {
   "first_seen": "2026-12-01",
@@ -1662,16 +1754,6 @@
   },
   "via": "ats-dork"
  },
- "Intas Pharmaceuticals Ltd": {
-  "first_seen": "2026-11-26",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Product Manager - Arron",
-   "Group Product Manager - Wish"
-  ],
-  "last_hit": "2026-11-26"
- },
  "Inveris Solutions LLP": {
   "first_seen": "2026-12-01",
   "hits": 1,
@@ -1692,12 +1774,12 @@
  },
  "Jagex Limited": {
   "first_seen": "2026-12-02",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Strategy Manager"
   ],
-  "last_hit": "2026-12-02",
+  "last_hit": "2026-12-07",
   "ats": {
    "type": "workable",
    "tenant": "jagex-limited",
@@ -1777,15 +1859,6 @@
   ],
   "last_hit": "2026-12-03"
  },
- "KITES INDIA": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "CSR & Partnership Manager"
-  ],
-  "last_hit": "2026-11-27"
- },
  "Karma Primary Healthcare": {
   "first_seen": "2026-12-04",
   "hits": 1,
@@ -1797,7 +1870,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 18,
+  "hits": 19,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -1938,12 +2011,12 @@
  },
  "Laundryheap": {
   "first_seen": "2026-12-06",
-  "hits": 2,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Affiliate & Partnerships Manager - CJ Specialist (D2C / On-Demand)"
   ],
-  "last_hit": "2026-12-06",
+  "last_hit": "2026-12-07",
   "ats": {
    "type": "workable",
    "tenant": "laundryheap-2",
@@ -2021,13 +2094,13 @@
  },
  "Lokal App": {
   "first_seen": "2026-12-03",
-  "hits": 0,
+  "hits": 1,
   "band": "unknown",
   "titles": [
    "Strategy Manager Gyan TV ( Growth & Revenue )",
    "Video Content Creator & Content Strategist -Matrimony"
   ],
-  "last_hit": "2026-12-03",
+  "last_hit": "2026-12-07",
   "ats": {
    "type": "workable",
    "tenant": "lokal-app",
@@ -2095,15 +2168,6 @@
    "Assistant Category Manager - EMR and Depot"
   ],
   "last_hit": "2026-12-04"
- },
- "MHP – A Porsche Company": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Associate / Senior Associate – Strategy"
-  ],
-  "last_hit": "2026-11-27"
  },
  "MIT ADT University": {
   "first_seen": "2026-12-05",
@@ -2270,16 +2334,16 @@
  },
  "Michael Page": {
   "first_seen": "2026-11-19",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "AGM/DGM: Corporate Strategy & New Projects"
   ],
-  "last_hit": "2026-12-01"
+  "last_hit": "2026-12-07"
  },
  "Minderacraft": {
   "first_seen": "2026-12-07",
-  "hits": 0,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Senior Business Development Lead - Retail Tech"
@@ -2300,15 +2364,6 @@
    "Senior Growth Consultant - FMCG/CPG"
   ],
   "last_hit": "2026-11-30"
- },
- "Morphogenesis": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Manager, Founder's Office"
-  ],
-  "last_hit": "2026-11-27"
  },
  "Mosaicwellness": {
   "first_seen": "2026-12-04",
@@ -2423,15 +2478,6 @@
   ],
   "last_hit": "2026-12-01"
  },
- "Niche Agriculture and Pharmaceuticals Ltd": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Product Manager – Wellness Brand"
-  ],
-  "last_hit": "2026-11-27"
- },
  "NielsenIQ": {
   "first_seen": "2026-12-04",
   "hits": 1,
@@ -2466,15 +2512,6 @@
    "Associate Consultant, Sec Fin"
   ],
   "last_hit": "2026-11-30"
- },
- "Northrop Management Private limited": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Founders Office"
-  ],
-  "last_hit": "2026-11-27"
  },
  "Ntech IT Solutions Private Limited": {
   "first_seen": "2026-11-28",
@@ -2564,15 +2601,6 @@
   ],
   "last_hit": "2026-12-02"
  },
- "PATH IN AI": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-11-27"
- },
  "PTC": {
   "first_seen": "2026-12-01",
   "hits": 1,
@@ -2619,7 +2647,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 83,
+  "hits": 96,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2730,7 +2758,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 13,
+  "hits": 14,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2822,6 +2850,15 @@
   },
   "via": "ats-dork"
  },
+ "Racewin Group": {
+  "first_seen": "2026-12-07",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager (BDM)"
+  ],
+  "last_hit": "2026-12-07"
+ },
  "RagaAI Inc": {
   "first_seen": "2026-12-06",
   "hits": 1,
@@ -2848,6 +2885,23 @@
    "Functional Consultant - Microsoft Dynamics CRM"
   ],
   "last_hit": "2026-12-07"
+ },
+ "Raydar": {
+  "first_seen": "2026-12-07",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Chief of Staff",
+   "Founding Deployment Strategist",
+   "Implementation Program Manager"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "workable",
+   "tenant": "raydar",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Razorpay Software Private Limited": {
   "first_seen": "2026-12-05",
@@ -2922,15 +2976,6 @@
   },
   "via": "ats-dork"
  },
- "Ridhira Group - Building World's largest Wellness Communities": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "B2B Outreach Partners"
-  ],
-  "last_hit": "2026-11-27"
- },
  "Route Mobile Limited": {
   "first_seen": "2026-12-05",
   "hits": 1,
@@ -2942,14 +2987,14 @@
  },
  "SAP Fioneer": {
   "first_seen": "2026-12-02",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Business Module Expert - Banking Functional Consultant-Bangalore, India",
    "Business Module Expert- Banking Technical Consultant- Bangalore, India",
    "Engagement Lead - Core Banking & Payments Transformation"
   ],
-  "last_hit": "2026-12-02",
+  "last_hit": "2026-12-07",
   "ats": {
    "type": "workable",
    "tenant": "fioneer",
@@ -2959,7 +3004,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 22,
+  "hits": 23,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3045,14 +3090,14 @@
   },
   "via": "ats-dork"
  },
- "Samarthya Financial Services Pvt Ltd": {
-  "first_seen": "2026-11-27",
+ "Sangini Group": {
+  "first_seen": "2026-12-07",
   "hits": 1,
   "band": "unknown",
   "titles": [
-   "Operations & Strategy Analyst"
+   "MARKETING EXECUTIVE - DESIGN & CONTENT STRATEGY."
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-07"
  },
  "Satya Retail": {
   "first_seen": "2026-11-30",
@@ -3094,14 +3139,14 @@
  },
  "ServiceNow": {
   "first_seen": "2026-12-02",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Sr Staff Inbound Product Manager",
    "Sr. Advisory Solution Consultant - CRM & Industry Workflows (BFSI)",
    "Advisory Specialist Solutions Consultant"
   ],
-  "last_hit": "2026-12-02",
+  "last_hit": "2026-12-07",
   "ats": {
    "type": "smartrecruiters",
    "tenant": "ServiceNow",
@@ -3128,6 +3173,22 @@
    "Senior Manager - Business Development"
   ],
   "last_hit": "2026-12-03"
+ },
+ "SigNoz": {
+  "first_seen": "2026-12-07",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "ex-Founders",
+   "Product Manager, Open Source Growth"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "ashby",
+   "tenant": "SigNoz",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Skema": {
   "first_seen": "2026-12-05",
@@ -3236,7 +3297,7 @@
  },
  "SquadStack": {
   "first_seen": "2026-11-30",
-  "hits": 21,
+  "hits": 22,
   "band": "unknown",
   "titles": [
    "AI Agent Product Manager"
@@ -3349,15 +3410,6 @@
    "Product Manager AI"
   ],
   "last_hit": "2026-11-28"
- },
- "THREATMODELER SOFTWARE INDIA PRIVATE LIMITED": {
-  "first_seen": "2026-11-27",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "AI Product Manager"
-  ],
-  "last_hit": "2026-11-27"
  },
  "TI Steps": {
   "first_seen": "2026-11-24",
@@ -3552,25 +3604,6 @@
    "Digital Growth & Performance Marketing Manager"
   ],
   "last_hit": "2026-12-02"
- },
- "Tracxn Technologies Ltd": {
-  "first_seen": "2026-11-23",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "AI Strategy & Research Manager",
-   "AI Product Strategist"
-  ],
-  "last_hit": "2026-11-26"
- },
- "Trail": {
-  "first_seen": "2026-11-25",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Enterprise GTM Senior Associate"
-  ],
-  "last_hit": "2026-11-26"
  },
  "TranZact": {
   "first_seen": "2026-12-01",
@@ -3854,14 +3887,14 @@
  },
  "Valsoft Corp": {
   "first_seen": "2026-12-05",
-  "hits": 2,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Business Development Manager",
    "Business Development Manager",
    "Business Development Manager"
   ],
-  "last_hit": "2026-12-05",
+  "last_hit": "2026-12-07",
   "ats": {
    "type": "workable",
    "tenant": "valsoft-corp",
@@ -3946,6 +3979,15 @@
    "Program Manager – OPD Operations"
   ],
   "last_hit": "2026-12-03"
+ },
+ "Vrata Tech Solutions (VTS)": {
+  "first_seen": "2026-12-07",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-07"
  },
  "WNSGlobalServices144": {
   "first_seen": "2026-12-04",
@@ -4043,6 +4085,21 @@
   ],
   "last_hit": "2026-12-05"
  },
+ "Wati Dot I O": {
+  "first_seen": "2026-12-07",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Revenue Strategy & Planning Lead, India"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "workable",
+   "tenant": "wati-dot-i-o",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "WeLearn India": {
   "first_seen": "2026-12-02",
   "hits": 1,
@@ -4135,13 +4192,13 @@
  },
  "YouTrip": {
   "first_seen": "2026-12-06",
-  "hits": 2,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Business Development Manager, YouBiz",
    "Senior Associate, Strategy & Commercial"
   ],
-  "last_hit": "2026-12-06",
+  "last_hit": "2026-12-07",
   "ats": {
    "type": "workable",
    "tenant": "youtrip",
@@ -4202,6 +4259,22 @@
    "Sales Strategy Lead"
   ],
   "last_hit": "2026-12-02"
+ },
+ "Zinier": {
+  "first_seen": "2026-12-07",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Associate / Member - Founder's Office",
+   "Founders Office, UK"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "zinier",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Zorpa.Ai": {
   "first_seen": "2026-11-26",
@@ -4317,5 +4390,22 @@
    "Program Manager - New City Launch"
   ],
   "last_hit": "2026-12-07"
+ },
+ "xponentiate": {
+  "first_seen": "2026-12-07",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Chief of Staff",
+   "Chief of Staff",
+   "Engagement Manager - Healthcare Strategy & Commercial Due Diligence"
+  ],
+  "last_hit": "2026-12-07",
+  "ats": {
+   "type": "workable",
+   "tenant": "xponentiate",
+   "harvested": true
+  },
+  "via": "ats-dork"
  }
 }
