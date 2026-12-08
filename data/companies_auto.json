@@ -187,7 +187,7 @@
  },
  "Aditya Birla Group": {
   "first_seen": "2026-12-08",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Lead Supply Chain, Emerging Growth Opportunities"
@@ -239,7 +239,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 141,
+  "hits": 144,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -410,12 +410,12 @@
  },
  "Axis My India": {
   "first_seen": "2026-12-03",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Strategic EA to CMD"
   ],
-  "last_hit": "2026-12-03"
+  "last_hit": "2026-12-08"
  },
  "BEHTAR TECHNOLOGY PRIVATE LIMITED": {
   "first_seen": "2026-12-03",
@@ -548,6 +548,15 @@
   },
   "via": "ats-dork"
  },
+ "Bluecrux": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Strategy and AI Solutions Associate"
+  ],
+  "last_hit": "2026-12-08"
+ },
  "Bosch": {
   "first_seen": "2026-11-09",
   "hits": 9,
@@ -614,18 +623,18 @@
   ],
   "last_hit": "2026-12-02"
  },
- "Cadila Pharmaceuticals Limited": {
-  "first_seen": "2026-11-28",
+ "Calibren Technologies Private Limited": {
+  "first_seen": "2026-12-08",
   "hits": 1,
   "band": "unknown",
   "titles": [
-   "Product Manager"
+   "Business Development Manager - IT Infrastructure, Experience: 4 – 6 Years"
   ],
-  "last_hit": "2026-11-28"
+  "last_hit": "2026-12-08"
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 28,
+  "hits": 29,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -663,15 +672,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "Cargill": {
-  "first_seen": "2026-10-07",
-  "hits": 10,
-  "band": "unknown",
-  "titles": [
-   "Strategic Agri & Trading Business Development Manager"
-  ],
-  "last_hit": "2026-11-27"
  },
  "Catenon India": {
   "first_seen": "2026-12-04",
@@ -773,6 +773,15 @@
    "Product Manager - AI/Platform"
   ],
   "last_hit": "2026-11-30"
+ },
+ "Cooee": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Representative"
+  ],
+  "last_hit": "2026-12-08"
  },
  "Corenza": {
   "first_seen": "2026-12-01",
@@ -881,15 +890,6 @@
   ],
   "last_hit": "2026-12-06"
  },
- "Das Writing Services Pvt. Ltd.": {
-  "first_seen": "2026-11-28",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager / Sales Manager (B2B)"
-  ],
-  "last_hit": "2026-11-28"
- },
  "DataM Intelligence": {
   "first_seen": "2026-12-03",
   "hits": 1,
@@ -901,7 +901,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 61,
+  "hits": 64,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -925,14 +925,20 @@
   ],
   "last_hit": "2026-12-08"
  },
- "Doceree": {
-  "first_seen": "2026-11-26",
-  "hits": 2,
+ "Dnb": {
+  "first_seen": "2026-12-08",
+  "hits": 3,
   "band": "unknown",
   "titles": [
-   "Manager - Strategy"
+   "Strategic Account Planner (R-20237)"
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-08",
+  "ats": {
+   "type": "lever",
+   "tenant": "dnb",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "DoorDash India": {
   "first_seen": "2026-12-07",
@@ -951,7 +957,7 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 172,
+  "hits": 174,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
@@ -993,15 +999,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "E2M Solutions": {
-  "first_seen": "2026-11-28",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Chief of Staff"
-  ],
-  "last_hit": "2026-11-28"
  },
  "EBANX": {
   "first_seen": "2026-12-03",
@@ -1091,6 +1088,15 @@
    "Business Manager - Corporate Strategy"
   ],
   "last_hit": "2026-12-04"
+ },
+ "Elixir Consulting": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager - Strategy & M&A"
+  ],
+  "last_hit": "2026-12-08"
  },
  "Emapta Global": {
   "first_seen": "2026-12-02",
@@ -1191,6 +1197,15 @@
   ],
   "last_hit": "2026-12-07"
  },
+ "Export Genius": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Specialist"
+  ],
+  "last_hit": "2026-12-08"
+ },
  "FRND": {
   "first_seen": "2026-10-30",
   "hits": 7,
@@ -1202,14 +1217,14 @@
  },
  "Fairdealmarket": {
   "first_seen": "2026-12-03",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Product Marketing Executive – Revenue & Growth",
    "Product Marketing Manager – Revenue & Growth",
    "Program Manager - Category Analytics"
   ],
-  "last_hit": "2026-12-03",
+  "last_hit": "2026-12-08",
   "ats": {
    "type": "keka",
    "tenant": "fairdealmarket",
@@ -1417,6 +1432,15 @@
   ],
   "last_hit": "2026-12-01"
  },
+ "Gnani Innovations": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Growth Marketing Manager"
+  ],
+  "last_hit": "2026-12-08"
+ },
  "Gohighlevel": {
   "first_seen": "2026-12-03",
   "hits": 2,
@@ -1495,12 +1519,12 @@
  },
  "HCLTech": {
   "first_seen": "2026-10-29",
-  "hits": 19,
+  "hits": 20,
   "band": "unknown",
   "titles": [
    "AI Advisory -Deputy Manager"
   ],
-  "last_hit": "2026-12-07"
+  "last_hit": "2026-12-08"
  },
  "Handshake": {
   "first_seen": "2026-11-30",
@@ -1563,12 +1587,12 @@
  },
  "Hexalog": {
   "first_seen": "2026-12-07",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "AI Product Manager"
   ],
-  "last_hit": "2026-12-07"
+  "last_hit": "2026-12-08"
  },
  "Hirepedia": {
   "first_seen": "2026-11-18",
@@ -1596,15 +1620,6 @@
    "Assistant Manager – Studio Operations & Founder's Office"
   ],
   "last_hit": "2026-12-02"
- },
- "HyrMe": {
-  "first_seen": "2026-10-21",
-  "hits": 20,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager"
-  ],
-  "last_hit": "2026-11-27"
  },
  "IFF": {
   "first_seen": "2026-12-03",
@@ -1757,6 +1772,15 @@
   },
   "via": "ats-dork"
  },
+ "Intileo Technologies": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Senior Consultant - Sales"
+  ],
+  "last_hit": "2026-12-08"
+ },
  "Inveris Solutions LLP": {
   "first_seen": "2026-12-01",
   "hits": 1,
@@ -1768,12 +1792,12 @@
  },
  "JLL": {
   "first_seen": "2026-10-26",
-  "hits": 21,
+  "hits": 23,
   "band": "unknown",
   "titles": [
    "Senior Analyst - Strategy Consulting - MENA"
   ],
-  "last_hit": "2026-11-28"
+  "last_hit": "2026-12-08"
  },
  "Jagex Limited": {
   "first_seen": "2026-12-02",
@@ -1873,7 +1897,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 20,
+  "hits": 21,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -1884,6 +1908,23 @@
   "ats": {
    "type": "greenhouse",
    "tenant": "karya",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
+ "Kayali": {
+  "first_seen": "2026-12-08",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Ecommerce Product Owner",
+   "Growth Marketing Executive",
+   "Strategy Manager"
+  ],
+  "last_hit": "2026-12-08",
+  "ats": {
+   "type": "workable",
+   "tenant": "kayali",
    "harvested": true
   },
   "via": "ats-dork"
@@ -1931,15 +1972,6 @@
   ],
   "last_hit": "2026-12-02"
  },
- "Kimirica": {
-  "first_seen": "2026-11-17",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager - International E-commerce"
-  ],
-  "last_hit": "2026-11-27"
- },
  "Kissht": {
   "first_seen": "2026-12-03",
   "hits": 2,
@@ -1985,6 +2017,15 @@
   ],
   "last_hit": "2026-11-29"
  },
+ "LOCON SOLUTIONS PRIVATE LIMITED": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager - Business Strategy"
+  ],
+  "last_hit": "2026-12-08"
+ },
  "LT Foods": {
   "first_seen": "2026-12-01",
   "hits": 1,
@@ -2005,12 +2046,12 @@
  },
  "Lagrange Point International": {
   "first_seen": "2026-09-30",
-  "hits": 13,
+  "hits": 15,
   "band": "unknown",
   "titles": [
    "Consultant - Executive Search & Business Development"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-08"
  },
  "Laundryheap": {
   "first_seen": "2026-12-06",
@@ -2070,13 +2111,13 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
    "Product Operations Manager"
   ],
-  "last_hit": "2026-12-03",
+  "last_hit": "2026-12-08",
   "ats": {
    "type": "smartrecruiters",
    "tenant": "LinkedIn3",
@@ -2208,15 +2249,6 @@
   ],
   "last_hit": "2026-12-07"
  },
- "MantraCare": {
-  "first_seen": "2026-10-26",
-  "hits": 14,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-11-27"
- },
  "Market Men Consumer Connect & Events Pvt Ltd": {
   "first_seen": "2026-11-29",
   "hits": 1,
@@ -2226,14 +2258,23 @@
   ],
   "last_hit": "2026-11-29"
  },
- "Masai": {
-  "first_seen": "2026-11-06",
-  "hits": 7,
+ "Mars": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
   "band": "unknown",
   "titles": [
-   "Senior Program Manager - Institute Partnerships"
+   "Key Accounts Manager - Quick Commerce; Royal Canin India; Bengaluru"
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-08"
+ },
+ "Marsell India Pvt Ltd.": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Consultant"
+  ],
+  "last_hit": "2026-12-08"
  },
  "Masters Union": {
   "first_seen": "2026-11-18",
@@ -2285,15 +2326,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "Merck Group": {
-  "first_seen": "2026-11-28",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Manager, In-house Consulting Asia Pacific"
-  ],
-  "last_hit": "2026-11-28"
  },
  "Meritto": {
   "first_seen": "2026-09-25",
@@ -2430,14 +2462,16 @@
   ],
   "last_hit": "2026-12-04"
  },
- "Neo": {
-  "first_seen": "2026-11-24",
-  "hits": 2,
+ "NetConnectGlobal": {
+  "first_seen": "2026-12-08",
+  "hits": 3,
   "band": "unknown",
   "titles": [
-   "Associate - Investments and Corporate Development"
+   "Product Manager - AI",
+   "Product Manager - Lending",
+   "Product Manager - Transactions"
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-08"
  },
  "Neuraleap Group": {
   "first_seen": "2026-10-24",
@@ -2525,15 +2559,6 @@
   ],
   "last_hit": "2026-11-30"
  },
- "Ntech IT Solutions Private Limited": {
-  "first_seen": "2026-11-28",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Power Platform AI SME"
-  ],
-  "last_hit": "2026-11-28"
- },
  "OLIVER - APAC": {
   "first_seen": "2026-12-04",
   "hits": 3,
@@ -2560,14 +2585,14 @@
   ],
   "last_hit": "2026-12-01"
  },
- "OWLSTIP TECHNOLOGIES LLP": {
-  "first_seen": "2026-11-25",
-  "hits": 2,
+ "Olyv": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
   "band": "unknown",
   "titles": [
-   "Business Development Executive (BDE) - Software Sales"
+   "Program Manager at Founder's office"
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-08"
  },
  "Onsitego": {
   "first_seen": "2026-11-29",
@@ -2659,7 +2684,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 109,
+  "hits": 123,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2692,14 +2717,23 @@
   ],
   "last_hit": "2026-12-01"
  },
- "Poonam IT Consulting Services": {
-  "first_seen": "2026-11-28",
+ "PlayShifu": {
+  "first_seen": "2026-12-08",
   "hits": 1,
   "band": "unknown",
   "titles": [
-   "Deputy Manager - Sales & Business Development"
+   "Senior Sales Manager – Growth & New Channels"
   ],
-  "last_hit": "2026-11-28"
+  "last_hit": "2026-12-08"
+ },
+ "Praxis Global Alliance": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Praxis Global Alliance – Senior Consultant – Food & Agriculture"
+  ],
+  "last_hit": "2026-12-08"
  },
  "Priceline": {
   "first_seen": "2026-11-12",
@@ -2740,6 +2774,15 @@
   },
   "via": "ats-dork"
  },
+ "Pylon Management Consulting": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Enterprise Partnership Manager"
+  ],
+  "last_hit": "2026-12-08"
+ },
  "QADInc": {
   "first_seen": "2026-12-02",
   "hits": 2,
@@ -2770,7 +2813,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 15,
+  "hits": 16,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2801,6 +2844,21 @@
    "Analyst, AI Advisory"
   ],
   "last_hit": "2026-11-30"
+ },
+ "Quantium": {
+  "first_seen": "2026-12-08",
+  "hits": 3,
+  "band": "unknown",
+  "titles": [
+   "AI Strategy Manager"
+  ],
+  "last_hit": "2026-12-08",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "quantium",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Quantumloopai": {
   "first_seen": "2026-12-06",
@@ -3016,7 +3074,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 24,
+  "hits": 25,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3387,15 +3445,6 @@
   ],
   "last_hit": "2026-12-02"
  },
- "TD SYNNEX": {
-  "first_seen": "2026-11-28",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-11-28"
- },
  "TE Connectivity": {
   "first_seen": "2026-12-02",
   "hits": 1,
@@ -3404,15 +3453,6 @@
    "PROGRAM MANAGER IV"
   ],
   "last_hit": "2026-12-02"
- },
- "TELUS Digital": {
-  "first_seen": "2026-11-28",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Product Manager AI"
-  ],
-  "last_hit": "2026-11-28"
  },
  "TI Steps": {
   "first_seen": "2026-11-24",
@@ -3610,12 +3650,12 @@
  },
  "TranZact": {
   "first_seen": "2026-12-01",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Alliances & Partnerships Manager"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-08"
  },
  "TransGanization": {
   "first_seen": "2026-12-06",
@@ -3888,6 +3928,15 @@
   },
   "via": "ats-dork"
  },
+ "Valiance Solutions": {
+  "first_seen": "2026-12-08",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Associate – Government Affairs & Strategic Partnerships"
+  ],
+  "last_hit": "2026-12-08"
+ },
  "Valsoft Corp": {
   "first_seen": "2026-12-05",
   "hits": 4,
@@ -4128,15 +4177,6 @@
   ],
   "last_hit": "2026-12-02"
  },
- "Web Spiders": {
-  "first_seen": "2026-11-28",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Marketing Manager – AI Products & Digital Growth"
-  ],
-  "last_hit": "2026-11-28"
- },
  "Weekday (YC W21)": {
   "first_seen": "2026-11-23",
   "hits": 3,
@@ -4202,12 +4242,12 @@
  },
  "YesMadam": {
   "first_seen": "2026-11-26",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Product Manager - Growth"
   ],
-  "last_hit": "2026-11-28"
+  "last_hit": "2026-12-08"
  },
  "YouTrip": {
   "first_seen": "2026-12-06",
@@ -4224,15 +4264,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "YourHRfolks": {
-  "first_seen": "2026-11-28",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Chief of Staff - MD Office"
-  ],
-  "last_hit": "2026-11-28"
  },
  "Z1 Tech": {
   "first_seen": "2026-12-07",
@@ -4315,13 +4346,13 @@
  },
  "dunnhumby": {
   "first_seen": "2026-12-05",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Business Operations, Property and Facilities Manager",
    "Strategic Projects & Analytics Lead - Tesco Media"
   ],
-  "last_hit": "2026-12-05",
+  "last_hit": "2026-12-08",
   "ats": {
    "type": "greenhouse",
    "tenant": "dunnhumby",
@@ -4340,12 +4371,12 @@
  },
  "foodpanda": {
   "first_seen": "2026-11-02",
-  "hits": 13,
+  "hits": 14,
   "band": "unknown",
   "titles": [
    "Manager Strategic Account"
   ],
-  "last_hit": "2026-11-27"
+  "last_hit": "2026-12-08"
  },
  "futurejobs.ai": {
   "first_seen": "2026-12-05",
@@ -4373,15 +4404,6 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-12-03"
- },
- "nxtwave disruptive technologies private limited": {
-  "first_seen": "2026-11-28",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "AI Agent Product Manager"
-  ],
-  "last_hit": "2026-11-28"
  },
  "omynxlabs.com": {
   "first_seen": "2026-11-29",
