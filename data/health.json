@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-07",
+ "run_date": "2026-12-08",
  "first_run": false,
  "sources": {
   "portal:darwinbox:Porter": {
@@ -57,22 +57,22 @@
   "portal:google:Google": {
    "ok": 1,
    "failed": 0,
-   "jobs": 160,
+   "jobs": 158,
    "errors": []
   },
   "portal:workday:Walmart": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 160,
-   "errors": []
-  },
-  "portal:workday:Visa": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
    ]
+  },
+  "portal:workday:Visa": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 90,
+   "errors": []
   },
   "portal:darwinbox:Tata 1mg": {
    "ok": 0,
@@ -181,19 +181,17 @@
    "errors": []
   },
   "portal:workday:PayPal": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 26,
+   "errors": []
   },
   "portal:workday:PwC India": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
    ]
   },
   "portal:amazon:Amazon": {
@@ -203,20 +201,16 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 88,
+   "errors": []
   },
   "portal:workday:Adobe": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 59,
+   "errors": []
   },
   "portal:darwinbox:Zepto": {
    "ok": 0,
@@ -261,7 +255,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -415,7 +409,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -467,7 +461,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs"
    ]
   },
   "portal:darwinbox:MoEngage": {
@@ -892,6 +886,12 @@
    "jobs": 188,
    "errors": []
   },
+  "portal:greenhouse:AlphaSense": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 89,
+   "errors": []
+  },
   "portal:greenhouse:Anaplan": {
    "ok": 1,
    "failed": 0,
@@ -942,10 +942,16 @@
    "jobs": 6,
    "errors": []
   },
+  "portal:smartrecruiters:BlueberryLabsPrivateLimited": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 91,
+   "errors": []
+  },
   "portal:smartrecruiters:Bosch": {
    "ok": 1,
    "failed": 0,
-   "jobs": 691,
+   "jobs": 692,
    "errors": []
   },
   "portal:keka:Brandstory": {
@@ -972,6 +978,12 @@
    "jobs": 10,
    "errors": []
   },
+  "portal:workable:Ciff": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 3,
+   "errors": []
+  },
   "portal:keka:Cleanmax": {
    "ok": 1,
    "failed": 0,
@@ -996,14 +1008,6 @@
    "jobs": 35,
    "errors": []
   },
-  "portal:workday:DBS Bank": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
-  },
   "portal:greenhouse:Deliveroo": {
    "ok": 1,
    "failed": 0,
@@ -1017,6 +1021,12 @@
    "errors": [
     "skipped: careers site refused automated requests on 2026-12-04"
    ]
+  },
+  "portal:greenhouse:DoorDash India": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 15,
+   "errors": []
   },
   "portal:keka:Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
    "ok": 1,
@@ -1068,10 +1078,28 @@
    "jobs": 21,
    "errors": []
   },
+  "portal:greenhouse:Emergent Labs": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 23,
+   "errors": []
+  },
   "portal:lever:Emma Sleep": {
    "ok": 1,
    "failed": 0,
    "jobs": 3,
+   "errors": []
+  },
+  "portal:greenhouse:Enterpret": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 8,
+   "errors": []
+  },
+  "portal:greenhouse:Ethos Life": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 35,
    "errors": []
   },
   "portal:keka:Fairdealmarket": {
@@ -1096,6 +1124,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 11,
+   "errors": []
+  },
+  "portal:ashby:Freehand": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 7,
    "errors": []
   },
   "portal:greenhouse:Fresh Prints": {
@@ -1454,6 +1488,12 @@
    "jobs": 162,
    "errors": []
   },
+  "portal:workable:Raydar": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 15,
+   "errors": []
+  },
   "portal:greenhouse:Razorpay Software Private Limited": {
    "ok": 1,
    "failed": 0,
@@ -1463,7 +1503,7 @@
   "portal:greenhouse:Reddit": {
    "ok": 1,
    "failed": 0,
-   "jobs": 16,
+   "jobs": 17,
    "errors": []
   },
   "portal:workable:Richpanel 1": {
@@ -1508,6 +1548,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 0,
+   "errors": []
+  },
+  "portal:ashby:SigNoz": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 14,
    "errors": []
   },
   "portal:keka:Slurrp": {
@@ -1666,6 +1712,12 @@
    "jobs": 234,
    "errors": []
   },
+  "portal:workable:Wati Dot I O": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 6,
+   "errors": []
+  },
   "portal:lever:Weekday (YC W21)": {
    "ok": 1,
    "failed": 0,
@@ -1676,6 +1728,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 37,
+   "errors": []
+  },
+  "portal:greenhouse:Zinier": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 17,
    "errors": []
   },
   "portal:greenhouse:dunnhumby": {
@@ -1690,100 +1748,46 @@
    "jobs": 41,
    "errors": []
   },
-  "portal:workable:Raydar": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 15,
-   "errors": []
-  },
-  "portal:greenhouse:Emergent Labs": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 23,
-   "errors": []
-  },
   "portal:workable:xponentiate": {
    "ok": 1,
    "failed": 0,
    "jobs": 12,
    "errors": []
   },
-  "portal:greenhouse:DoorDash India": {
+  "portal:lever:Fireworkhq": {
    "ok": 1,
    "failed": 0,
-   "jobs": 15,
+   "jobs": 5,
    "errors": []
   },
-  "portal:ashby:SigNoz": {
+  "portal:keka:Infra360": {
    "ok": 1,
    "failed": 0,
-   "jobs": 14,
+   "jobs": 11,
    "errors": []
   },
-  "portal:smartrecruiters:BlueberryLabsPrivateLimited": {
+  "portal:lever:Veeva Systems": {
    "ok": 1,
    "failed": 0,
-   "jobs": 91,
-   "errors": []
-  },
-  "portal:greenhouse:Zinier": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 17,
-   "errors": []
-  },
-  "portal:greenhouse:Ethos Life": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 35,
-   "errors": []
-  },
-  "portal:greenhouse:Enterpret": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 8,
-   "errors": []
-  },
-  "portal:workable:Wati Dot I O": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 6,
-   "errors": []
-  },
-  "portal:greenhouse:AlphaSense": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 89,
-   "errors": []
-  },
-  "portal:ashby:Freehand": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 7,
-   "errors": []
-  },
-  "portal:workable:Ciff": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 3,
+   "jobs": 95,
    "errors": []
   },
   "linkedin": {
-   "ok": 123,
+   "ok": 120,
    "failed": 0,
-   "jobs": 132,
+   "jobs": 85,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 270,
+   "jobs": 209,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 987,
+   "jobs": 994,
    "errors": []
   },
   "discovery:google": {
@@ -1795,7 +1799,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 546,
+   "jobs": 564,
    "errors": []
   },
   "hirist": {
@@ -1807,7 +1811,7 @@
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1835,
+   "jobs": 1852,
    "errors": []
   },
   "naukri (browser)": {
@@ -1818,127 +1822,118 @@
   },
   "descriptions": {
    "ok": 0,
-   "failed": 1,
+   "failed": 35,
    "jobs": 0,
    "errors": [
-    "Walmart (IND) Manager, Administrative Support: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "Adobe Professional Services Consultant 4: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Adobe Professional Services Sales \u2013 PSSi, Middle East: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Adobe Senior Program Manager: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 17,
-  "queries_failed": 13,
-  "results": 121,
-  "ats_links": 83,
-  "tenants_found": 55,
-  "skipped_known": 16,
-  "skipped_recent": 10,
+  "queries_run": 20,
+  "queries_failed": 10,
+  "results": 131,
+  "ats_links": 82,
+  "tenants_found": 67,
+  "skipped_known": 30,
+  "skipped_recent": 23,
   "added": [
-   "Raydar (workable:raydar)",
-   "Emergent Labs (greenhouse:emergentlabsinc)",
-   "xponentiate (workable:xponentiate)",
-   "DoorDash India (greenhouse:doordashindia)",
-   "SigNoz (ashby:SigNoz)",
-   "BlueberryLabsPrivateLimited (smartrecruiters:BlueberryLabsPrivateLimited)",
-   "Zinier (greenhouse:zinier)",
-   "Ethos Life (greenhouse:ethoslife)",
-   "Enterpret (greenhouse:enterpret)",
-   "Wati Dot I O (workable:wati-dot-i-o)",
-   "AlphaSense (greenhouse:alphasense)",
-   "Freehand (ashby:freehand)",
-   "Ciff (workable:ciff)"
+   "Fireworkhq (lever:fireworkhq)",
+   "Infra360 (keka:infra360)",
+   "Veeva Systems (lever:veeva)"
   ],
   "errors": [
-   "site:jobs.lever.co (\"Founder's Office\" OR \"Chief of Staff\") \u2026: DDGSException: No results found.",
-   "site:boards.greenhouse.io (\"Founder's Office\" OR \"Chief of S\u2026: DDGSException: No results found.",
-   "site:jobs.smartrecruiters.com (\"Founder's Office\" OR \"Chief \u2026: DDGSException: No results found."
+   "site:apply.workable.com (\"Strategy Manager\" OR \"Strategy Ass\u2026: DDGSException: No results found.",
+   "site:boards.greenhouse.io (\"Strategy Manager\" OR \"Strategy A\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Strategy Manager\" OR \"Strategy Assoc\u2026: DDGSException: No results found."
   ],
   "stopped_early": false,
   "vetting": {
-   "checked": 27,
-   "kept": 13,
+   "checked": 14,
+   "kept": 3,
    "unreadable": 0,
    "no_matching_role": [
-    "Panorama Education",
-    "A11",
-    "Affirm",
-    "Skio",
-    "Turing",
-    "Analog",
-    "Sutherland",
-    "CoverSelf",
-    "Ownwell",
-    "Coursera",
-    "GoFundMe",
-    "Rabc",
-    "Superpower",
-    "Linero"
+    "Notion",
+    "Iterative Health",
+    "Blenheim Chalcot India",
+    "Gather AI",
+    "Alpaca",
+    "Kantiv (formerly Joist AI)",
+    "EtihadAirways5",
+    "Turno",
+    "StubHub",
+    "Bridgewater Associates",
+    "OLLY"
    ]
   }
  },
  "descriptions": {
   "careers portal": 12,
-  "linkedin": 25
+  "linkedin": 11,
+  "iimjobs": 1
  },
  "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 13,
+  "got_429": 30,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 9793,
-   "after_filters": 1269,
-   "kept_new": 68
+   "raw": 10007,
+   "after_filters": 1330,
+   "kept_new": 77
   },
   "linkedin": {
-   "raw": 402,
-   "after_filters": 207,
-   "kept_new": 18
+   "raw": 294,
+   "after_filters": 170,
+   "kept_new": 10
   },
   "indeed": {
-   "raw": 987,
-   "after_filters": 405,
-   "kept_new": 7
+   "raw": 994,
+   "after_filters": 397,
+   "kept_new": 2
   },
   "iimjobs": {
-   "raw": 546,
-   "after_filters": 88
+   "raw": 564,
+   "after_filters": 85,
+   "kept_new": 1
   },
   "hirist": {
    "raw": 54,
-   "after_filters": 10,
-   "kept_new": 1
+   "after_filters": 10
   },
   "instahyre": {
-   "raw": 1835,
-   "after_filters": 573,
-   "kept_new": 6
+   "raw": 1852,
+   "after_filters": 559,
+   "kept_new": 7
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Vrata Tech Solutions (VTS)",
-   "Racewin Group",
-   "Sangini Group"
+   "Croma",
+   "Digitide",
+   "Milliman India",
+   "Aditya Birla Group"
   ],
-  "with_portal": 40
+  "with_portal": 39
  },
  "counts": {
-  "raw": 13617,
-  "after_filters": 2552,
-  "judged": 365,
-  "kept": 100,
-  "duplicates_folded": 40,
-  "on_dashboard": 1439,
+  "raw": 13765,
+  "after_filters": 2551,
+  "judged": 199,
+  "kept": 97,
+  "duplicates_folded": 42,
+  "on_dashboard": 1349,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 413
+   "auto": 403
   }
  }
 }

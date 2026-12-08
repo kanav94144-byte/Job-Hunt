@@ -1,72 +1,49 @@
-# Job Hunt – 2026-12-07 22:54 UTC
+# Job Hunt – 2026-12-08 04:02 UTC
 
-**41 new roles today** · 1439 active on the dashboard
+**18 new roles today** · 1349 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 9793 | 1269 | 68 |
-| hirist | 54 | 10 | 1 |
-| iimjobs | 546 | 88 | 0 |
-| indeed | 987 | 405 | 7 |
-| instahyre | 1835 | 573 | 6 |
-| linkedin | 402 | 207 | 18 |
+| careers portal | 10007 | 1330 | 77 |
+| hirist | 54 | 10 | 0 |
+| iimjobs | 564 | 85 | 1 |
+| indeed | 994 | 397 | 2 |
+| instahyre | 1852 | 559 | 7 |
+| linkedin | 294 | 170 | 10 |
 
-Auto-watchlist: 400 companies (40 with a readable portal) · added: Vrata Tech Solutions (VTS), Racewin Group, Sangini Group
+Auto-watchlist: 400 companies (39 with a readable portal) · added: Croma, Digitide, Milliman India, Aditya Birla Group
 
-ATS search (ddgs): 17/440 queries run (13 failed), 55 portals seen, 13 new companies · Raydar (workable:raydar), Emergent Labs (greenhouse:emergentlabsinc), xponentiate (workable:xponentiate), DoorDash India (greenhouse:doordashindia), SigNoz (ashby:SigNoz), BlueberryLabsPrivateLimited (smartrecruiters:BlueberryLabsPrivateLimited), Zinier (greenhouse:zinier), Ethos Life (greenhouse:ethoslife), Enterpret (greenhouse:enterpret), Wati Dot I O (workable:wati-dot-i-o)
+ATS search (ddgs): 20/440 queries run (10 failed), 67 portals seen, 3 new companies · Fireworkhq (lever:fireworkhq), Infra360 (keka:infra360), Veeva Systems (lever:veeva)
 
-## Tier A (11)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Indegene | GenAI Lead Consultant | India | 4-5 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://careers.indegene.com/job/Bangalore-GenAI-Lead-Consultant/62152444) |
-| Racewin Group | Business Development Manager (BDM) | Hyderabad | 3+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496454377) |
-| ZS Associates | Business Technology Solutions Associate Consultant_MPT | Pune | 3+ yrs | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496493108) |
-| Vrata Tech Solutions (VTS) | Business Development Manager | Goregaon | 4-10 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496423983) |
-| Sangini Group | MARKETING EXECUTIVE - DESIGN & CONTENT STRATEGY. | India | 1-4 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://sanginigroup.com/careers) |
-| Wishlink | Logistics Associate | Gurugram | 1-3 yrs | Yes | ~₹12–20 LPA (est.) | [open](https://wishlink.keka.com/careers/jobdetails/99141) |
-| Deloitte USI | Service Associate - Canada Background Checks - Risk and Brand Protection - Hyderabad | Hyderabad | 1-3 yrs | Yes | ~₹16–24 LPA (est.) | [open](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-R-BP-L25-Service-Associate-Canada-Background-Checks-Hyderabad/377501) |
-| Cloudstuff | Business Development Representative - Apptrove | Noida | 3+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/72C52AF55B) |
-| Cloudstuff | Senior Business Development Represenatative - Trackier | Noida | 3+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/0B96C287AF) |
-| xponentiate | Senior Consultant - Medium Healthcare | Bengaluru · Hyderabad | 3-6 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/7C90F13452) |
-| Ethos Life | Sales Strategy & Operations Manager | Bengaluru | 4+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://job-boards.greenhouse.io/ethoslife/jobs/8910546002) |
-
-## Tier B (24)
+## Tier A (3)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| AlphaSense | Pre-Sales Consultant, Corporate | London · Greater London · England | 2+ yrs | – | not stated | [open](https://job-boards.greenhouse.io/alphasense/jobs/8966959002) |
-| PwC India | IN_Senior Associate_Project Manager_Digital Integration_Advisory_Kolkata | India | 4-8 yrs | – | ~₹16–24 LPA (est.) | [open](https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Kolkata-DN-57/IN-Senior-Associate-PMO-Project-Cordinator-Digital-Integration-Advisory-Kolkata_746793WD-1) |
-| YouTrip | Product Manager - Thailand | Singapore | 4-7 yrs | – | not stated | [open](https://apply.workable.com/j/52704A96BA) |
-| Nykaa | Assistant Manager Retention Marketing | Mumbai | 4-7 yrs | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496470558) |
-| Lokal App | Revenue and Growth Manager - International (Astrolokal) | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/57A4F1DDC8) |
-| Diageo India | Junior Manager - GAO-1 | Gurugram | 3-6 yrs | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499401383) |
-| Ethos Life | CX AI Systems Specialist | Bengaluru | 3+ yrs | – | ~₹10–20 LPA (est.) | [open](https://job-boards.greenhouse.io/ethoslife/jobs/8970115002) |
-| Michael Page | Founder's Office | Fast growing D2C brand | Mumbai Metropolitan | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498493485) |
-| Expertrons | Account Executive – Enterprise B2B SaaS (US / North America Market) | India | not stated | – | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498407421) |
-| BitScale | Sales Manager – US & UK (B2B SaaS) | Gurugram | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498478008) |
-| Enterpret | Business Development Representative | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496436494) |
-| BitScale | Product Manager | Gurugram | 1-3 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.hirist.com/j/product-manager-ai-1688312) |
-| AlphaSense | Senior Associate Strategic Account Executive, Financial Services | London · Greater London · England | not stated | – | not stated | [open](https://job-boards.greenhouse.io/alphasense/jobs/8972089002) |
-| Minderacraft | AI Training & Coaching Lead | London | not stated | – | not stated | [open](https://apply.workable.com/j/2C456A0C98) |
-| Cloudstuff | Business Development Representative - Trackier | Noida | 1-3 yrs | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/63CCB35972) |
-| AlphaSense | Pre-Sales Consultant, Financial Services | London · Greater London · England · Singapore · Central | 2+ yrs | – | not stated | [open](https://job-boards.greenhouse.io/alphasense/jobs/8966744002) |
-| AlphaSense | Strategic Customer Success Manager, Corporate - Life Sciences | London · Greater London · England | 4-6 yrs | – | not stated | [open](https://job-boards.greenhouse.io/alphasense/jobs/8965383002) |
-| Minderacraft | Data & AI Business Development | London | not stated | – | not stated | [open](https://apply.workable.com/j/360FFD7151) |
-| Ciff | Partnerships Manager, Climate | London | not stated | – | not stated | [open](https://apply.workable.com/j/C9D37A9886) |
-| SigNoz | Product Manager, Open Source Growth | The Us | 4-8 yrs | – | ~₹18–32 LPA (est.) | [open](https://jobs.ashbyhq.com/SigNoz/aa9c8222-2660-4318-9940-d0b9823d8d91) |
-| xponentiate | Chief of Staff | Delhi | not stated | – | ~₹28–45 LPA (est.) | [open](https://apply.workable.com/j/5D66C3ED65) |
-| Freehand | AI Product Manager (India) | India | 4-6 yrs | – | ~₹18–32 LPA (est.) | [open](https://jobs.ashbyhq.com/freehand/1f616b29-e36f-45be-ab6b-bc7a25bc8b6d) |
-| Zinier | Customer Insights Consultant | Bengaluru | 4-7 yrs | – | ~₹10–20 LPA (est.) | [open](https://job-boards.greenhouse.io/zinier/jobs/4480909009) |
-| Ethos Life | Manager, Strategy & Business Operations | Bengaluru | 4-6 yrs | – | ~₹18–32 LPA (est.) | [open](https://job-boards.greenhouse.io/ethoslife/jobs/8883076002) |
+| Aditya Birla Group | Lead Supply Chain, Emerging Growth Opportunities | India | 3-5 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://careers.adityabirla.com/job-search/job-details/ABG117330) |
+| Digitide | Senior Manager - GTM Strategy - CEO Office | Bengaluru | 4-6 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498090457) |
+| Croma | Manager – Business Operations (CXO Office) | Mumbai | 3-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499220384) |
 
-## Tier C (6)
+## Tier B (8)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| ServiceNow | Workplace Services Program Manager | India | 5-7 yrs | – | ~₹18–32 LPA (est.) | [open](https://servicenow.avature.net/careersmarketplace/ApplicationMethods?jobId=5690&source=Indeed) |
-| EY GDS | Resource Manager | India | 5-10 yrs | – | ~₹26–42 LPA (est.) | [open](https://careers.ey.com/ey/job/Kochi-Resource-Manager-KL-682303/1463810833/) |
-| PwC India | Salesforce Business Analyst- Senior Associate | Bengaluru East | 3+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496487752) |
-| Razorpay | Associate, Performance Marketing | Bengaluru | not stated | – | ~₹16–26 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499287251) |
-| Minimalist | Planning Analyst | Jaipur | not stated | – | ~₹10–18 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498081225) |
-| Cloudstuff | Senior Product Manager | Noida | 5+ yrs | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/14A8660015) |
+| Drishti IAS | Executive - YouTube Growth (Haryana PCS) | Noida | not stated | – | ~₹10–20 LPA (est.) | [open](https://www.instahyre.com/job-554761-executive-youtube-growth-haryana-pcs-at-drishti-ias-noida/) |
+| TikTok | Business Strategy Manager, SEA | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4498616612) |
+| Adobe | Senior Program Manager | Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Senior-Program-Manager_R173828-1) |
+| Fireworkhq | Business Development & Partnerships Analyst | India | 1-3 yrs | – | ~₹10–20 LPA (est.) | [open](https://jobs.lever.co/fireworkhq/0ac1034e-771f-4ef3-9ce8-69008ef192d9) |
+| Visa | Acceptance Solutions Specialist Client Success Manager, Consultant | In Mumbai | not stated | – | ~₹20–32 LPA (est.) | [open](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Acceptance-Solutions-Specialist-Client-Success-Manager--Consultant_REF091071W) |
+| Veeva Systems | Project Manager Consultant - Clinical Data Services | United Kingdom London | 2+ yrs | – | not stated | [open](https://jobs.lever.co/veeva/05a4d5d3-d7fd-4297-8a40-66ae692b93cc) |
+| Adobe | ERC Generalist 2 | Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/ERC-Generalist-2_R172276) |
+| Adobe | Senior Digital Strategist | Noida | not stated | – | ~₹30–50 LPA (est.) | [open](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Senior-Digital-Strategist_R164692) |
+
+## Tier C (7)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Pine Labs | Senior Lead | Noida | 2-5 yrs | – | ~₹36–55 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496491637) |
+| Dot & Key | Senior Executive - Influencer Marketing | Greater Kolkata | not stated | – | ~₹10–18 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498460750) |
+| Dot & Key | Senior Manager - Social Media | Greater Kolkata | not stated | – | ~₹28–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498062567) |
+| Veeva Systems | Senior Product Manager - Entity Resolution (OpenData) | United Kingdom London | 5+ yrs | – | not stated | [open](https://jobs.lever.co/veeva/89d3a8ce-5d7d-4ac7-875b-1f3c5ed338b3) |
+| Veeva Systems | Senior Implementation Consultant - Pharmacovigilance Reporting (Remote) | United Kingdom London | 5+ yrs | – | not stated | [open](https://jobs.lever.co/veeva/8076acb3-697b-46f0-81f3-568436f1a8e1) |
+| Adobe | Senior Manager, Risk Advisory & Assurance Services (JAPAC) | Bengaluru | not stated | – | ~₹45–75 LPA (est.) | [open](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Senior-Manager--Risk-Advisory---Assurance-Services--JAPAC-_R170952) |
+| Adobe | Manager, Firefly FDE | Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Manager--Firefly-FDE_R173028) |
