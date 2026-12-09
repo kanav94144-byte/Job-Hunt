@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 76,
+   "jobs": 79,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -33,7 +33,7 @@
   "portal:keka:The Whole Truth": {
    "ok": 1,
    "failed": 0,
-   "jobs": 21,
+   "jobs": 18,
    "errors": []
   },
   "portal:smartrecruiters:Swiggy": {
@@ -45,7 +45,7 @@
   "portal:recruitee:Lenskart": {
    "ok": 1,
    "failed": 0,
-   "jobs": 77,
+   "jobs": 76,
    "errors": []
   },
   "portal:urbancompany:Urban Company": {
@@ -61,12 +61,10 @@
    "errors": []
   },
   "portal:workday:Walmart": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 172,
+   "errors": []
   },
   "portal:workday:Visa": {
    "ok": 0,
@@ -93,7 +91,7 @@
   "portal:smartrecruiters:PhonePe": {
    "ok": 1,
    "failed": 0,
-   "jobs": 177,
+   "jobs": 181,
    "errors": []
   },
   "portal:darwinbox:boAt": {
@@ -115,7 +113,7 @@
   "portal:makemytrip:MakeMyTrip": {
    "ok": 1,
    "failed": 0,
-   "jobs": 50,
+   "jobs": 51,
    "errors": []
   },
   "portal:keka:SolarSquare": {
@@ -135,7 +133,7 @@
   "portal:keka:GoKwik": {
    "ok": 1,
    "failed": 0,
-   "jobs": 25,
+   "jobs": 19,
    "errors": []
   },
   "portal:workday:Mastercard": {
@@ -149,7 +147,7 @@
   "portal:lever:CRED": {
    "ok": 1,
    "failed": 0,
-   "jobs": 10,
+   "jobs": 11,
    "errors": []
   },
   "portal:darwinbox:Pine Labs": {
@@ -179,23 +177,21 @@
   "portal:greenhouse:Groww": {
    "ok": 1,
    "failed": 0,
-   "jobs": 10,
+   "jobs": 11,
    "errors": []
   },
   "portal:workday:PayPal": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 28,
+   "errors": []
   },
   "portal:workday:PwC India": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
    ]
   },
   "portal:amazon:Amazon": {
@@ -205,19 +201,17 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 93,
+   "errors": []
   },
   "portal:workday:Adobe": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
    ]
   },
   "portal:darwinbox:Zepto": {
@@ -239,7 +233,7 @@
   "portal:lever:Meesho": {
    "ok": 1,
    "failed": 0,
-   "jobs": 60,
+   "jobs": 62,
    "errors": []
   },
   "portal:darwinbox:Purplle": {
@@ -263,7 +257,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -285,7 +279,7 @@
   "portal:smartrecruiters:ixigo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 8,
+   "jobs": 9,
    "errors": []
   },
   "portal:darwinbox:OYO": {
@@ -401,15 +395,17 @@
    "errors": []
   },
   "portal:keka:Meolaa": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 1,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 504 Server Error: Gateway Time-out for url: https://meolaa.keka.com/careers/api/jobs/default/active"
+   ]
   },
   "portal:smartrecruiters:Freshworks": {
    "ok": 1,
    "failed": 0,
-   "jobs": 24,
+   "jobs": 23,
    "errors": []
   },
   "portal:workday:BrowserStack": {
@@ -417,7 +413,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -429,7 +425,7 @@
   "portal:lever:Mindtickle": {
    "ok": 1,
    "failed": 0,
-   "jobs": 15,
+   "jobs": 16,
    "errors": []
   },
   "portal:darwinbox:LeadSquared": {
@@ -831,7 +827,7 @@
   "portal:keka:100": {
    "ok": 1,
    "failed": 0,
-   "jobs": 99,
+   "jobs": 27,
    "errors": []
   },
   "portal:keka:8views": {
@@ -843,13 +839,13 @@
   "portal:lever:AHEAD": {
    "ok": 1,
    "failed": 0,
-   "jobs": 48,
+   "jobs": 47,
    "errors": []
   },
   "portal:keka:Abcoffee": {
    "ok": 1,
    "failed": 0,
-   "jobs": 19,
+   "jobs": 20,
    "errors": []
   },
   "portal:smartrecruiters:Abhibus": {
@@ -861,13 +857,13 @@
   "portal:keka:Accops": {
    "ok": 1,
    "failed": 0,
-   "jobs": 30,
+   "jobs": 28,
    "errors": []
   },
   "portal:smartrecruiters:AccorHotel": {
    "ok": 1,
    "failed": 0,
-   "jobs": 788,
+   "jobs": 814,
    "errors": []
   },
   "portal:recruitee:Adalvo": {
@@ -879,7 +875,7 @@
   "portal:greenhouse:AiDASH, Inc.": {
    "ok": 1,
    "failed": 0,
-   "jobs": 12,
+   "jobs": 11,
    "errors": []
   },
   "portal:ashby:Airbound": {
@@ -891,19 +887,19 @@
   "portal:ashby:Airwallex": {
    "ok": 1,
    "failed": 0,
-   "jobs": 188,
+   "jobs": 190,
    "errors": []
   },
   "portal:greenhouse:AlphaSense": {
    "ok": 1,
    "failed": 0,
-   "jobs": 88,
+   "jobs": 86,
    "errors": []
   },
   "portal:greenhouse:Anaplan": {
    "ok": 1,
    "failed": 0,
-   "jobs": 59,
+   "jobs": 58,
    "errors": []
   },
   "portal:darwinbox:Angel One": {
@@ -917,7 +913,7 @@
   "portal:greenhouse:Arcesium LLC": {
    "ok": 1,
    "failed": 0,
-   "jobs": 20,
+   "jobs": 19,
    "errors": []
   },
   "portal:workable:Articore Group": {
@@ -935,7 +931,7 @@
   "portal:smartrecruiters:AveryDennison": {
    "ok": 1,
    "failed": 0,
-   "jobs": 21,
+   "jobs": 22,
    "errors": []
   },
   "portal:greenhouse:BGBx Consulting": {
@@ -947,7 +943,7 @@
   "portal:workable:BLAST": {
    "ok": 1,
    "failed": 0,
-   "jobs": 5,
+   "jobs": 4,
    "errors": []
   },
   "portal:smartrecruiters:BlueberryLabsPrivateLimited": {
@@ -959,7 +955,7 @@
   "portal:smartrecruiters:Bosch": {
    "ok": 1,
    "failed": 0,
-   "jobs": 677,
+   "jobs": 670,
    "errors": []
   },
   "portal:keka:Brandstory": {
@@ -983,31 +979,37 @@
   "portal:lever:Brillio": {
    "ok": 1,
    "failed": 0,
-   "jobs": 156,
+   "jobs": 158,
    "errors": []
   },
   "portal:greenhouse:Capco": {
    "ok": 1,
    "failed": 0,
-   "jobs": 207,
+   "jobs": 203,
    "errors": []
   },
   "portal:workable:Capula Investment Management Ltd": {
    "ok": 1,
    "failed": 0,
-   "jobs": 10,
+   "jobs": 11,
    "errors": []
   },
   "portal:workable:Ciff": {
    "ok": 1,
    "failed": 0,
-   "jobs": 3,
+   "jobs": 2,
    "errors": []
   },
   "portal:keka:Cleanmax": {
    "ok": 1,
    "failed": 0,
-   "jobs": 39,
+   "jobs": 38,
+   "errors": []
+  },
+  "portal:greenhouse:ClearView Healthcare Partners": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 13,
    "errors": []
   },
   "portal:workable:Cloudstuff": {
@@ -1019,7 +1021,7 @@
   "portal:smartrecruiters:Colliers": {
    "ok": 1,
    "failed": 0,
-   "jobs": 42,
+   "jobs": 43,
    "errors": []
   },
   "portal:ashby:Cynlr": {
@@ -1031,7 +1033,7 @@
   "portal:greenhouse:Deliveroo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 153,
+   "jobs": 145,
    "errors": []
   },
   "portal:lever:Distro": {
@@ -1049,7 +1051,7 @@
   "portal:greenhouse:DoorDash India": {
    "ok": 1,
    "failed": 0,
-   "jobs": 15,
+   "jobs": 13,
    "errors": []
   },
   "portal:keka:Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
@@ -1061,7 +1063,7 @@
   "portal:smartrecruiters:Dr. Reddy's Laboratories": {
    "ok": 1,
    "failed": 0,
-   "jobs": 93,
+   "jobs": 105,
    "errors": []
   },
   "portal:lever:Drivetrain": {
@@ -1099,7 +1101,7 @@
   "portal:greenhouse:Emergent Labs": {
    "ok": 1,
    "failed": 0,
-   "jobs": 23,
+   "jobs": 22,
    "errors": []
   },
   "portal:lever:Emma Sleep": {
@@ -1117,7 +1119,13 @@
   "portal:greenhouse:Ethos Life": {
    "ok": 1,
    "failed": 0,
-   "jobs": 34,
+   "jobs": 33,
+   "errors": []
+  },
+  "portal:keka:Express": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 19,
    "errors": []
   },
   "portal:keka:Fairdealmarket": {
@@ -1141,7 +1149,7 @@
   "portal:ashby:Fireworks": {
    "ok": 1,
    "failed": 0,
-   "jobs": 15,
+   "jobs": 16,
    "errors": []
   },
   "portal:recruitee:Framestore": {
@@ -1153,7 +1161,7 @@
   "portal:ashby:Freehand": {
    "ok": 1,
    "failed": 0,
-   "jobs": 7,
+   "jobs": 8,
    "errors": []
   },
   "portal:greenhouse:Fresh Prints": {
@@ -1187,19 +1195,19 @@
   "portal:lever:Getwingapp": {
    "ok": 1,
    "failed": 0,
-   "jobs": 29,
+   "jobs": 37,
    "errors": []
   },
   "portal:lever:Gohighlevel": {
    "ok": 1,
    "failed": 0,
-   "jobs": 66,
+   "jobs": 64,
    "errors": []
   },
   "portal:greenhouse:Grafana Labs": {
    "ok": 1,
    "failed": 0,
-   "jobs": 12,
+   "jobs": 13,
    "errors": []
   },
   "portal:keka:Gramik\u00ae": {
@@ -1255,7 +1263,7 @@
   "portal:recruitee:Infopro Learning": {
    "ok": 1,
    "failed": 0,
-   "jobs": 31,
+   "jobs": 30,
    "errors": []
   },
   "portal:keka:Infra360": {
@@ -1275,7 +1283,7 @@
   "portal:workable:Innovaccer Analytics": {
    "ok": 1,
    "failed": 0,
-   "jobs": 62,
+   "jobs": 56,
    "errors": []
   },
   "portal:workday:JLL": {
@@ -1295,7 +1303,7 @@
   "portal:keka:Justopulse": {
    "ok": 1,
    "failed": 0,
-   "jobs": 39,
+   "jobs": 41,
    "errors": []
   },
   "portal:greenhouse:Karya": {
@@ -1313,7 +1321,7 @@
   "portal:keka:Ketto": {
    "ok": 1,
    "failed": 0,
-   "jobs": 53,
+   "jobs": 49,
    "errors": []
   },
   "portal:workable:Laundryheap": {
@@ -1331,25 +1339,25 @@
   "portal:workable:Leucine": {
    "ok": 1,
    "failed": 0,
-   "jobs": 9,
+   "jobs": 7,
    "errors": []
   },
   "portal:smartrecruiters:LinkedIn3": {
    "ok": 1,
    "failed": 0,
-   "jobs": 44,
+   "jobs": 47,
    "errors": []
   },
   "portal:workable:Lokal App": {
    "ok": 1,
    "failed": 0,
-   "jobs": 71,
+   "jobs": 73,
    "errors": []
   },
   "portal:workable:Luxasia": {
    "ok": 1,
    "failed": 0,
-   "jobs": 16,
+   "jobs": 15,
    "errors": []
   },
   "portal:workday:MAERSK": {
@@ -1383,7 +1391,7 @@
   "portal:workable:Mercari India": {
    "ok": 1,
    "failed": 0,
-   "jobs": 11,
+   "jobs": 12,
    "errors": []
   },
   "portal:greenhouse:Metropolis": {
@@ -1413,13 +1421,13 @@
   "portal:keka:NYU SOFT SOLUTIONS": {
    "ok": 1,
    "failed": 0,
-   "jobs": 7,
+   "jobs": 6,
    "errors": []
   },
   "portal:smartrecruiters:Nagarro": {
    "ok": 1,
    "failed": 0,
-   "jobs": 187,
+   "jobs": 189,
    "errors": []
   },
   "portal:keka:Neuroniks": {
@@ -1431,31 +1439,25 @@
   "portal:greenhouse:NiCE": {
    "ok": 1,
    "failed": 0,
-   "jobs": 54,
+   "jobs": 53,
    "errors": []
   },
   "portal:smartrecruiters:NielsenIQ": {
    "ok": 1,
    "failed": 0,
-   "jobs": 80,
+   "jobs": 78,
    "errors": []
   },
   "portal:greenhouse:OLIVER - APAC": {
    "ok": 1,
    "failed": 0,
-   "jobs": 38,
-   "errors": []
-  },
-  "portal:keka:Onsitego": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 38,
+   "jobs": 40,
    "errors": []
   },
   "portal:ashby:Openai": {
    "ok": 1,
    "failed": 0,
-   "jobs": 93,
+   "jobs": 92,
    "errors": []
   },
   "portal:workday:PTC": {
@@ -1469,13 +1471,13 @@
   "portal:lever:Pattern": {
    "ok": 1,
    "failed": 0,
-   "jobs": 14,
+   "jobs": 13,
    "errors": []
   },
   "portal:lever:Paytm Payments Services": {
    "ok": 1,
    "failed": 0,
-   "jobs": 571,
+   "jobs": 580,
    "errors": []
   },
   "portal:workday:Pfizer": {
@@ -1515,19 +1517,19 @@
   "portal:smartrecruiters:QADInc": {
    "ok": 1,
    "failed": 0,
-   "jobs": 50,
+   "jobs": 51,
    "errors": []
   },
   "portal:ashby:Qlub": {
    "ok": 1,
    "failed": 0,
-   "jobs": 11,
+   "jobs": 12,
    "errors": []
   },
   "portal:greenhouse:Quantium": {
    "ok": 1,
    "failed": 0,
-   "jobs": 8,
+   "jobs": 7,
    "errors": []
   },
   "portal:workable:Quantumloopai": {
@@ -1545,7 +1547,13 @@
   "portal:smartrecruiters:RHG": {
    "ok": 1,
    "failed": 0,
-   "jobs": 158,
+   "jobs": 161,
+   "errors": []
+  },
+  "portal:ashby:Ramp": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 9,
    "errors": []
   },
   "portal:workable:Raydar": {
@@ -1557,7 +1565,7 @@
   "portal:greenhouse:Razorpay Software Private Limited": {
    "ok": 1,
    "failed": 0,
-   "jobs": 10,
+   "jobs": 13,
    "errors": []
   },
   "portal:greenhouse:Reddit": {
@@ -1575,13 +1583,13 @@
   "portal:workable:SAP Fioneer": {
    "ok": 1,
    "failed": 0,
-   "jobs": 28,
+   "jobs": 29,
    "errors": []
   },
   "portal:smartrecruiters:SAPITBusinessSysteme": {
    "ok": 1,
    "failed": 0,
-   "jobs": 60,
+   "jobs": 61,
    "errors": []
   },
   "portal:keka:Salesdemo": {
@@ -1625,13 +1633,13 @@
   "portal:keka:Stayvista": {
    "ok": 1,
    "failed": 0,
-   "jobs": 103,
+   "jobs": 100,
    "errors": []
   },
   "portal:greenhouse:Systemiq": {
    "ok": 1,
    "failed": 0,
-   "jobs": 7,
+   "jobs": 6,
    "errors": []
   },
   "portal:keka:TVS NEXT": {
@@ -1649,13 +1657,13 @@
   "portal:keka:TechDome": {
    "ok": 1,
    "failed": 0,
-   "jobs": 39,
+   "jobs": 38,
    "errors": []
   },
   "portal:greenhouse:The Economist Group": {
    "ok": 1,
    "failed": 0,
-   "jobs": 37,
+   "jobs": 38,
    "errors": []
   },
   "portal:keka:The/Nudge": {
@@ -1673,7 +1681,7 @@
   "portal:keka:Toprankers": {
    "ok": 1,
    "failed": 0,
-   "jobs": 87,
+   "jobs": 88,
    "errors": []
   },
   "portal:keka:TransGanization": {
@@ -1685,25 +1693,25 @@
   "portal:recruitee:TransPerfect": {
    "ok": 1,
    "failed": 0,
-   "jobs": 113,
+   "jobs": 115,
    "errors": []
   },
   "portal:keka:TrueFan": {
    "ok": 1,
    "failed": 0,
-   "jobs": 7,
+   "jobs": 6,
    "errors": []
   },
   "portal:greenhouse:Truecaller": {
    "ok": 1,
    "failed": 0,
-   "jobs": 14,
+   "jobs": 15,
    "errors": []
   },
   "portal:smartrecruiters:TurnerTownsend": {
    "ok": 1,
    "failed": 0,
-   "jobs": 181,
+   "jobs": 180,
    "errors": []
   },
   "portal:greenhouse:Twilio": {
@@ -1721,7 +1729,7 @@
   "portal:ashby:Uipath": {
    "ok": 1,
    "failed": 0,
-   "jobs": 21,
+   "jobs": 18,
    "errors": []
   },
   "portal:lever:Unlimit": {
@@ -1733,7 +1741,7 @@
   "portal:greenhouse:VML/WPP Enterprise Solutions": {
    "ok": 1,
    "failed": 0,
-   "jobs": 63,
+   "jobs": 62,
    "errors": []
   },
   "portal:workable:Valsoft Corp": {
@@ -1745,13 +1753,13 @@
   "portal:keka:Vashi Integrated": {
    "ok": 1,
    "failed": 0,
-   "jobs": 140,
+   "jobs": 142,
    "errors": []
   },
   "portal:lever:Veeva Systems": {
    "ok": 1,
    "failed": 0,
-   "jobs": 95,
+   "jobs": 94,
    "errors": []
   },
   "portal:ashby:Verint": {
@@ -1763,19 +1771,19 @@
   "portal:smartrecruiters:WNSGlobalServices144": {
    "ok": 1,
    "failed": 0,
-   "jobs": 72,
+   "jobs": 77,
    "errors": []
   },
   "portal:greenhouse:WPP": {
    "ok": 1,
    "failed": 0,
-   "jobs": 113,
+   "jobs": 115,
    "errors": []
   },
   "portal:greenhouse:WPP Media": {
    "ok": 1,
    "failed": 0,
-   "jobs": 234,
+   "jobs": 247,
    "errors": []
   },
   "portal:workable:Wati Dot I O": {
@@ -1787,7 +1795,7 @@
   "portal:lever:Weekday (YC W21)": {
    "ok": 1,
    "failed": 0,
-   "jobs": 56,
+   "jobs": 58,
    "errors": []
   },
   "portal:workable:YouTrip": {
@@ -1811,7 +1819,7 @@
   "portal:keka:eloelo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 41,
+   "jobs": 42,
    "errors": []
   },
   "portal:workable:xponentiate": {
@@ -1820,40 +1828,64 @@
    "jobs": 12,
    "errors": []
   },
-  "portal:greenhouse:ClearView Healthcare Partners": {
+  "portal:smartrecruiters:Integrichain1": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 18,
+   "errors": []
+  },
+  "portal:keka:Primetrace Technologies": {
    "ok": 1,
    "failed": 0,
    "jobs": 13,
    "errors": []
   },
-  "portal:ashby:Ramp": {
+  "portal:lever:ShopBack": {
    "ok": 1,
    "failed": 0,
-   "jobs": 9,
+   "jobs": 14,
    "errors": []
   },
-  "portal:keka:Express": {
+  "portal:smartrecruiters:OutpostVFX": {
    "ok": 1,
    "failed": 0,
-   "jobs": 19,
+   "jobs": 13,
+   "errors": []
+  },
+  "portal:keka:Airpay": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 18,
+   "errors": []
+  },
+  "portal:smartrecruiters:SmithsGroup2": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 86,
+   "errors": []
+  },
+  "portal:keka:Skylarkdrones": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 16,
    "errors": []
   },
   "linkedin": {
-   "ok": 124,
+   "ok": 122,
    "failed": 0,
-   "jobs": 250,
+   "jobs": 314,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 520,
+   "jobs": 638,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1109,
+   "jobs": 1121,
    "errors": []
   },
   "discovery:google": {
@@ -1865,19 +1897,19 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 960,
+   "jobs": 1491,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 67,
+   "jobs": 103,
    "errors": []
   },
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1887,
+   "jobs": 1981,
    "errors": []
   },
   "naukri (browser)": {
@@ -1885,113 +1917,138 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
+  },
+  "descriptions": {
+   "ok": 0,
+   "failed": 18,
+   "jobs": 0,
+   "errors": [
+    "Salesforce Senior Technical Consultant -Migration-Marketing Cloud: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Salesforce Senior Technical Consultant - B2B: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Salesforce Agentforce and Data360 Consumption Lead: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 18,
-  "queries_failed": 12,
-  "results": 106,
-  "ats_links": 85,
-  "tenants_found": 66,
-  "skipped_known": 26,
-  "skipped_recent": 19,
+  "queries_run": 16,
+  "queries_failed": 14,
+  "results": 118,
+  "ats_links": 77,
+  "tenants_found": 58,
+  "skipped_known": 20,
+  "skipped_recent": 16,
   "added": [
-   "ClearView Healthcare Partners (greenhouse:clearviewhealthcarepartners)",
-   "Ramp (ashby:ramp)",
-   "Express (keka:express)"
+   "Integrichain1 (smartrecruiters:integrichain1)",
+   "Primetrace Technologies (keka:primetrace)",
+   "ShopBack (lever:shopback-2)",
+   "OutpostVFX (smartrecruiters:OutpostVFX)",
+   "Airpay (keka:airpay)",
+   "SmithsGroup2 (smartrecruiters:SmithsGroup2)",
+   "Skylarkdrones (keka:skylarkdrones)"
   ],
   "errors": [
-   "site:boards.greenhouse.io (\"Strategic Initiatives\" OR \"Speci\u2026: DDGSException: No results found.",
-   "site:jobs.ashbyhq.com (\"Strategic Initiatives\" OR \"Special P\u2026: DDGSException: No results found.",
-   "site:apply.workable.com (\"Strategic Initiatives\" OR \"Special\u2026: DDGSException: No results found."
+   "site:boards.greenhouse.io (\"Growth Manager\" OR \"Retention Ma\u2026: DDGSException: No results found.",
+   "site:job-boards.greenhouse.io (\"Growth Manager\" OR \"Retentio\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Growth Manager\" OR \"Retention Manage\u2026: DDGSException: No results found."
   ],
   "stopped_early": false,
   "vetting": {
-   "checked": 20,
-   "kept": 3,
+   "checked": 21,
+   "kept": 7,
    "unreadable": 0,
    "no_matching_role": [
-    "City of Philadelphia Revenue",
-    "Greenhouse",
-    "Current Advisors",
-    "Acumen",
-    "Instawork",
-    "Aquaria",
-    "Skylight Frame",
-    "Assala Energy",
-    "Tether",
-    "British Asian Trust",
-    "Crusoe",
-    "Bolt Farm Treehouse",
-    "Targetpublications",
-    "Marutee",
-    "Marutitech",
-    "Atari",
-    "NeuraFlash, Part of Accenture"
+    "Big Health",
+    "Csit",
+    "Lucas Museum of Narrative Art",
+    "Xsolla",
+    "Reservoir",
+    "Ubisoft2",
+    "Syngenta Group Head",
+    "Coalfire",
+    "FusionConsulting",
+    "Lemon.io",
+    "Supabase",
+    "Ruby Labs",
+    "Perplexity",
+    "CaliforniaClosets"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 6,
-  "linkedin": 40
+  "careers portal": 28,
+  "linkedin": 5,
+  "iimjobs": 28
  },
- "linkedin_detail_blocked": false,
+ "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 10,
+  "got_429": 26,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 10076,
-   "after_filters": 1346,
-   "kept_new": 44
+   "raw": 10488,
+   "after_filters": 1412,
+   "kept_new": 88
   },
   "linkedin": {
-   "raw": 770,
-   "after_filters": 366,
-   "kept_new": 25
+   "raw": 952,
+   "after_filters": 451,
+   "kept_new": 72
   },
   "indeed": {
-   "raw": 1109,
-   "after_filters": 454,
-   "kept_new": 1
+   "raw": 1121,
+   "after_filters": 444,
+   "kept_new": 17
   },
   "iimjobs": {
-   "raw": 960,
-   "after_filters": 75
+   "raw": 1491,
+   "after_filters": 148,
+   "kept_new": 15
   },
   "hirist": {
-   "raw": 67,
-   "after_filters": 7
+   "raw": 103,
+   "after_filters": 21
   },
   "instahyre": {
-   "raw": 1887,
-   "after_filters": 546,
-   "kept_new": 4
+   "raw": 1981,
+   "after_filters": 582,
+   "kept_new": 13
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Arise Ventures",
-   "Revin Krishi"
+   "Black Turtle",
+   "ASTAGURU AUCTION HOUSE PRIVATE LIMITED",
+   "Vashistha Consulting Group (VCG)",
+   "Innefu Labs",
+   "EnergyBridge Tech India Pvt Ltd",
+   "Piramal Pharma Limited",
+   "Native",
+   "SNV AVIATION PRIVATE LIMITED",
+   "Moresons",
+   "My City Galaxy",
+   "Info Edge India Ltd",
+   "Smith+Nephew",
+   "Wilber & Longenbaugh LLC",
+   "Ouster"
   ],
   "with_portal": 37
  },
  "counts": {
-  "raw": 14869,
-  "after_filters": 2794,
-  "judged": 168,
-  "kept": 74,
-  "duplicates_folded": 42,
-  "on_dashboard": 1350,
+  "raw": 16136,
+  "after_filters": 3058,
+  "judged": 1104,
+  "kept": 205,
+  "duplicates_folded": 49,
+  "on_dashboard": 1490,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 403
+   "auto": 407
   }
  }
 }

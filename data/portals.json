@@ -598,6 +598,10 @@
   "type": null,
   "checked": "2026-12-04"
  },
+ "Arise Ventures": {
+  "type": null,
+  "checked": "2026-12-09"
+ },
  "Arnnima Solution": {
   "type": null,
   "checked": "2026-10-31"
@@ -5367,6 +5371,12 @@
   "type": null,
   "checked": "2026-12-02"
  },
+ "Ouster": {
+  "type": "ashby",
+  "tenant": "Ouster",
+  "harvested": true,
+  "checked": "2026-12-09"
+ },
  "Ownly": {
   "type": null,
   "checked": "2026-10-23"
@@ -6181,6 +6191,10 @@
   "type": null,
   "checked": "2026-10-26"
  },
+ "Revin Krishi": {
+  "type": null,
+  "checked": "2026-12-09"
+ },
  "Revspot": {
   "type": "keka",
   "tenant": "revspottechnologiesprivatelimited",
@@ -6728,6 +6742,21 @@
  "Smartsheet": {
   "type": null,
   "checked": "2026-10-22"
+ },
+ "Smith+Nephew": {
+  "type": "workday",
+  "tenant": "smithnephew",
+  "wd": "wd5",
+  "site": "External",
+  "search": [
+   "India",
+   "Bengaluru",
+   "Gurugram",
+   "Mumbai",
+   "Hyderabad"
+  ],
+  "harvested": true,
+  "checked": "2026-12-09"
  },
  "Snabbit": {
   "type": "darwinbox",
