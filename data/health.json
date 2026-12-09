@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-08",
+ "run_date": "2026-12-09",
  "first_run": false,
  "sources": {
   "portal:darwinbox:Porter": {
@@ -61,16 +61,20 @@
    "errors": []
   },
   "portal:workday:Walmart": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 164,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   ]
   },
   "portal:workday:Visa": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 92,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+   ]
   },
   "portal:darwinbox:Tata 1mg": {
    "ok": 0,
@@ -111,7 +115,7 @@
   "portal:makemytrip:MakeMyTrip": {
    "ok": 1,
    "failed": 0,
-   "jobs": 51,
+   "jobs": 50,
    "errors": []
   },
   "portal:keka:SolarSquare": {
@@ -183,7 +187,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workday:PwC India": {
@@ -191,7 +195,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:amazon:Amazon": {
@@ -899,7 +903,7 @@
   "portal:greenhouse:Anaplan": {
    "ok": 1,
    "failed": 0,
-   "jobs": 57,
+   "jobs": 59,
    "errors": []
   },
   "portal:darwinbox:Angel One": {
@@ -964,6 +968,18 @@
    "jobs": 18,
    "errors": []
   },
+  "portal:workable:BreachLock": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 9,
+   "errors": []
+  },
+  "portal:keka:Bridgestone": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 95,
+   "errors": []
+  },
   "portal:lever:Brillio": {
    "ok": 1,
    "failed": 0,
@@ -1015,7 +1031,13 @@
   "portal:greenhouse:Deliveroo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 152,
+   "jobs": 153,
+   "errors": []
+  },
+  "portal:lever:Distro": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 17,
    "errors": []
   },
   "portal:lever:Dnb": {
@@ -1186,6 +1208,12 @@
    "jobs": 66,
    "errors": []
   },
+  "portal:smartrecruiters:HMGroup": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 111,
+   "errors": []
+  },
   "portal:ashby:Harvey": {
    "ok": 1,
    "failed": 0,
@@ -1262,6 +1290,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 7,
+   "errors": []
+  },
+  "portal:keka:Justopulse": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 39,
    "errors": []
   },
   "portal:greenhouse:Karya": {
@@ -1403,7 +1437,7 @@
   "portal:smartrecruiters:NielsenIQ": {
    "ok": 1,
    "failed": 0,
-   "jobs": 79,
+   "jobs": 80,
    "errors": []
   },
   "portal:greenhouse:OLIVER - APAC": {
@@ -1499,7 +1533,7 @@
   "portal:workable:Quantumloopai": {
    "ok": 1,
    "failed": 0,
-   "jobs": 59,
+   "jobs": 61,
    "errors": []
   },
   "portal:greenhouse:Quince": {
@@ -1586,6 +1620,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 34,
+   "errors": []
+  },
+  "portal:keka:Stayvista": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 103,
    "errors": []
   },
   "portal:greenhouse:Systemiq": {
@@ -1780,58 +1820,40 @@
    "jobs": 12,
    "errors": []
   },
-  "portal:smartrecruiters:HMGroup": {
+  "portal:greenhouse:ClearView Healthcare Partners": {
    "ok": 1,
    "failed": 0,
-   "jobs": 111,
+   "jobs": 13,
    "errors": []
   },
-  "portal:keka:Bridgestone": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 95,
-   "errors": []
-  },
-  "portal:keka:Justopulse": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 39,
-   "errors": []
-  },
-  "portal:lever:Distro": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 17,
-   "errors": []
-  },
-  "portal:workable:BreachLock": {
+  "portal:ashby:Ramp": {
    "ok": 1,
    "failed": 0,
    "jobs": 9,
    "errors": []
   },
-  "portal:keka:Stayvista": {
+  "portal:keka:Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 103,
+   "jobs": 19,
    "errors": []
   },
   "linkedin": {
-   "ok": 122,
+   "ok": 124,
    "failed": 0,
-   "jobs": 229,
+   "jobs": 250,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 609,
+   "jobs": 520,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1104,
+   "jobs": 1109,
    "errors": []
   },
   "discovery:google": {
@@ -1855,7 +1877,7 @@
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1929,
+   "jobs": 1887,
    "errors": []
   },
   "naukri (browser)": {
@@ -1863,124 +1885,113 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
-  },
-  "descriptions": {
-   "ok": 0,
-   "failed": 12,
-   "jobs": 0,
-   "errors": [
-    "Visa Analyst, Client Consulting - AI: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Visa Sr Sourcing Manager, Process & Systems Excellence: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Visa Sr. Associate Counsel: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 21,
-  "queries_failed": 9,
-  "results": 149,
-  "ats_links": 108,
-  "tenants_found": 60,
-  "skipped_known": 18,
-  "skipped_recent": 27,
+  "queries_run": 18,
+  "queries_failed": 12,
+  "results": 106,
+  "ats_links": 85,
+  "tenants_found": 66,
+  "skipped_known": 26,
+  "skipped_recent": 19,
   "added": [
-   "HMGroup (smartrecruiters:HMGroup)",
-   "Bridgestone (keka:bridgestone1)",
-   "Justopulse (keka:justopulse)",
-   "Distro (lever:distro)",
-   "BreachLock (workable:breachlock)",
-   "Stayvista (keka:stayvista)"
+   "ClearView Healthcare Partners (greenhouse:clearviewhealthcarepartners)",
+   "Ramp (ashby:ramp)",
+   "Express (keka:express)"
   ],
   "errors": [
-   "site:jobs.lever.co (\"Generalist\" OR \"Business Manager\") (\"Mu\u2026: DDGSException: No results found.",
-   "site:boards.greenhouse.io (\"Generalist\" OR \"Business Manager\u2026: DDGSException: No results found.",
-   "site:jobs.ashbyhq.com (\"Generalist\" OR \"Business Manager\") (\u2026: DDGSException: No results found."
+   "site:boards.greenhouse.io (\"Strategic Initiatives\" OR \"Speci\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Strategic Initiatives\" OR \"Special P\u2026: DDGSException: No results found.",
+   "site:apply.workable.com (\"Strategic Initiatives\" OR \"Special\u2026: DDGSException: No results found."
   ],
   "stopped_early": false,
   "vetting": {
-   "checked": 15,
-   "kept": 6,
+   "checked": 20,
+   "kept": 3,
    "unreadable": 0,
    "no_matching_role": [
-    "PitchBlackCreative",
-    "NBCUniversal3",
-    "Jam City",
-    "Kairos Project",
-    "ClarityPay",
-    "ASSYSTEM",
-    "Meridial",
-    "Commvault",
-    "Adda247"
+    "City of Philadelphia Revenue",
+    "Greenhouse",
+    "Current Advisors",
+    "Acumen",
+    "Instawork",
+    "Aquaria",
+    "Skylight Frame",
+    "Assala Energy",
+    "Tether",
+    "British Asian Trust",
+    "Crusoe",
+    "Bolt Farm Treehouse",
+    "Targetpublications",
+    "Marutee",
+    "Marutitech",
+    "Atari",
+    "NeuraFlash, Part of Accenture"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 13,
-  "linkedin": 62,
-  "iimjobs": 1
+  "careers portal": 6,
+  "linkedin": 40
  },
  "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 11,
+  "got_429": 10,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 10286,
-   "after_filters": 1358,
-   "kept_new": 55
+   "raw": 10076,
+   "after_filters": 1346,
+   "kept_new": 44
   },
   "linkedin": {
-   "raw": 838,
-   "after_filters": 353,
-   "kept_new": 27
+   "raw": 770,
+   "after_filters": 366,
+   "kept_new": 25
   },
   "indeed": {
-   "raw": 1104,
-   "after_filters": 462,
-   "kept_new": 7
+   "raw": 1109,
+   "after_filters": 454,
+   "kept_new": 1
   },
   "iimjobs": {
    "raw": 960,
-   "after_filters": 155
+   "after_filters": 75
   },
   "hirist": {
    "raw": 67,
-   "after_filters": 17
+   "after_filters": 7
   },
   "instahyre": {
-   "raw": 1929,
-   "after_filters": 578,
+   "raw": 1887,
+   "after_filters": 546,
    "kept_new": 4
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "ClayCo. Cosmetics Private Limited",
-   "BSH Home Appliances India",
-   "Madverse Music Group",
-   "Credit Saison India",
-   "LS Digital Group",
-   "Aistra",
-   "Beyond Bancard"
+   "Arise Ventures",
+   "Revin Krishi"
   ],
-  "with_portal": 38
+  "with_portal": 37
  },
  "counts": {
-  "raw": 15184,
-  "after_filters": 2923,
-  "judged": 269,
-  "kept": 93,
-  "duplicates_folded": 44,
-  "on_dashboard": 1472,
+  "raw": 14869,
+  "after_filters": 2794,
+  "judged": 168,
+  "kept": 74,
+  "duplicates_folded": 42,
+  "on_dashboard": 1350,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 406
+   "auto": 403
   }
  }
 }

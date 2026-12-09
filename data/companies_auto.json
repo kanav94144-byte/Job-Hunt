@@ -230,12 +230,12 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 147,
+  "hits": 150,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
   ],
-  "last_hit": "2026-12-08"
+  "last_hit": "2026-12-09"
  },
  "Aistra": {
   "first_seen": "2026-12-08",
@@ -245,15 +245,6 @@
    "Forward Deployed Consultant (FDC)"
   ],
   "last_hit": "2026-12-08"
- },
- "Allegiance Water Private Limited": {
-  "first_seen": "2026-11-29",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-11-29"
  },
  "AlphaSense": {
   "first_seen": "2026-12-07",
@@ -339,6 +330,15 @@
    "harvested": true
   },
   "via": "ats-dork"
+ },
+ "Arise Ventures": {
+  "first_seen": "2026-12-09",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Founders Office"
+  ],
+  "last_hit": "2026-12-09"
  },
  "Arrowster": {
   "first_seen": "2026-12-05",
@@ -674,14 +674,14 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 30,
+  "hits": 31,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
    "AI Business Analyst",
    "AI Programme Manager - Wealth & Asset Management "
   ],
-  "last_hit": "2026-12-08",
+  "last_hit": "2026-12-09",
   "ats": {
    "type": "greenhouse",
    "tenant": "capco",
@@ -777,6 +777,22 @@
   "ats": {
    "type": "keka",
    "tenant": "cleanmax",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
+ "ClearView Healthcare Partners": {
+  "first_seen": "2026-12-09",
+  "hits": 7,
+  "band": "unknown",
+  "titles": [
+   "Consulting Project Team Lead - Corporate Strategy",
+   "Consulting Project Team Lead - Pricing & Market Access"
+  ],
+  "last_hit": "2026-12-09",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "clearviewhealthcarepartners",
    "harvested": true
   },
   "via": "ats-dork"
@@ -959,14 +975,14 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 66,
+  "hits": 69,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
    "Business Development Manager - Abu Dhabi",
    "Business Development Manager - Dubai"
   ],
-  "last_hit": "2026-12-08",
+  "last_hit": "2026-12-09",
   "ats": {
    "type": "greenhouse",
    "tenant": "deliveroo",
@@ -1030,12 +1046,12 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 176,
+  "hits": 178,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
   ],
-  "last_hit": "2026-12-08"
+  "last_hit": "2026-12-09"
  },
  "Dr. Reddy's Laboratories": {
   "first_seen": "2026-12-02",
@@ -1278,6 +1294,21 @@
    "Business Development Specialist"
   ],
   "last_hit": "2026-12-08"
+ },
+ "Express": {
+  "first_seen": "2026-12-09",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Manager - Pricing Freight Forwarding"
+  ],
+  "last_hit": "2026-12-09",
+  "ats": {
+   "type": "keka",
+   "tenant": "express",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "FRND": {
   "first_seen": "2026-10-30",
@@ -2004,14 +2035,14 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 22,
+  "hits": 23,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
    "Hospitality Lead, Founder's Office",
    "Policy Program Manager"
   ],
-  "last_hit": "2026-12-08",
+  "last_hit": "2026-12-09",
   "ats": {
    "type": "greenhouse",
    "tenant": "karya",
@@ -2267,15 +2298,6 @@
    "Regional Category Manager"
   ],
   "last_hit": "2026-12-03"
- },
- "Lupin": {
-  "first_seen": "2026-11-22",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Manager - Strategy Cell"
-  ],
-  "last_hit": "2026-11-29"
  },
  "Luxasia": {
   "first_seen": "2026-12-07",
@@ -2701,15 +2723,6 @@
   ],
   "last_hit": "2026-12-08"
  },
- "Onsitego": {
-  "first_seen": "2026-11-29",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Product Manager\n1 day ago"
-  ],
-  "last_hit": "2026-11-29"
- },
  "Openai": {
   "first_seen": "2026-12-07",
   "hits": 1,
@@ -2791,14 +2804,14 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 137,
+  "hits": 151,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
    "Business Operations Associate- KYC_Noida",
    "Cluster Manager -  Manager - QR - Chandigarh"
   ],
-  "last_hit": "2026-12-08",
+  "last_hit": "2026-12-09",
   "ats": {
    "type": "lever",
    "tenant": "paytmpayments",
@@ -2920,13 +2933,13 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 17,
+  "hits": 18,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
    "Business Development Manager"
   ],
-  "last_hit": "2026-12-08",
+  "last_hit": "2026-12-09",
   "ats": {
    "type": "ashby",
    "tenant": "qlub",
@@ -2969,14 +2982,14 @@
  },
  "Quantumloopai": {
   "first_seen": "2026-12-06",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Business Analyst - India Remote",
    "NHS Partnerships Lead (Integrated Care Boards)",
    "Revenue Operations Manager"
   ],
-  "last_hit": "2026-12-06",
+  "last_hit": "2026-12-09",
   "ats": {
    "type": "workable",
    "tenant": "quantumloopai",
@@ -3053,6 +3066,21 @@
    "Associate Product Manager at Dhan (Raise)"
   ],
   "last_hit": "2026-12-03"
+ },
+ "Ramp": {
+  "first_seen": "2026-12-09",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "KYB Operations Lead, UK"
+  ],
+  "last_hit": "2026-12-09",
+  "ats": {
+   "type": "ashby",
+   "tenant": "ramp",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Rapid Technologies": {
   "first_seen": "2026-12-07",
@@ -3138,6 +3166,15 @@
   ],
   "last_hit": "2026-12-05"
  },
+ "Revin Krishi": {
+  "first_seen": "2026-12-09",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Associate – Strategic Sales & Partnerships"
+  ],
+  "last_hit": "2026-12-09"
+ },
  "Richpanel 1": {
   "first_seen": "2026-12-03",
   "hits": 0,
@@ -3181,12 +3218,12 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 26,
+  "hits": 27,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
   ],
-  "last_hit": "2026-12-08",
+  "last_hit": "2026-12-09",
   "ats": {
    "type": "smartrecruiters",
    "tenant": "SAPITBusinessSysteme",
@@ -3965,15 +4002,6 @@
   ],
   "last_hit": "2026-12-02"
  },
- "VIP Industries": {
-  "first_seen": "2026-11-30",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager - Ecommerce"
-  ],
-  "last_hit": "2026-11-30"
- },
  "VML/WPP Enterprise Solutions": {
   "first_seen": "2026-12-06",
   "hits": 7,
@@ -4325,15 +4353,6 @@
    "Senior Manager - Brand Partnerships & Ad Sales"
   ],
   "last_hit": "2026-12-07"
- },
- "ZOOP": {
-  "first_seen": "2026-11-30",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Product Manager - B2C"
-  ],
-  "last_hit": "2026-11-30"
  },
  "Zamp": {
   "first_seen": "2026-11-27",
