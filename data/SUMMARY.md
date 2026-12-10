@@ -1,50 +1,55 @@
-# Job Hunt – 2026-12-10 00:53 UTC
+# Job Hunt – 2026-12-10 05:10 UTC
 
-**19 new roles today** · 1372 active on the dashboard
+**24 new roles today** · 1384 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 11139 | 1514 | 52 |
-| hirist | 44 | 16 | 0 |
-| iimjobs | 1025 | 73 | 0 |
-| indeed | 1183 | 474 | 10 |
-| instahyre | 1968 | 573 | 6 |
-| linkedin | 645 | 343 | 22 |
+| careers portal | 10543 | 1398 | 50 |
+| hirist | 48 | 17 | 0 |
+| iimjobs | 1060 | 80 | 2 |
+| indeed | 1178 | 491 | 3 |
+| instahyre | 2059 | 612 | 11 |
+| linkedin | 385 | 201 | 8 |
 
-Auto-watchlist: 400 companies (37 with a readable portal) · added: Ooms Polymer Modified Bitumen Pvt. Ltd., Splendid Info Tech - India, CRISIL
+Auto-watchlist: 400 companies (36 with a readable portal) · added: Opus Solutions, West Pharmaceutical Services
 
-ATS search (ddgs): 3/440 queries run (6 failed), 0 portals seen, 0 new companies · STOPPED EARLY (search engine limiting us)
+ATS search (ddgs): 18/440 queries run (12 failed), 58 portals seen, 5 new companies · Biffa Waste Services (workable:biffa), Valeohealth (keka:valeohealth), Column (ashby:column), Mistral Ai (ashby:mistral.ai), Olsam Group (recruitee:olsamgroup)
 
-## Tier A (6)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Ooms Polymer Modified Bitumen Pvt. Ltd. | Chief of Staff | Gurugram | 0-5 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499319358) |
-| Splendid Info Tech - India | Business Development Manager | Kanpur | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497434589) |
-| Emergent Labs | Business Development Representative - Enterprise | India | 1-4 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://grnh.se/n7hrtce79us) |
-| CRISIL | Associate Consultant | India | not stated | Yes | ~₹10–20 LPA (est.) | [open](https://career.crisil.com/crisil/jobview/associate-consultant-mumbai-maharashtra-india-2026100116400152) |
-| PwC India | IN_ Senior Associate_AI +ETL Testing_GCC_Advisory_Bangalore | Bengaluru | not stated | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500281857) |
-| Dot & Key | Influencer Marketing - Communication | Kolkata | 2-4 yrs | Yes | ~₹18–30 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499318330) |
-
-## Tier B (7)
+## Tier A (2)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| NielsenIQ | Learning Analytics & Adoption Consultant | Pune | 2-5 yrs | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/NielsenIQ/744000166297570-learning-analytics-adoption-consultant) |
-| InMobi / Glance | Senior Associate - Account Development | India | 4-5 yrs | – | ~₹16–26 LPA (est.) | [open](https://grnh.se/hux7w82u1us) |
-| WPP | Manager, Programmatic, Media Delivery and Operations, India | India | 3+ yrs | – | ~₹18–32 LPA (est.) | [open](https://grnh.se/xdghdtt88us) |
-| PwC India | Business Analyst Data Modelling-Associate - Kolkata Y-14 - Technology Consulting | Kolkata | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500242465) |
-| EY GDS | Client Technology-Ops And Support-AI Innovation And Vendor Management Lead | Bengaluru | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4483648145) |
-| Dot & Key | Assistant Manager - Paid Partnership | Kolkata | not stated | – | ~₹18–30 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499326121) |
-| Gartner | Business Development Executive - MSE, GTS (B2B, End to end Sales) | 2-6 years | Gurugram | not stated | – | ~₹10–20 LPA (est.) | [open](https://gartner.wd5.myworkdayjobs.com/EXT/job/Gurgaon/Business-Development-Executive--MSE--GTS_115865) |
+| West Pharmaceutical Services | Business Development Manager, Integrated System | Singapore · S00 | 3+ yrs | Yes | not stated | [open](https://careers.westpharma.com/job/Singapore-Business-Development-Manager%2C-Integrated-System-SG/1464763233/) |
+| Opus Solutions | Domain Consultant | Pune | 4-10 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.iimjobs.com/j/opus-technologies-domain-functional-consultant-bfs-iimisbfmsmdi-1751582) |
 
-## Tier C (6)
+## Tier B (20)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Machine Maker | Sales Business Development Manager | Pune · Pimpri Chinchwad | 5+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497956322) |
-| Amazon | Sr. Training Specialist, AI-First Tools, International Seller Growth | India | 5+ yrs | – | ~₹20–32 LPA (est.) | [open](https://www.amazon.jobs/jobs/10624128/sr-training-specialist-aifirst-tools-international-seller-growth?cmpid=DA_INAD200785B) |
-| Atlassian | Manager, Account Management - India | Bengaluru · Greater Kolkata | 5+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500258708) |
-| Pilgrim | Senior Data Analyst | Mumbai | 2-4 yrs | – | ~₹10–18 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497960882) |
-| EY GDS | Senior Analyst - SaT - TMT - SaT - TCF - M&A Advisory - Mumbai | Mumbai | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499088047) |
-| Adobe | Sales & Solutions Specialist | Remote India | not stated | – | ~₹20–32 LPA (est.) | [open](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Sales---Solutions-Specialist_R173917) |
+| Amazon | Business Development Manager, External Partners, RBS Cross Border | Bengaluru | 3+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10625246/business-development-manager-external-partners-rbs-cross-border) |
+| Google | Workforce Management Program Manager | Bengaluru | 2+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.google.com/about/careers/applications/jobs/results/82556746068828870-web-solutions-engineer-i-youtube) |
+| Scapia | Founder's Office (Reports to Chief of Staff) | Bengaluru | not stated | – | ~₹30–45 LPA (est.) | [open](https://www.instahyre.com/job-577361-founders-office-reports-to-chief-of-staff-at-scapia-bangalore/) |
+| AI CERTs® | B2B Sales - US | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.instahyre.com/job-574274-b2b-sales-us-at-ai-certs-bangalore/) |
+| Deloitte USI | T&T - Customer - CS&D | Program Management - Analyst | Mumbai | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.instahyre.com/job-578259-tt-customer-csd-program-management-analyst-at-deloitte-mumbai/) |
+| EY GDS | Global Behavioral Analytics & AI Specialist | Bengaluru | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.instahyre.com/job-574899-global-behavioral-analytics-ai-specialist-at-ey-bangalore/) |
+| EY GDS | Product Manager-Customer Contact Experience Services | Bengaluru · Gurugram · Trivandrum | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.instahyre.com/job-574920-product-manager-customer-contact-experience-services-at-ey-bangalore-gurgaon-trivandrum/) |
+| Teachmint | Manager - Business & Partnerships (Mangalore) | Mangaluru · Gorakhpur | 3-6 yrs | – | ~₹18–32 LPA (est.) | [open](https://teachmint.keka.com/careers/jobdetails/149638) |
+| InMobi / Glance | Senior Associate - Deal Desk | India | not stated | – | ~₹16–26 LPA (est.) | [open](https://grnh.se/kt665jww1us) |
+| Ethos Life | Technical Program Manager | India | not stated | – | ~₹18–32 LPA (est.) | [open](https://grnh.se/4sm81n7t2us) |
+| Biffa Waste Services | Fleet Category Manager |  | not stated | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/2CEB99E9FD) |
+| Flipkart | Assistant Manager Business Development | Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499328054) |
+| Valeohealth | Category Manager - New Categories | Riyadh | 3+ yrs | – | SAR 144k–180k | [open](https://valeohealth.keka.com/careers/jobdetails/83701) |
+| Joveo Technologies | Senior Associate - New Strategic Initiatives | Bengaluru | 3-6 yrs | – | ~₹10–20 LPA (est.) | [open](https://www.iimjobs.com/j/joveo-senior-associate-new-strategic-initiatives-ai-labs-1751414) |
+| Valeohealth | Growth Marketing Manager (Performance & CRM) | Bengaluru | 4-7 yrs | – | ~₹18–32 LPA (est.) | [open](https://valeohealth.keka.com/careers/jobdetails/99374) |
+| Biffa Waste Services | Business Development Manager - SWRnewstar |  | not stated | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/9558A213D5) |
+| Biffa Waste Services | Business Development Manager - Hazardous Waste | Sheffield | not stated | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/592226D15F) |
+| Valeohealth | Business Analyst – Category & Growth | Bengaluru | 2-4 yrs | – | ~₹10–20 LPA (est.) | [open](https://valeohealth.keka.com/careers/jobdetails/96307) |
+| Mistral Ai | Senior Product Marketing Manager, Growth | London | not stated | – | not stated | [open](https://jobs.ashbyhq.com/mistral.ai/fb89fcb5-616d-4d86-9112-23676a3ab565) |
+| Mistral Ai | Associate AI Deployment Strategist | London | 1-2 yrs | – | not stated | [open](https://jobs.ashbyhq.com/mistral.ai/e16b3cc3-b3b4-48d4-8ca0-7bdc5defd0fc) |
+
+## Tier C (2)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Alvarez & Marsal | Associate, HRIS - Global Capability Center | Gurugram | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500497398) |
+| Mondelez | Sales Executive - MT - Mumbai | India | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499849657) |

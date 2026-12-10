@@ -49,12 +49,12 @@
  },
  "AI CERTs®": {
   "first_seen": "2026-11-09",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "APAC Business Development Manager"
   ],
-  "last_hit": "2026-12-02"
+  "last_hit": "2026-12-10"
  },
  "AMS International UAE": {
   "first_seen": "2026-12-01",
@@ -246,12 +246,12 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 157,
+  "hits": 160,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
   ],
-  "last_hit": "2026-12-09"
+  "last_hit": "2026-12-10"
  },
  "Aistra": {
   "first_seen": "2026-12-08",
@@ -509,6 +509,23 @@
   ],
   "last_hit": "2026-12-05"
  },
+ "Biffa Waste Services": {
+  "first_seen": "2026-12-10",
+  "hits": 3,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager - Hazardous Waste",
+   "Business Development Manager - SWRnewstar",
+   "Fleet Category Manager"
+  ],
+  "last_hit": "2026-12-10",
+  "ats": {
+   "type": "workable",
+   "tenant": "biffa",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "BitScale": {
   "first_seen": "2026-11-27",
   "hits": 3,
@@ -690,14 +707,14 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 33,
+  "hits": 34,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
    "AI Business Analyst",
    "AI Programme Manager - Wealth & Asset Management "
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "greenhouse",
    "tenant": "capco",
@@ -837,6 +854,22 @@
   ],
   "last_hit": "2026-12-04"
  },
+ "Column": {
+  "first_seen": "2026-12-10",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Growth (Russian speaking)",
+   "Growth (French speaking)"
+  ],
+  "last_hit": "2026-12-10",
+  "ats": {
+   "type": "ashby",
+   "tenant": "column",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Cooee": {
   "first_seen": "2026-12-08",
   "hits": 1,
@@ -973,14 +1006,14 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 73,
+  "hits": 75,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
    "Business Development Manager - Abu Dhabi",
    "Business Development Manager - Dubai"
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "greenhouse",
    "tenant": "deliveroo",
@@ -1044,12 +1077,12 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 182,
+  "hits": 184,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
   ],
-  "last_hit": "2026-12-09"
+  "last_hit": "2026-12-10"
  },
  "Dr. Reddy's Laboratories": {
   "first_seen": "2026-12-02",
@@ -1251,14 +1284,14 @@
  },
  "Ethos Life": {
   "first_seen": "2026-12-07",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Customer Operations Lead",
    "Lifecycle Operations Manager",
    "Manager, Strategy & Business Operations"
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "greenhouse",
    "tenant": "ethoslife",
@@ -1510,14 +1543,14 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 11,
+  "hits": 13,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
    "Business Operations Lead – Customer Lifecycle",
    "Business Operations Lead – Customer Lifecycle"
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "lever",
    "tenant": "getwingapp",
@@ -1991,12 +2024,12 @@
  },
  "Joveo Technologies": {
   "first_seen": "2026-12-04",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Associate Program Manager - Strategic Initiatives"
   ],
-  "last_hit": "2026-12-04"
+  "last_hit": "2026-12-10"
  },
  "Justopulse": {
   "first_seen": "2026-12-08",
@@ -2043,14 +2076,14 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 26,
+  "hits": 27,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
    "Hospitality Lead, Founder's Office",
    "Policy Program Manager"
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "greenhouse",
    "tenant": "karya",
@@ -2127,15 +2160,6 @@
   ],
   "last_hit": "2026-12-05"
  },
- "Konverz AI": {
-  "first_seen": "2026-12-01",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager (Enterprise SaaS Sales)"
-  ],
-  "last_hit": "2026-12-01"
- },
  "Kraft Heinz": {
   "first_seen": "2026-12-06",
   "hits": 1,
@@ -2171,15 +2195,6 @@
    "Associate Product Manager"
   ],
   "last_hit": "2026-12-08"
- },
- "LT Foods": {
-  "first_seen": "2026-12-01",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager: E-Commerce"
-  ],
-  "last_hit": "2026-12-01"
  },
  "Ladder of Changes": {
   "first_seen": "2026-12-03",
@@ -2377,15 +2392,6 @@
   ],
   "last_hit": "2026-12-08"
  },
- "Magic EdTech": {
-  "first_seen": "2026-12-01",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Growth Associate"
-  ],
-  "last_hit": "2026-12-01"
- },
  "Mahindra & Mahindra Ltd": {
   "first_seen": "2026-12-07",
   "hits": 1,
@@ -2528,6 +2534,23 @@
   },
   "via": "ats-dork"
  },
+ "Mistral Ai": {
+  "first_seen": "2026-12-10",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "AI Deployment Strategist",
+   "AI Deployment Strategist",
+   "AI Deployment Strategist, Defense - UK"
+  ],
+  "last_hit": "2026-12-10",
+  "ats": {
+   "type": "ashby",
+   "tenant": "mistral.ai",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Moresons": {
   "first_seen": "2026-12-09",
   "hits": 1,
@@ -2643,15 +2666,6 @@
   ],
   "last_hit": "2026-12-06"
  },
- "Neyyar Medicity Hospital": {
-  "first_seen": "2026-12-01",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Associate"
-  ],
-  "last_hit": "2026-12-01"
- },
  "NiCE": {
   "first_seen": "2026-11-17",
   "hits": 6,
@@ -2713,6 +2727,21 @@
   ],
   "last_hit": "2026-12-01"
  },
+ "Olsam Group": {
+  "first_seen": "2026-12-10",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Senior Global Brand Manager"
+  ],
+  "last_hit": "2026-12-10",
+  "ats": {
+   "type": "recruitee",
+   "tenant": "olsamgroup",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Olyv": {
   "first_seen": "2026-12-08",
   "hits": 1,
@@ -2747,6 +2776,15 @@
    "harvested": true
   },
   "via": "ats-dork"
+ },
+ "Opus Solutions": {
+  "first_seen": "2026-12-10",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Domain Consultant"
+  ],
+  "last_hit": "2026-12-10"
  },
  "Otavo.ai": {
   "first_seen": "2026-12-06",
@@ -2792,15 +2830,6 @@
   },
   "via": "ats-dork"
  },
- "PTC": {
-  "first_seen": "2026-12-01",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Project/Program Manager"
-  ],
-  "last_hit": "2026-12-01"
- },
  "Pandit Ventures Private Limited": {
   "first_seen": "2026-12-05",
   "hits": 1,
@@ -2838,14 +2867,14 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 179,
+  "hits": 193,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
    "Business Operations Associate- KYC_Noida",
    "Cluster Manager -  Manager - QR - Chandigarh"
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "lever",
    "tenant": "paytmpayments",
@@ -2992,13 +3021,13 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 20,
+  "hits": 21,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
    "Business Development Manager"
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "ashby",
    "tenant": "qlub",
@@ -3259,12 +3288,12 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 29,
+  "hits": 30,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "smartrecruiters",
    "tenant": "SAPITBusinessSysteme",
@@ -3432,15 +3461,6 @@
    "Business Development Manager - Global Executive MBA (GEMBA)"
   ],
   "last_hit": "2026-12-05"
- },
- "Skillskarma Services": {
-  "first_seen": "2026-12-01",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-12-01"
  },
  "Skillventory": {
   "first_seen": "2026-12-02",
@@ -3702,23 +3722,14 @@
   },
   "via": "ats-dork"
  },
- "TWF Flours": {
-  "first_seen": "2026-12-01",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Manager - Founder's Office"
-  ],
-  "last_hit": "2026-12-01"
- },
  "Teachmint": {
   "first_seen": "2026-12-04",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Program Manager (International Markets)"
   ],
-  "last_hit": "2026-12-04",
+  "last_hit": "2026-12-10",
   "ats": {
    "type": "keka",
    "tenant": "teachmint",
@@ -4069,14 +4080,31 @@
   },
   "via": "ats-dork"
  },
+ "Valeohealth": {
+  "first_seen": "2026-12-10",
+  "hits": 3,
+  "band": "unknown",
+  "titles": [
+   "Growth Marketing Manager (Performance & CRM)",
+   "Business Analyst – Category & Growth",
+   "Performance Marketing Specialist | E-commerce & Marketplaces"
+  ],
+  "last_hit": "2026-12-10",
+  "ats": {
+   "type": "keka",
+   "tenant": "valeohealth",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Valiance Solutions": {
   "first_seen": "2026-12-08",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Associate – Government Affairs & Strategic Partnerships"
   ],
-  "last_hit": "2026-12-09"
+  "last_hit": "2026-12-10"
  },
  "Valsoft Corp": {
   "first_seen": "2026-12-05",
@@ -4308,6 +4336,15 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-12-04"
+ },
+ "West Pharmaceutical Services": {
+  "first_seen": "2026-12-10",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager, Integrated System"
+  ],
+  "last_hit": "2026-12-10"
  },
  "White Bunnie": {
   "first_seen": "2026-12-07",

@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-09",
+ "run_date": "2026-12-10",
  "first_run": false,
  "sources": {
   "portal:darwinbox:Porter": {
@@ -67,10 +67,12 @@
    "errors": []
   },
   "portal:workday:Visa": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 91,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+   ]
   },
   "portal:darwinbox:Tata 1mg": {
    "ok": 0,
@@ -111,7 +113,7 @@
   "portal:makemytrip:MakeMyTrip": {
    "ok": 1,
    "failed": 0,
-   "jobs": 51,
+   "jobs": 49,
    "errors": []
   },
   "portal:keka:SolarSquare": {
@@ -135,10 +137,12 @@
    "errors": []
   },
   "portal:workday:Mastercard": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 108,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+   ]
   },
   "portal:lever:CRED": {
    "ok": 1,
@@ -189,7 +193,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:amazon:Amazon": {
@@ -199,16 +203,20 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 90,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Adobe": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 64,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:darwinbox:Zepto": {
    "ok": 0,
@@ -253,7 +261,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -407,7 +415,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -455,10 +463,12 @@
    ]
   },
   "portal:workday:Sprinklr": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 14,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:darwinbox:MoEngage": {
    "ok": 0,
@@ -885,7 +895,7 @@
   "portal:ashby:Airwallex": {
    "ok": 1,
    "failed": 0,
-   "jobs": 190,
+   "jobs": 191,
    "errors": []
   },
   "portal:greenhouse:AlphaSense": {
@@ -1053,7 +1063,7 @@
   "portal:smartrecruiters:Dr. Reddy's Laboratories": {
    "ok": 1,
    "failed": 0,
-   "jobs": 89,
+   "jobs": 93,
    "errors": []
   },
   "portal:lever:Drivetrain": {
@@ -1167,16 +1177,20 @@
    "errors": []
   },
   "portal:workday:Gartner": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 37,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Genpact": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 250,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:lever:Getwingapp": {
    "ok": 1,
@@ -1221,10 +1235,12 @@
    "errors": []
   },
   "portal:workday:IFF": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 41,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:smartrecruiters:INDEGENELIMITED": {
    "ok": 1,
@@ -1257,10 +1273,12 @@
    "errors": []
   },
   "portal:workday:Ingram Micro": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 36,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workable:Innovaccer Analytics": {
    "ok": 1,
@@ -1279,7 +1297,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workable:Jagex Limited": {
@@ -1353,7 +1371,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Masters Union": {
@@ -1439,7 +1457,7 @@
   "portal:ashby:Openai": {
    "ok": 1,
    "failed": 0,
-   "jobs": 92,
+   "jobs": 91,
    "errors": []
   },
   "portal:ashby:Ouster": {
@@ -1455,10 +1473,12 @@
    "errors": []
   },
   "portal:workday:PTC": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 41,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:lever:Pattern": {
    "ok": 1,
@@ -1473,10 +1493,12 @@
    "errors": []
   },
   "portal:workday:Pfizer": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 21,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:keka:Praxis Global Alliance": {
    "ok": 1,
@@ -1489,7 +1511,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://priceline.wd1.myworkdayjobs.com/wday/cxs/priceline/Priceline/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:keka:Primetrace Technologies": {
@@ -1585,7 +1607,7 @@
   "portal:smartrecruiters:SAPITBusinessSysteme": {
    "ok": 1,
    "failed": 0,
-   "jobs": 59,
+   "jobs": 60,
    "errors": []
   },
   "portal:keka:Salesdemo": {
@@ -1599,7 +1621,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://seatrium.wd3.myworkdayjobs.com/wday/cxs/seatrium/SeatriumCareers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:smartrecruiters:ServiceNow": {
@@ -1639,10 +1661,12 @@
    "errors": []
   },
   "portal:workday:Smith+Nephew": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 19,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:smartrecruiters:SmithsGroup2": {
    "ok": 1,
@@ -1848,8 +1872,38 @@
    "jobs": 12,
    "errors": []
   },
+  "portal:workable:Biffa Waste Services": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 117,
+   "errors": []
+  },
+  "portal:keka:Valeohealth": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 59,
+   "errors": []
+  },
+  "portal:ashby:Column": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 3,
+   "errors": []
+  },
+  "portal:ashby:Mistral Ai": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 31,
+   "errors": []
+  },
+  "portal:recruitee:Olsam Group": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 3,
+   "errors": []
+  },
   "linkedin": {
-   "ok": 119,
+   "ok": 123,
    "failed": 0,
    "jobs": 175,
    "errors": []
@@ -1857,13 +1911,13 @@
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 470,
+   "jobs": 210,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1183,
+   "jobs": 1178,
    "errors": []
   },
   "discovery:google": {
@@ -1875,19 +1929,19 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1025,
+   "jobs": 1060,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 44,
+   "jobs": 48,
    "errors": []
   },
   "instahyre": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1968,
+   "jobs": 2059,
    "errors": []
   },
   "naukri (browser)": {
@@ -1898,99 +1952,115 @@
   },
   "descriptions": {
    "ok": 0,
-   "failed": 29,
+   "failed": 1,
    "jobs": 0,
    "errors": [
-    "PTC Product Manager: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "PTC Senior Project/Program Manager: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Pfizer Program Manager, Medical Communications and Content Solutions (MCCS): skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "Walmart (IND) Manager, Administrative Support: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 3,
-  "queries_failed": 6,
-  "results": 20,
-  "ats_links": 0,
-  "tenants_found": 0,
-  "skipped_known": 0,
-  "skipped_recent": 0,
-  "added": [],
-  "errors": [
-   "site:job-boards.greenhouse.io (\"Growth Manager\" OR \"Retentio\u2026: DDGSException: No results found.",
-   "site:jobs.ashbyhq.com (\"Growth Manager\" OR \"Retention Manage\u2026: DDGSException: No results found.",
-   "site:apply.workable.com (\"Growth Manager\" OR \"Retention Mana\u2026: DDGSException: No results found."
+  "queries_run": 18,
+  "queries_failed": 12,
+  "results": 169,
+  "ats_links": 115,
+  "tenants_found": 58,
+  "skipped_known": 17,
+  "skipped_recent": 25,
+  "added": [
+   "Biffa Waste Services (workable:biffa)",
+   "Valeohealth (keka:valeohealth)",
+   "Column (ashby:column)",
+   "Mistral Ai (ashby:mistral.ai)",
+   "Olsam Group (recruitee:olsamgroup)"
   ],
-  "stopped_early": true,
+  "errors": [
+   "site:jobs.ashbyhq.com (\"Category Manager\" OR \"Brand Manager\"\u2026: DDGSException: No results found.",
+   "site:jobs.smartrecruiters.com (\"Category Manager\" OR \"Brand \u2026: DDGSException: No results found.",
+   "site:keka.com/careers (\"Category Manager\" OR \"Brand Manager\"\u2026: DDGSException: No results found."
+  ],
+  "stopped_early": false,
   "vetting": {
-   "checked": 0,
-   "kept": 0,
+   "checked": 15,
+   "kept": 5,
    "unreadable": 0,
-   "no_matching_role": []
+   "no_matching_role": [
+    "Joinmakropro",
+    "Envalior",
+    "eXtra Shop",
+    "The Pok\u00e9mon Company International",
+    "Stio",
+    "Nexla",
+    "Cambly",
+    "Vercel",
+    "Kalshi",
+    "Branch"
+   ]
   }
  },
  "descriptions": {
-  "careers portal": 5,
-  "linkedin": 20
+  "careers portal": 16,
+  "linkedin": 6,
+  "iimjobs": 4
  },
  "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 53,
+  "got_429": 12,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 11139,
-   "after_filters": 1514,
-   "kept_new": 52
+   "raw": 10543,
+   "after_filters": 1398,
+   "kept_new": 50
   },
   "linkedin": {
-   "raw": 645,
-   "after_filters": 343,
-   "kept_new": 22
+   "raw": 385,
+   "after_filters": 201,
+   "kept_new": 8
   },
   "indeed": {
-   "raw": 1183,
-   "after_filters": 474,
-   "kept_new": 10
+   "raw": 1178,
+   "after_filters": 491,
+   "kept_new": 3
   },
   "iimjobs": {
-   "raw": 1025,
-   "after_filters": 73
+   "raw": 1060,
+   "after_filters": 80,
+   "kept_new": 2
   },
   "hirist": {
-   "raw": 44,
-   "after_filters": 16
+   "raw": 48,
+   "after_filters": 17
   },
   "instahyre": {
-   "raw": 1968,
-   "after_filters": 573,
-   "kept_new": 6
+   "raw": 2059,
+   "after_filters": 612,
+   "kept_new": 11
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Ooms Polymer Modified Bitumen Pvt. Ltd.",
-   "Splendid Info Tech - India",
-   "CRISIL"
+   "Opus Solutions",
+   "West Pharmaceutical Services"
   ],
-  "with_portal": 37
+  "with_portal": 36
  },
  "counts": {
-  "raw": 16004,
-  "after_filters": 2993,
-  "judged": 388,
-  "kept": 90,
-  "duplicates_folded": 46,
-  "on_dashboard": 1372,
+  "raw": 15273,
+  "after_filters": 2799,
+  "judged": 360,
+  "kept": 74,
+  "duplicates_folded": 41,
+  "on_dashboard": 1384,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 400
+   "auto": 405
   }
  }
 }
