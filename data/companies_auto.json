@@ -1,21 +1,4 @@
 {
- "100": {
-  "first_seen": "2026-12-02",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Senior Manager – Partnerships & Fundraising",
-   "Business Analyst – Partnerships & Growth (Social Impact Focus)",
-   "Executive – Fundraising & Corporate Partnerships"
-  ],
-  "last_hit": "2026-12-02",
-  "ats": {
-   "type": "keka",
-   "tenant": "100",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "8views": {
   "first_seen": "2026-12-03",
   "hits": 0,
@@ -255,12 +238,12 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 163,
+  "hits": 166,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
   ],
-  "last_hit": "2026-12-10"
+  "last_hit": "2026-12-11"
  },
  "Aistra": {
   "first_seen": "2026-12-08",
@@ -734,14 +717,14 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 35,
+  "hits": 36,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
    "AI Business Analyst",
    "AI Programme Manager - Wealth & Asset Management "
   ],
-  "last_hit": "2026-12-10",
+  "last_hit": "2026-12-11",
   "ats": {
    "type": "greenhouse",
    "tenant": "capco",
@@ -766,12 +749,12 @@
  },
  "Cargill": {
   "first_seen": "2026-12-10",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Strategic Agri & Trading Business Development Manager"
   ],
-  "last_hit": "2026-12-10"
+  "last_hit": "2026-12-11"
  },
  "Catenon India": {
   "first_seen": "2026-12-04",
@@ -1024,14 +1007,14 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 77,
+  "hits": 79,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
    "Business Development Manager - Abu Dhabi",
    "Business Development Manager - Dubai"
   ],
-  "last_hit": "2026-12-10",
+  "last_hit": "2026-12-11",
   "ats": {
    "type": "greenhouse",
    "tenant": "deliveroo",
@@ -1095,12 +1078,12 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 186,
+  "hits": 188,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
   ],
-  "last_hit": "2026-12-10"
+  "last_hit": "2026-12-11"
  },
  "Dr. Reddy's Laboratories": {
   "first_seen": "2026-12-02",
@@ -1140,12 +1123,12 @@
  },
  "EBANX": {
   "first_seen": "2026-12-03",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Group Product Manager, Payments APAC"
   ],
-  "last_hit": "2026-12-03"
+  "last_hit": "2026-12-11"
  },
  "EVERSANA": {
   "first_seen": "2026-12-06",
@@ -1403,21 +1386,6 @@
   },
   "via": "ats-dork"
  },
- "Fastned": {
-  "first_seen": "2026-12-02",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager UK"
-  ],
-  "last_hit": "2026-12-02",
-  "ats": {
-   "type": "recruitee",
-   "tenant": "fastned",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Feathertouch Daycare": {
   "first_seen": "2026-12-03",
   "hits": 1,
@@ -1438,23 +1406,6 @@
   "ats": {
    "type": "lever",
    "tenant": "fireworkhq",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
- "Fireworks": {
-  "first_seen": "2026-12-02",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Partnerships Lead",
-   "AI Deployment Strategist (EMEA)",
-   "Business Development Representative (BDR), EMEA "
-  ],
-  "last_hit": "2026-12-02",
-  "ats": {
-   "type": "ashby",
-   "tenant": "fireworks",
    "harvested": true
   },
   "via": "ats-dork"
@@ -1561,14 +1512,14 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 15,
+  "hits": 17,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
    "Business Operations Lead – Customer Lifecycle",
    "Business Operations Lead – Customer Lifecycle"
   ],
-  "last_hit": "2026-12-10",
+  "last_hit": "2026-12-11",
   "ats": {
    "type": "lever",
    "tenant": "getwingapp",
@@ -2006,12 +1957,12 @@
  },
  "JioStar": {
   "first_seen": "2026-09-23",
-  "hits": 46,
+  "hits": 47,
   "band": "unknown",
   "titles": [
    "Senior Product Manager (Ads)"
   ],
-  "last_hit": "2026-12-06"
+  "last_hit": "2026-12-11"
  },
  "Johnson & Johnson MedTech": {
   "first_seen": "2026-11-22",
@@ -2076,14 +2027,14 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 28,
+  "hits": 29,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
    "Hospitality Lead, Founder's Office",
    "Policy Program Manager"
   ],
-  "last_hit": "2026-12-10",
+  "last_hit": "2026-12-11",
   "ats": {
    "type": "greenhouse",
    "tenant": "karya",
@@ -2355,6 +2306,23 @@
    "Assistant Category Manager - EMR and Depot"
   ],
   "last_hit": "2026-12-04"
+ },
+ "MAVEN SILICON": {
+  "first_seen": "2026-12-11",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Manager – Business Operations / Business Process & Operations",
+   "Manager – Strategic Growth & Operations / Strategy & Operations",
+   "Business Analyst"
+  ],
+  "last_hit": "2026-12-11",
+  "ats": {
+   "type": "keka",
+   "tenant": "mavensilicon",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "MIT ADT University": {
   "first_seen": "2026-12-05",
@@ -2786,6 +2754,21 @@
   ],
   "last_hit": "2026-12-10"
  },
+ "Origin 10x": {
+  "first_seen": "2026-12-11",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Founder's Office, Deployment Associate"
+  ],
+  "last_hit": "2026-12-11",
+  "ats": {
+   "type": "workable",
+   "tenant": "origin-10x",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Otavo.ai": {
   "first_seen": "2026-12-06",
   "hits": 1,
@@ -2867,14 +2850,14 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 207,
+  "hits": 221,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
    "Business Operations Associate- KYC_Noida",
    "Cluster Manager -  Manager - QR - Chandigarh"
   ],
-  "last_hit": "2026-12-10",
+  "last_hit": "2026-12-11",
   "ats": {
    "type": "lever",
    "tenant": "paytmpayments",
@@ -3030,13 +3013,13 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 22,
+  "hits": 23,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
    "Business Development Manager"
   ],
-  "last_hit": "2026-12-10",
+  "last_hit": "2026-12-11",
   "ats": {
    "type": "ashby",
    "tenant": "qlub",
@@ -3046,12 +3029,12 @@
  },
  "Qualcomm": {
   "first_seen": "2026-11-08",
-  "hits": 7,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "Sr HardWare Program Manager"
   ],
-  "last_hit": "2026-12-03"
+  "last_hit": "2026-12-11"
  },
  "Quantium": {
   "first_seen": "2026-12-08",
@@ -3297,12 +3280,12 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 31,
+  "hits": 32,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
   ],
-  "last_hit": "2026-12-10",
+  "last_hit": "2026-12-11",
   "ats": {
    "type": "smartrecruiters",
    "tenant": "SAPITBusinessSysteme",
@@ -3422,12 +3405,12 @@
  },
  "Siemens": {
   "first_seen": "2026-11-16",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Senior Manager - Business Development"
   ],
-  "last_hit": "2026-12-03"
+  "last_hit": "2026-12-11"
  },
  "SigNoz": {
   "first_seen": "2026-12-07",
@@ -3765,6 +3748,23 @@
   ],
   "last_hit": "2026-12-04"
  },
+ "Tgs": {
+  "first_seen": "2026-12-11",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Human Resources Generalist",
+   "Human Resources Generalist",
+   "Pharmacovigilance Operations Lead"
+  ],
+  "last_hit": "2026-12-11",
+  "ats": {
+   "type": "recruitee",
+   "tenant": "tgs",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "The Economist Group": {
   "first_seen": "2026-12-02",
   "hits": 3,
@@ -4014,6 +4014,22 @@
   },
   "via": "ats-dork"
  },
+ "United Al Saqer Group": {
+  "first_seen": "2026-12-11",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Artificial Intelligence Program Manager",
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-11",
+  "ats": {
+   "type": "recruitee",
+   "tenant": "unitedalsaqergroup",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Univest": {
   "first_seen": "2026-12-05",
   "hits": 1,
@@ -4091,12 +4107,12 @@
  },
  "Valiance Solutions": {
   "first_seen": "2026-12-08",
-  "hits": 6,
+  "hits": 7,
   "band": "unknown",
   "titles": [
    "Associate – Government Affairs & Strategic Partnerships"
   ],
-  "last_hit": "2026-12-10"
+  "last_hit": "2026-12-11"
  },
  "Valsoft Corp": {
   "first_seen": "2026-12-05",
@@ -4556,15 +4572,6 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-12-03"
- },
- "sparkle★minds": {
-  "first_seen": "2026-12-02",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Consultant"
-  ],
-  "last_hit": "2026-12-02"
  },
  "vutto": {
   "first_seen": "2026-12-07",
