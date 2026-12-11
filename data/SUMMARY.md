@@ -1,49 +1,60 @@
-# Job Hunt – 2026-12-11 02:46 UTC
+# Job Hunt – 2026-12-11 07:40 UTC
 
-**18 new roles today** · 1364 active on the dashboard
+**29 new roles today** · 1404 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 10630 | 1403 | 37 |
-| hirist | 58 | 7 | 0 |
-| iimjobs | 1059 | 75 | 0 |
-| indeed | 1158 | 499 | 5 |
-| instahyre | 2057 | 598 | 4 |
-| linkedin | 606 | 306 | 31 |
+| careers portal | 10572 | 1411 | 49 |
+| hirist | 66 | 8 | 0 |
+| iimjobs | 1214 | 93 | 5 |
+| indeed | 1138 | 492 | 4 |
+| instahyre | 2081 | 605 | 5 |
+| linkedin | 642 | 312 | 23 |
 
-Auto-watchlist: 400 companies (37 with a readable portal)
+Auto-watchlist: 400 companies (36 with a readable portal) · added: Rocket Learning, Schneider Electric, SHYAMOLI (Shyamoli Paribahan Private Limited), Umanist NA, Aspect Ratio, EVCure, Snapmint Credit Advisory, Uberlife Consulting, RK WORLDINFOCOM PRIVATE LIMITED, Kabo Industries Pvt. Ltd
 
-ATS search (ddgs): 17/440 queries run (13 failed), 69 portals seen, 4 new companies · Origin 10x (workable:origin-10x), United Al Saqer Group (recruitee:unitedalsaqergroup), Tgs (recruitee:tgs), MAVEN SILICON (keka:mavensilicon)
+ATS search (ddgs): 24/440 queries run (6 failed), 0 portals seen, 0 new companies
 
-## Tier A (4)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| McKinsey & Company | Senior Knowledge Analyst - Sourcing CoC | Gurugram | 2+ yrs | Yes | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501080183) |
-| PwC India | IN_Senior Associate_SAP BPC _Enterprise Apps-SAP_Advisory_Bangalore | Bengaluru · Noida | not stated | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500816974) |
-| PwC India | IN_Senior Associate_SAP PPQM_Enterprise Apps-SAP_Advisory_Pune | Pune | 4-6 yrs | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500812797) |
-| PwC India | Senior Associate - Rewards | Gurugram | 4-7 yrs | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4481873805) |
-
-## Tier B (6)
+## Tier A (9)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| JioStar | Manager - Entertainment, Digital Agency Partnerships | Gurugram | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.instahyre.com/job-582823-manager-entertainment-digital-agency-partnerships-at-jiostar-gurgaon/) |
-| Reckitt | Process Excellence Analyst | Hyderabad | 3-5 yrs | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501055515) |
-| Siemens | Hospital Key Account Manager - South | India | not stated | – | ~₹18–32 LPA (est.) | [open](https://careers.siemens-healthineers.com/global/en/job/SHDSHWUSP101798EXTERNALENGLOBAL/Hospital-Key-Account-Manager-South?utm_source=indeed&utm_medium=phenom-feeds) |
-| PwC India | IN_Manager_Product Manager_GCC_Advisory_Bangalore | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500827288) |
-| PwC India | US DAT- AI Governance-Manager | Bengaluru East | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4482297925) |
-| Accenture Strategy | Strategic Programs Senior Manager | Gurugram | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500250875) |
+| Swiggy | Manager – Business Advisory & Assurance | Bengaluru | 4-8 yrs | Yes | ~₹26–42 LPA (est.) | [open](https://jobs.smartrecruiters.com/SWIGGY/6000000001645223-manager-business-advisory-assurance) |
+| Schneider Electric | Manager, Category Management | Bengaluru | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500672957) |
+| Kabo Industries Pvt. Ltd | Business Development Executive- Software/IT Sales | India | 2-3 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://in.indeed.com/viewjob?jk=5fc4c02fa4690a17) |
+| Mondelez | Sales Executive - TT - Contai - Kolkata UPC | India | not stated | Yes | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498736000) |
+| RK WORLDINFOCOM PRIVATE LIMITED | Program Manager | Bengaluru | 4-7 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/rk-world-program-manager-iimmdiisb-1751896) |
+| Umanist NA | Associate Product Manager | Gurugram | 1-3 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499359110) |
+| SHYAMOLI (Shyamoli Paribahan Private Limited) | Growth Product Manager | Kolkata | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499323382) |
+| Rocket Learning | Program Manager, Operations | Greater Kolkata | 2-3 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499699109) |
+| Aspect Ratio | Associate Consultant - Pharma Competitive Intelligence | Pune | 3-6 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499378194) |
 
-## Tier C (8)
+## Tier B (17)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Xylem | Business Development Manager, Data Centers – Southeast Asia (Applied Water) | Singapore | 5+ yrs | Yes | not stated | [open](https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Singapore-ICON/Business-Development-Manager--Data-Centers---Southeast-Asia--Applied-Water-_R51896) |
-| DeepTechMind Solutions Pvt Ltd | Product Manager | India | 5-10 yrs | – | ₹18–20 LPA | [open](https://in.indeed.com/viewjob?jk=ada06f8f8bbe77c7) |
-| PepsiCo | IT Infra & Ops Sr Analyst | Hyderabad | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4490881861) |
-| Diageo India | Process & Data Lead - RTR | Bengaluru | not stated | – | ~₹45–75 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500819006) |
-| Diageo India | Deployment Lead | Bengaluru | not stated | – | ~₹45–75 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500870873) |
-| Procter & Gamble | Professional & Scientific Relation Manager - Middle East | Dubai · United Arab Emirates | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4498720426) |
-| InMobi / Glance | Lead - Account Management TikTok Ads | India | 5+ yrs | – | ~₹36–55 LPA (est.) | [open](https://grnh.se/i1t1p3j31us) |
-| PepsiCo | Deputy Manager- People Operations | Hyderabad | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4497966418) |
+| SAPITBusinessSysteme | Senior Account Executive - Strategic Accounts | Mumbai Platinia | not stated | – | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166583169-senior-account-executive-strategic-accounts) |
+| Deloitte USI | Specialist Manager, Risk Strategy and Management Services- Hyderabad | India | not stated | – | ~₹16–24 LPA (est.) | [open](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-DTTL-Core-Ops-Risk-Manager-CTH/377733) |
+| YouTrip | Product Manager - Operations Domain | Singapore | 4-7 yrs | – | not stated | [open](https://apply.workable.com/j/224E791AD9) |
+| Amazon | Sr. Product Manager Tech, WW Vendor Experience | Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10626638/sr-product-manager-tech-ww-vendor-experience) |
+| The/Nudge | Senior Associate, Impact, Economic Inclusion Program | Bengaluru | 3-5 yrs | – | ~₹10–20 LPA (est.) | [open](https://thenudge.keka.com/careers/jobdetails/100124) |
+| The/Nudge Institute | Senior Associate, Impact, Economic Inclusion Program | Bengaluru | 3-5 yrs | – | ~₹10–20 LPA (est.) | [open](https://thenudge.keka.com/careers/jobdetails/100124) |
+| WebEngage | Growth Analyst | Bengaluru · Mumbai | not stated | – | ~₹12–20 LPA (est.) | [open](https://www.instahyre.com/job-584179-growth-analyst-at-webengage-bangalore/) |
+| Walmart | Senior Technology Strategy | In Ka Bangalore Home Office Building 10 | not stated | – | ~₹30–50 LPA (est.) | [open](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior-Technology-Strategy_R-2719799) |
+| Raise Financial Services | Associate Product Manager | Mumbai | not stated | – | ~₹10–20 LPA (est.) | [open](https://www.instahyre.com/job-584133-associate-product-manager-at-raise-financial-services-mumbai/) |
+| EVCure | Co-Founder with Investment | Bengaluru | not stated | – | ₹25–50 LPA | [open](https://www.linkedin.com/jobs/view/4494264176) |
+| HR LOBBY | Chief of Staff - Strategy & Operations | Noida | 2-5 yrs | – | ₹30–40 LPA | [open](https://www.iimjobs.com/j/chief-of-staff-strategy-operations-consulting-1751842) |
+| Microsoft | Digital Enterprise Support Specialist- Services Sales | Mumbai | 4+ yrs | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4492449763) |
+| Porter | Data Analyst | Bengaluru | 1-2 yrs | – | ~₹16–26 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498392203) |
+| Uberlife Consulting | Entrepreneur-in-Residence - Founders Office | Delhi | 3-6 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/entrepreneur-in-residence-founders-office-startup-1751909) |
+| Snapmint Credit Advisory | Manager - CRM & Growth Campaigns | Bengaluru | 4-7 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/snapmint-manager-crm-growth-campaigns-1751904) |
+| InMobi / Glance | Senior Product Manager - Glance TV - GTM | India | not stated | – | ~₹25–40 LPA (est.) | [open](https://grnh.se/q3gtas0a1us) |
+| Kapture CX | Senior Manager / Manager - Growth & Strategy | Mumbai | 4-10 yrs | – | ~₹30–45 LPA (est.) | [open](https://kapturecrm.keka.com/careers/jobdetails/170596) |
+
+## Tier C (3)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| ToppersNotes | Manager - Strategic Partnerships | India | 5-10 yrs | – | ₹20 LPA | [open](https://in.indeed.com/viewjob?jk=f8405234d659c829) |
+| Booking Holdings (Agoda/Booking.com) | Escalations Team Manager | Pune · Gurugram | 3+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500117217) |
+| Innovaccer Analytics | 4822-Product Manager (Gravity) | Noida | 5+ yrs | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/7F0483C6C3) |
