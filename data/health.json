@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 57,
+   "jobs": 58,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -67,10 +67,12 @@
    "errors": []
   },
   "portal:workday:Visa": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 86,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+   ]
   },
   "portal:darwinbox:Tata 1mg": {
    "ok": 0,
@@ -191,7 +193,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:amazon:Amazon": {
@@ -559,7 +561,7 @@
   "portal:keka:Kapture CX": {
    "ok": 1,
    "failed": 0,
-   "jobs": 31,
+   "jobs": 30,
    "errors": []
   },
   "portal:darwinbox:Perfios": {
@@ -857,7 +859,7 @@
   "portal:smartrecruiters:AccorHotel": {
    "ok": 1,
    "failed": 0,
-   "jobs": 803,
+   "jobs": 809,
    "errors": []
   },
   "portal:recruitee:Adalvo": {
@@ -881,7 +883,7 @@
   "portal:keka:Airpay": {
    "ok": 1,
    "failed": 0,
-   "jobs": 18,
+   "jobs": 20,
    "errors": []
   },
   "portal:darwinbox:Airtel": {
@@ -1207,7 +1209,7 @@
   "portal:greenhouse:Grafana Labs": {
    "ok": 1,
    "failed": 0,
-   "jobs": 12,
+   "jobs": 11,
    "errors": []
   },
   "portal:keka:Gramik\u00ae": {
@@ -1327,7 +1329,7 @@
   "portal:keka:Ketto": {
    "ok": 1,
    "failed": 0,
-   "jobs": 50,
+   "jobs": 51,
    "errors": []
   },
   "portal:workable:Laundryheap": {
@@ -1351,7 +1353,7 @@
   "portal:smartrecruiters:LinkedIn3": {
    "ok": 1,
    "failed": 0,
-   "jobs": 54,
+   "jobs": 53,
    "errors": []
   },
   "portal:workable:Lokal App": {
@@ -1433,7 +1435,7 @@
   "portal:smartrecruiters:Nagarro": {
    "ok": 1,
    "failed": 0,
-   "jobs": 186,
+   "jobs": 188,
    "errors": []
   },
   "portal:keka:Neuroniks": {
@@ -1623,7 +1625,7 @@
   "portal:smartrecruiters:SAPITBusinessSysteme": {
    "ok": 1,
    "failed": 0,
-   "jobs": 63,
+   "jobs": 62,
    "errors": []
   },
   "portal:workday:Seatrium": {
@@ -1667,7 +1669,7 @@
   "portal:greenhouse:Smartsheet": {
    "ok": 1,
    "failed": 0,
-   "jobs": 30,
+   "jobs": 29,
    "errors": []
   },
   "portal:workday:Smith+Nephew": {
@@ -1711,7 +1713,7 @@
   "portal:keka:TechDome": {
    "ok": 1,
    "failed": 0,
-   "jobs": 34,
+   "jobs": 40,
    "errors": []
   },
   "portal:recruitee:Tgs": {
@@ -1819,7 +1821,7 @@
   "portal:keka:Vashi Integrated": {
    "ok": 1,
    "failed": 0,
-   "jobs": 137,
+   "jobs": 134,
    "errors": []
   },
   "portal:lever:Veeva Systems": {
@@ -1895,21 +1897,21 @@
    "errors": []
   },
   "linkedin": {
-   "ok": 122,
+   "ok": 123,
    "failed": 0,
-   "jobs": 247,
+   "jobs": 174,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 750,
+   "jobs": 528,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1037,
+   "jobs": 992,
    "errors": []
   },
   "discovery:google": {
@@ -1921,13 +1923,13 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1119,
+   "jobs": 727,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 48,
+   "jobs": 29,
    "errors": []
   },
   "instahyre": {
@@ -1945,98 +1947,86 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
-  },
-  "descriptions": {
-   "ok": 0,
-   "failed": 2,
-   "jobs": 0,
-   "errors": [
-    "Walmart Analyst II, Technology Operations: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Visa Senior Manager, Client Consulting - AI: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 15,
-  "queries_failed": 15,
-  "results": 109,
-  "ats_links": 63,
-  "tenants_found": 44,
-  "skipped_known": 13,
-  "skipped_recent": 26,
+  "queries_run": 4,
+  "queries_failed": 6,
+  "results": 31,
+  "ats_links": 14,
+  "tenants_found": 8,
+  "skipped_known": 5,
+  "skipped_recent": 2,
   "added": [],
   "errors": [
-   "site:jobs.lever.co (\"E-commerce\" OR \"Marketplace\") (\"Gurgaon\u2026: DDGSException: No results found.",
-   "site:boards.greenhouse.io (\"E-commerce\" OR \"Marketplace\") (\"\u2026: DDGSException: No results found.",
-   "site:job-boards.greenhouse.io (\"E-commerce\" OR \"Marketplace\"\u2026: DDGSException: No results found."
+   "site:jobs.ashbyhq.com (\"E-commerce\" OR \"Marketplace\") (\"Delh\u2026: DDGSException: No results found.",
+   "site:apply.workable.com (\"E-commerce\" OR \"Marketplace\") (\"De\u2026: DDGSException: No results found.",
+   "site:jobs.smartrecruiters.com (\"E-commerce\" OR \"Marketplace\"\u2026: DDGSException: No results found."
   ],
-  "stopped_early": false,
+  "stopped_early": true,
   "vetting": {
-   "checked": 5,
+   "checked": 1,
    "kept": 0,
    "unreadable": 0,
    "no_matching_role": [
-    "Cartesia",
-    "Newform",
-    "Altana",
-    "Techbizglobal",
-    "Linkup"
+    "Spreetail"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 14,
-  "linkedin": 15,
-  "iimjobs": 5
+  "careers portal": 2,
+  "linkedin": 10,
+  "iimjobs": 8
  },
  "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 18,
+  "got_429": 15,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 10518,
-   "after_filters": 1412,
-   "kept_new": 39
+   "raw": 10442,
+   "after_filters": 1399,
+   "kept_new": 34
   },
   "linkedin": {
-   "raw": 997,
-   "after_filters": 443,
-   "kept_new": 14
+   "raw": 702,
+   "after_filters": 292,
+   "kept_new": 24
   },
   "indeed": {
-   "raw": 1037,
-   "after_filters": 419,
-   "kept_new": 3
+   "raw": 992,
+   "after_filters": 403,
+   "kept_new": 6
   },
   "iimjobs": {
-   "raw": 1119,
-   "after_filters": 70,
-   "kept_new": 1
+   "raw": 727,
+   "after_filters": 90,
+   "kept_new": 3
   },
   "hirist": {
-   "raw": 48,
-   "after_filters": 6
+   "raw": 29,
+   "after_filters": 9
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Divisa Herbals Private Limited"
+   "Megma Services",
+   "Apex Group"
   ],
-  "with_portal": 36
+  "with_portal": 37
  },
  "counts": {
-  "raw": 13719,
-  "after_filters": 2350,
-  "judged": 373,
-  "kept": 57,
-  "duplicates_folded": 34,
-  "on_dashboard": 1379,
+  "raw": 12892,
+  "after_filters": 2193,
+  "judged": 360,
+  "kept": 67,
+  "duplicates_folded": 35,
+  "on_dashboard": 1396,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,

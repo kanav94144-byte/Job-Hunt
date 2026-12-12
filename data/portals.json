@@ -554,6 +554,21 @@
   "type": null,
   "checked": "2026-12-11"
  },
+ "Apex Group": {
+  "type": "workday",
+  "tenant": "theapexgroup",
+  "wd": "wd3",
+  "site": "apexgroupcareers",
+  "search": [
+   "India",
+   "Bengaluru",
+   "Gurugram",
+   "Mumbai",
+   "Hyderabad"
+  ],
+  "harvested": true,
+  "checked": "2026-12-12"
+ },
  "Aphrodite Global Ingredients Pvt Ltd": {
   "type": null,
   "checked": "2026-09-27"
@@ -1881,6 +1896,10 @@
  "Ditto Insurance": {
   "type": null,
   "checked": "2026-12-07"
+ },
+ "Divisa Herbals Private Limited": {
+  "type": null,
+  "checked": "2026-12-12"
  },
  "Dizaart System": {
   "type": null,

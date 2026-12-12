@@ -1,40 +1,41 @@
-# Job Hunt – 2026-12-12 07:36 UTC
+# Job Hunt – 2026-12-12 19:36 UTC
 
-**10 new roles today** · 1379 active on the dashboard
+**11 new roles today** · 1396 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 10518 | 1412 | 39 |
-| hirist | 48 | 6 | 0 |
-| iimjobs | 1119 | 70 | 1 |
-| indeed | 1037 | 419 | 3 |
-| linkedin | 997 | 443 | 14 |
+| careers portal | 10442 | 1399 | 34 |
+| hirist | 29 | 9 | 0 |
+| iimjobs | 727 | 90 | 3 |
+| indeed | 992 | 403 | 6 |
+| linkedin | 702 | 292 | 24 |
 
-Auto-watchlist: 400 companies (36 with a readable portal) · added: Divisa Herbals Private Limited
+Auto-watchlist: 400 companies (37 with a readable portal) · added: Megma Services, Apex Group
 
-ATS search (ddgs): 15/440 queries run (15 failed), 44 portals seen, 0 new companies
+ATS search (ddgs): 4/440 queries run (6 failed), 8 portals seen, 0 new companies · STOPPED EARLY (search engine limiting us)
 
-## Tier A (2)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Divisa Herbals Private Limited | Founder's Office – Associate | Chandigarh | 2-5 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500539736) |
-| Hindustan Unilever | Key Account Executive - PRO | Navi Mumbai | 1-3 yrs | Yes | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500178408) |
-
-## Tier B (2)
+## Tier A (1)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Beyond Bancard | Performance & Growth Marketing Manger | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500196612) |
-| Primetrace Technologies | Creative Strategist - Crafto | Bengaluru | 1-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://primetrace.keka.com/careers/jobdetails/95221) |
+| Apex Group | Programme Manager | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://theapexgroup.wd3.myworkdayjobs.com/en-US/apexgroupcareers/job/Pune---Baner/Programme-Manager_JR-0027734) |
+
+## Tier B (4)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| TechDome | Product Manager, Enterprise AI Solutions | Hyderabad · Indore | 3+ yrs | – | ~₹18–32 LPA (est.) | [open](https://techdome.keka.com/careers/jobdetails/173822) |
+| TechDome | Digital Content & Growth Marketing Executive | Hyderabad · Indore | 2+ yrs | – | ~₹10–20 LPA (est.) | [open](https://techdome.keka.com/careers/jobdetails/173819) |
+| Deloitte USI | CS&G, Government & Public Services - Specialist Assistant Manager - AI Business Solutions | Hyderabad | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4477147265) |
+| Deloitte USI | Specialist Manager- Brand, Marketing & Communication- Strategic Marketing - Hyderabad/Bengaluru | Hyderabad | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4484819262) |
 
 ## Tier C (6)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Wipro | AI PRODUCT MANAGER L1 | India | 5-8 yrs | – | ~₹18–32 LPA (est.) | [open](https://careers.wipro.com/job/AI-PRODUCT-MANAGER-L1/225268-en_US) |
-| Titan Company | Marketing Executive-Performance Marketing | India | 4-7 yrs | – | ~₹10–16 LPA (est.) | [open](https://careers.titan.in/in/en/job/P-108012/Marketing-Executive-Performance-Marketing) |
-| Titan Company | Area Business Manager-LFS | India | 5-6 yrs | Yes | ~₹16–26 LPA (est.) | [open](https://careers.titan.in/in/en/job/P-108262/Area-Business-Manager-LFS) |
-| Wakefit | Training And Quality Manager | Bengaluru | not stated | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499525878) |
-| Pine Labs | Solution Specialist (POS Sales) | Bareilly | 2-5 yrs | – | ~₹16–26 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500124003) |
-| BlackBuck | Loan Sales (Tele) | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500521384) |
+| Lister Digital | Senior Product Manager | India | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.bounteous.com/careers/job/t__3cfe657f-e269-4938-ad57-d08d96c4ad04) |
+| Bounteous | Senior Product Manager | India | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.bounteous.com/careers/job/t__3cfe657f-e269-4938-ad57-d08d96c4ad04) |
+| EY GDS | PAS - IMT Service Activation - Manager | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4483425916) |
+| HR LOBBY | Enterprise Account & Strategy Lead | Bengaluru · Gurugram | 5-10 yrs | – | ₹50–60 LPA | [open](https://www.iimjobs.com/j/enterprise-account-strategy-lead-applied-ai-1752144) |
+| Accenture Strategy | Delivery Operations Team Lead | Gurugram | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501306693) |
+| Nestle India | Senior Manager, Sales | Dubai · United Arab Emirates | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4501349546) |
