@@ -63,7 +63,7 @@
   "portal:workday:Walmart": {
    "ok": 1,
    "failed": 0,
-   "jobs": 176,
+   "jobs": 177,
    "errors": []
   },
   "portal:workday:Visa": {
@@ -201,16 +201,20 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 87,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Adobe": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 60,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:darwinbox:Zepto": {
    "ok": 0,
@@ -255,7 +259,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -409,7 +413,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -461,7 +465,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:MoEngage": {
@@ -497,7 +501,7 @@
   "portal:lever:Hevo Data": {
    "ok": 1,
    "failed": 0,
-   "jobs": 39,
+   "jobs": 40,
    "errors": []
   },
   "portal:keka:Zluri": {
@@ -853,7 +857,7 @@
   "portal:smartrecruiters:AccorHotel": {
    "ok": 1,
    "failed": 0,
-   "jobs": 804,
+   "jobs": 803,
    "errors": []
   },
   "portal:recruitee:Adalvo": {
@@ -1065,7 +1069,7 @@
   "portal:keka:Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
    "ok": 1,
    "failed": 0,
-   "jobs": 13,
+   "jobs": 12,
    "errors": []
   },
   "portal:smartrecruiters:Dr. Reddy's Laboratories": {
@@ -1815,7 +1819,7 @@
   "portal:keka:Vashi Integrated": {
    "ok": 1,
    "failed": 0,
-   "jobs": 138,
+   "jobs": 137,
    "errors": []
   },
   "portal:lever:Veeva Systems": {
@@ -1891,21 +1895,21 @@
    "errors": []
   },
   "linkedin": {
-   "ok": 120,
+   "ok": 122,
    "failed": 0,
-   "jobs": 181,
+   "jobs": 247,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 489,
+   "jobs": 750,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1050,
+   "jobs": 1037,
    "errors": []
   },
   "discovery:google": {
@@ -1917,7 +1921,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1003,
+   "jobs": 1119,
    "errors": []
   },
   "hirist": {
@@ -1941,62 +1945,77 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
+  },
+  "descriptions": {
+   "ok": 0,
+   "failed": 2,
+   "jobs": 0,
+   "errors": [
+    "Walmart Analyst II, Technology Operations: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Visa Senior Manager, Client Consulting - AI: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 3,
-  "queries_failed": 8,
-  "results": 31,
-  "ats_links": 0,
-  "tenants_found": 0,
-  "skipped_known": 0,
-  "skipped_recent": 0,
+  "queries_run": 15,
+  "queries_failed": 15,
+  "results": 109,
+  "ats_links": 63,
+  "tenants_found": 44,
+  "skipped_known": 13,
+  "skipped_recent": 26,
   "added": [],
   "errors": [
-   "site:jobs.lever.co (\"Quick Commerce\" OR \"Q-Commerce\") (\"Bang\u2026: DDGSException: No results found.",
-   "site:boards.greenhouse.io (\"Quick Commerce\" OR \"Q-Commerce\")\u2026: DDGSException: No results found.",
-   "site:job-boards.greenhouse.io (\"Quick Commerce\" OR \"Q-Commer\u2026: DDGSException: No results found."
+   "site:jobs.lever.co (\"E-commerce\" OR \"Marketplace\") (\"Gurgaon\u2026: DDGSException: No results found.",
+   "site:boards.greenhouse.io (\"E-commerce\" OR \"Marketplace\") (\"\u2026: DDGSException: No results found.",
+   "site:job-boards.greenhouse.io (\"E-commerce\" OR \"Marketplace\"\u2026: DDGSException: No results found."
   ],
-  "stopped_early": true,
+  "stopped_early": false,
   "vetting": {
-   "checked": 0,
+   "checked": 5,
    "kept": 0,
    "unreadable": 0,
-   "no_matching_role": []
+   "no_matching_role": [
+    "Cartesia",
+    "Newform",
+    "Altana",
+    "Techbizglobal",
+    "Linkup"
+   ]
   }
  },
  "descriptions": {
-  "careers portal": 4,
-  "linkedin": 34,
-  "iimjobs": 2
+  "careers portal": 14,
+  "linkedin": 15,
+  "iimjobs": 5
  },
  "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 35,
+  "got_429": 18,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 10666,
-   "after_filters": 1450,
-   "kept_new": 38
+   "raw": 10518,
+   "after_filters": 1412,
+   "kept_new": 39
   },
   "linkedin": {
-   "raw": 670,
-   "after_filters": 324,
-   "kept_new": 16
+   "raw": 997,
+   "after_filters": 443,
+   "kept_new": 14
   },
   "indeed": {
-   "raw": 1050,
-   "after_filters": 439,
-   "kept_new": 2
+   "raw": 1037,
+   "after_filters": 419,
+   "kept_new": 3
   },
   "iimjobs": {
-   "raw": 1003,
-   "after_filters": 58,
+   "raw": 1119,
+   "after_filters": 70,
    "kept_new": 1
   },
   "hirist": {
@@ -2007,18 +2026,17 @@
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Wholsum Foods (Slurrp Farm and Mille)",
-   "Etraveli Group"
+   "Divisa Herbals Private Limited"
   ],
   "with_portal": 36
  },
  "counts": {
-  "raw": 13437,
-  "after_filters": 2277,
-  "judged": 248,
+  "raw": 13719,
+  "after_filters": 2350,
+  "judged": 373,
   "kept": 57,
   "duplicates_folded": 34,
-  "on_dashboard": 1370,
+  "on_dashboard": 1379,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,

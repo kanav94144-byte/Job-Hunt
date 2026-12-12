@@ -1,47 +1,40 @@
-# Job Hunt – 2026-12-12 02:47 UTC
+# Job Hunt – 2026-12-12 07:36 UTC
 
-**17 new roles today** · 1370 active on the dashboard
+**10 new roles today** · 1379 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 10666 | 1450 | 38 |
+| careers portal | 10518 | 1412 | 39 |
 | hirist | 48 | 6 | 0 |
-| iimjobs | 1003 | 58 | 1 |
-| indeed | 1050 | 439 | 2 |
-| linkedin | 670 | 324 | 16 |
+| iimjobs | 1119 | 70 | 1 |
+| indeed | 1037 | 419 | 3 |
+| linkedin | 997 | 443 | 14 |
 
-Auto-watchlist: 400 companies (36 with a readable portal) · added: Wholsum Foods (Slurrp Farm and Mille), Etraveli Group
+Auto-watchlist: 400 companies (36 with a readable portal) · added: Divisa Herbals Private Limited
 
-ATS search (ddgs): 3/440 queries run (8 failed), 0 portals seen, 0 new companies · STOPPED EARLY (search engine limiting us)
+ATS search (ddgs): 15/440 queries run (15 failed), 44 portals seen, 0 new companies
 
-## Tier A (6)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| PwC India | IN_Sr Associate _Agentic AI + GCP_GCC_Advisory_Pune | Pune | not stated | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501525164) |
-| Wholsum Foods (Slurrp Farm and Mille) | Chief of Staff | Gurugram | 2-3 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500111747) |
-| Etraveli Group | Product Manager | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://etraveligroup-tripstack.teamtailor.com/jobs/8824591-product-manager) |
-| Veeva Systems | Associate Consultant - Agentic CRM Implementation (Entry-Level) | United Kingdom London | 2+ yrs | Yes | not stated | [open](https://jobs.lever.co/veeva/fe7921e2-83a4-45ea-a217-68958446d4b8) |
-| PwC India | In_Associate_ Corporate Social Responsibility _Human Capital_IFS_Gurugram | Gurugram | not stated | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499142216) |
-| PetroBot Technologies Pvt Ltd | Business Development Executive (BDE)- Robotics/ Oil & Gas | Jaipur | 0-1 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://jobs.smartrecruiters.com/PetroBotTechnologiesPvtLtd/744000165226979-business-development-executive-bde-robotics-oil-gas) |
-
-## Tier B (6)
+## Tier A (2)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Amazon | Forecast Analyst, WW Customer Service Forecasting team | Hyderabad | 3+ yrs | – | ~₹20–32 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10627254/forecast-analyst-ww-customer-service-forecasting-team) |
-| Alvarez & Marsal | Senior Research Analyst - Global Capability Center | Gurugram | 3-5 yrs | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501385860) |
-| Uplers | Founder's Office Associate | Bengaluru | not stated | – | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501350487) |
-| Newme | Strategy Associate | Bengaluru | not stated | – | ~₹10–18 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499153215) |
-| Jeena Sikho Lifecare Limited | Senior Manager – E-commerce, Digital Growth & Marketing Automation | Chandigarh | not stated | – | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498398518) |
-| Schneider Electric | Key Account Manager - C&SP  Segment | Mumbai | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500687616) |
+| Divisa Herbals Private Limited | Founder's Office – Associate | Chandigarh | 2-5 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500539736) |
+| Hindustan Unilever | Key Account Executive - PRO | Navi Mumbai | 1-3 yrs | Yes | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500178408) |
 
-## Tier C (5)
+## Tier B (2)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| EY GDS | WAM-Manager | India | not stated | – | ~₹26–42 LPA (est.) | [open](https://careers.ey.com/ey/job/Bengaluru-WAM-Manager-KA-560016/1465470533/) |
-| Diageo India | Assistant Manager, Learning Operations | Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501502475) |
-| Cult.fit | Cluster Manager - DELHI/NOIDA | Noida | 2+ yrs | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498703292) |
-| PwC India | IN_Senior Manager_SAP BPC / SAC_Enterprise APP SAP_Advisory_Pan India | Goregaon | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500835113) |
-| Cult.fit | Lead - Footwear Development & R&D | Bengaluru | not stated | – | ~₹36–55 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498737205) |
+| Beyond Bancard | Performance & Growth Marketing Manger | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500196612) |
+| Primetrace Technologies | Creative Strategist - Crafto | Bengaluru | 1-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://primetrace.keka.com/careers/jobdetails/95221) |
+
+## Tier C (6)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Wipro | AI PRODUCT MANAGER L1 | India | 5-8 yrs | – | ~₹18–32 LPA (est.) | [open](https://careers.wipro.com/job/AI-PRODUCT-MANAGER-L1/225268-en_US) |
+| Titan Company | Marketing Executive-Performance Marketing | India | 4-7 yrs | – | ~₹10–16 LPA (est.) | [open](https://careers.titan.in/in/en/job/P-108012/Marketing-Executive-Performance-Marketing) |
+| Titan Company | Area Business Manager-LFS | India | 5-6 yrs | Yes | ~₹16–26 LPA (est.) | [open](https://careers.titan.in/in/en/job/P-108262/Area-Business-Manager-LFS) |
+| Wakefit | Training And Quality Manager | Bengaluru | not stated | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499525878) |
+| Pine Labs | Solution Specialist (POS Sales) | Bareilly | 2-5 yrs | – | ~₹16–26 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500124003) |
+| BlackBuck | Loan Sales (Tele) | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500521384) |
