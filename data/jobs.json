@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13 01:15 UTC",
- "count": 1316,
- "new_today": 4,
+ "updated": "2026-12-13 06:06 UTC",
+ "count": 1333,
+ "new_today": 7,
  "jobs": [
   {
    "company": "PwC India",
@@ -43,7 +43,7 @@
    "key": "pwc|advisory associate bhopal igt managemnt project social",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Walmart",
@@ -204,6 +204,10 @@
     {
      "source": "indeed",
      "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Hyderabad---Salarpuria/IN-Sr-Associate-Gen-AI-Emerging-Businesses-Advisory-Bangalore_757785WD-1"
+    },
+    {
+     "source": "indeed",
+     "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Hyderabad---Salarpuria/IN-Sr-Associate-Gen-AI-Emerging-Businesses-Advisory-Bangalore_757786WD-1"
     }
    ],
    "variants": [
@@ -213,7 +217,7 @@
    ],
    "key": "pwc|advisory agentic ai associate gcc gcp pune",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -301,6 +305,94 @@
    ],
    "key": "divisa herbals|associate founder s",
    "first_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "Ketto",
+   "title": "Program Manager - Clinical & Coaching Operations",
+   "location": "Mumbai",
+   "url": "https://ketto.keka.com/careers/jobdetails/149930",
+   "source": "careers portal",
+   "posted": "2026-12-12",
+   "exp_text": "3-10 experience",
+   "salary_min": 1500000.0,
+   "salary_max": 2500000.0,
+   "currency": "INR",
+   "group": "watchlist",
+   "band": "unknown",
+   "exp_min": 3.0,
+   "exp_max": 10.0,
+   "exp_label": "3-10 yrs",
+   "mba": "Yes: …ho, Slack, or custom CRM/EHR platforms  MBA or equivalent from a reputed institutio…",
+   "salary_label": "₹15–25 LPA",
+   "salary_kind": "stated",
+   "region": "india",
+   "relevance": 23,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred"
+   ],
+   "sources": [
+    "careers portal"
+   ],
+   "links": [
+    {
+     "source": "careers portal",
+     "url": "https://ketto.keka.com/careers/jobdetails/149930"
+    },
+    {
+     "source": "careers portal",
+     "url": "https://ketto.keka.com/careers/jobdetails/148602"
+    }
+   ],
+   "variants": [
+    "Program Manager - Clinical & Coaching Operations"
+   ],
+   "key": "ketto|clinical coaching manager operations program",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "is_new": true
+  },
+  {
+   "company": "Sure",
+   "title": "Founder's Office",
+   "location": "Mumbai Metropolitan",
+   "url": "https://www.linkedin.com/jobs/view/4499516980",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 1.0,
+   "exp_max": 3.0,
+   "exp_label": "1-3 yrs",
+   "mba": "Yes: …rs, spreadsheets and AI tools  A CA, an MBA in Finance or a background in finance w…",
+   "salary_label": "~₹18–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 23,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499516980"
+    }
+   ],
+   "variants": [
+    "Founder's Office"
+   ],
+   "key": "sure|founder s",
+   "first_seen": "2026-11-06",
    "last_seen": "2026-12-13",
    "is_new": false
   },
@@ -519,7 +611,49 @@
    ],
    "key": "marsell|business consultant",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "Bunge",
+   "title": "Senior Manager- BBS Program and Integration",
+   "location": "Sahibzada Ajit Singh Nagar",
+   "url": "https://www.linkedin.com/jobs/view/4469158919",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 0.0,
+   "exp_max": null,
+   "exp_label": "00+ yrs",
+   "mba": "Yes: …for agri-commodities and fertilizers.  MBA / Masters in finance / international tr…",
+   "salary_label": "~₹28–45 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 12,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4469158919"
+    }
+   ],
+   "variants": [
+    "Senior Manager- BBS Program and Integration"
+   ],
+   "key": "bunge|bbs integration manager program",
+   "first_seen": "2026-09-18",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -1052,6 +1186,48 @@
    "is_new": false
   },
   {
+   "company": "Knya",
+   "title": "Founder’s Office",
+   "location": "Mumbai",
+   "url": "https://www.linkedin.com/jobs/view/4499538199",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "startup",
+   "band": "d2c",
+   "exp_min": 2.0,
+   "exp_max": 4.0,
+   "exp_label": "2-4 yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹18–30 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 19,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499538199"
+    }
+   ],
+   "variants": [
+    "Founder’s Office"
+   ],
+   "key": "knya|founder s",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "is_new": true
+  },
+  {
    "company": "Microsoft",
    "title": "Services Customer Operations Manager",
    "location": "Bengaluru",
@@ -1280,9 +1456,9 @@
   },
   {
    "company": "Deloitte USI",
-   "title": "Assistant Manager-Global Strategy, Innovation and Public Policy (SIPP)-Innovation-Hyderabad",
+   "title": "Manager-Global Strategy, Innovation and Public Policy (SIPP)-Hyderabad",
    "location": "Hyderabad",
-   "url": "https://www.linkedin.com/jobs/view/4475454420",
+   "url": "https://www.linkedin.com/jobs/view/4475447624",
    "source": "linkedin",
    "posted": "2026-12-12",
    "exp_text": "",
@@ -1310,18 +1486,18 @@
    "links": [
     {
      "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4475454420"
+     "url": "https://www.linkedin.com/jobs/view/4475447624"
     },
     {
      "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4475447624"
+     "url": "https://www.linkedin.com/jobs/view/4475454420"
     }
    ],
    "variants": [
-    "Assistant Manager-Global Strategy, Innovation and Public Policy (SIPP)-Innovation-Hyderabad",
-    "Manager-Global Strategy, Innovation and Public Policy (SIPP)-Hyderabad"
+    "Manager-Global Strategy, Innovation and Public Policy (SIPP)-Hyderabad",
+    "Assistant Manager-Global Strategy, Innovation and Public Policy (SIPP)-Innovation-Hyderabad"
    ],
-   "key": "deloitte usi|assistant global innovation manager policy public strategy",
+   "key": "deloitte usi|global innovation manager policy public strategy",
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-13",
    "is_new": false
@@ -1366,6 +1542,97 @@
    ],
    "key": "makemytrip|associate commons growth manager product",
    "first_seen": "2026-10-30",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "Walmart",
+   "title": "SENIOR MANAGER, TECHNICAL PROGRAM MANAGEMENT",
+   "location": "In Ka Bangalore Home Office Building 10",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/SENIOR-MANAGER--TECHNICAL-PROGRAM-MANAGEMENT_R-2729258-1",
+   "source": "careers portal",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "target",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹45–75 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 8,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "careers portal"
+   ],
+   "links": [
+    {
+     "source": "careers portal",
+     "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/SENIOR-MANAGER--TECHNICAL-PROGRAM-MANAGEMENT_R-2729258-1"
+    }
+   ],
+   "variants": [
+    "SENIOR MANAGER, TECHNICAL PROGRAM MANAGEMENT"
+   ],
+   "key": "walmart|management manager program technical",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "Walmart",
+   "title": "Senior Technology Strategy",
+   "location": "In Ka Bangalore Home Office Building 10 · Bengaluru",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior-Technology-Strategy_R-2719799",
+   "source": "careers portal",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "target",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 8,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "careers portal",
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "careers portal",
+     "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior-Technology-Strategy_R-2719799"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499112913"
+    }
+   ],
+   "variants": [
+    "Senior Technology Strategy"
+   ],
+   "key": "walmart|strategy technology",
+   "first_seen": "2026-12-11",
    "last_seen": "2026-12-13",
    "is_new": false
   },
@@ -1503,97 +1770,6 @@
    "is_new": false
   },
   {
-   "company": "Walmart",
-   "title": "SENIOR MANAGER, TECHNICAL PROGRAM MANAGEMENT",
-   "location": "In Ka Bangalore Home Office Building 10",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/SENIOR-MANAGER--TECHNICAL-PROGRAM-MANAGEMENT_R-2729258-1",
-   "source": "careers portal",
-   "posted": "2026-12-12",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "target",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹45–75 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 8,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "careers portal"
-   ],
-   "links": [
-    {
-     "source": "careers portal",
-     "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/SENIOR-MANAGER--TECHNICAL-PROGRAM-MANAGEMENT_R-2729258-1"
-    }
-   ],
-   "variants": [
-    "SENIOR MANAGER, TECHNICAL PROGRAM MANAGEMENT"
-   ],
-   "key": "walmart|management manager program technical",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
-   "company": "Walmart",
-   "title": "Senior Technology Strategy",
-   "location": "In Ka Bangalore Home Office Building 10 · Bengaluru",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior-Technology-Strategy_R-2719799",
-   "source": "careers portal",
-   "posted": "2026-12-12",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "target",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 8,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "careers portal",
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "careers portal",
-     "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-Building-10/Senior-Technology-Strategy_R-2719799"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4499112913"
-    }
-   ],
-   "variants": [
-    "Senior Technology Strategy"
-   ],
-   "key": "walmart|strategy technology",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
    "company": "Salesforce",
    "title": "Senior Manager, Technical Consulting - Consumer goods",
    "location": "India Hyderabad",
@@ -1705,7 +1881,7 @@
    ],
    "key": "salesforce|business development representative",
    "first_seen": "2026-09-23",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -1753,20 +1929,20 @@
   },
   {
    "company": "MakeMyTrip",
-   "title": "Associate Product Manager - Connect",
-   "location": "Gurugram · Bengaluru",
-   "url": "https://careers.makemytrip.com/prod/opportunity/a6b080984006bf/associate-product-manager---connect",
+   "title": "Associate Product Manager (Cabs)",
+   "location": "Bengaluru · Gurugram",
+   "url": "https://careers.makemytrip.com/prod/opportunity/a6b1a74f5dd740/associate-product-manager-(cabs)",
    "source": "careers portal",
    "posted": "2026-12-12",
-   "exp_text": "2-4 years experience",
+   "exp_text": "1-4 years experience",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "group": "target",
    "band": "listed_tech",
-   "exp_min": 2.0,
+   "exp_min": 1.0,
    "exp_max": 4.0,
-   "exp_label": "2-4 yrs",
+   "exp_label": "1-4 yrs",
    "mba": "Not mentioned",
    "salary_label": "~₹16–26 LPA (est.)",
    "salary_kind": "estimated",
@@ -1784,11 +1960,11 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://careers.makemytrip.com/prod/opportunity/a6b080984006bf/associate-product-manager---connect"
+     "url": "https://careers.makemytrip.com/prod/opportunity/a6b1a74f5dd740/associate-product-manager-(cabs)"
     },
     {
      "source": "careers portal",
-     "url": "https://careers.makemytrip.com/prod/opportunity/a6b1a74f5dd740/associate-product-manager-(cabs)"
+     "url": "https://careers.makemytrip.com/prod/opportunity/a6b080984006bf/associate-product-manager---connect"
     },
     {
      "source": "linkedin",
@@ -1808,12 +1984,12 @@
     }
    ],
    "variants": [
-    "Associate Product Manager - Connect",
     "Associate Product Manager (Cabs)",
+    "Associate Product Manager - Connect",
     "Associate Product Manager (Hotels)",
     "Associate Product Manager – Payments (GCC & Global)"
    ],
-   "key": "makemytrip|associate connect manager product",
+   "key": "makemytrip|associate manager product",
    "first_seen": "2026-09-15",
    "last_seen": "2026-12-13",
    "is_new": false
@@ -1933,6 +2109,48 @@
    "is_new": false
   },
   {
+   "company": "Tech Data APAC",
+   "title": "Program Manager- Infra",
+   "location": "Mumbai Metropolitan",
+   "url": "https://www.linkedin.com/jobs/view/4499559398",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 5.0,
+   "exp_max": null,
+   "exp_label": "5+ yrs",
+   "mba": "Yes: …keting, Technology, or a related field; MBA preferred.  5+ years of experience in I…",
+   "salary_label": "~₹18–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 28,
+   "tier": "C",
+   "reasons": [
+    "stretch: asks 5+ yrs"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499559398"
+    }
+   ],
+   "variants": [
+    "Program Manager- Infra"
+   ],
+   "key": "tech data apac|infra manager program",
+   "first_seen": "2026-09-23",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "company": "Mastercard",
    "title": "Specialist Product Manager",
    "location": "Pune",
@@ -1976,6 +2194,90 @@
    ],
    "key": "mastercard|manager product specialist",
    "first_seen": "2026-09-20",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "Intuit",
+   "title": "Senior Business Operations Manager (Intuit India Strategy & Operations)",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4492589096",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 5.0,
+   "exp_max": 8.0,
+   "exp_label": "5-8 yrs",
+   "mba": "Yes: …strong academic record is required. An MBA or equivalent degree from a nationally…",
+   "salary_label": "~₹18–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 27,
+   "tier": "C",
+   "reasons": [
+    "stretch: asks 5-8 yrs"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4492589096"
+    }
+   ],
+   "variants": [
+    "Senior Business Operations Manager (Intuit India Strategy & Operations)"
+   ],
+   "key": "intuit|business manager operations",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "Vynamic",
+   "title": "Transformation Delivery Consultant, Associate Manager (Lifesciences)",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4484945637",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 5.0,
+   "exp_max": null,
+   "exp_label": "5+ yrs",
+   "mba": "Yes: …cience consulting, advanced degree (MS, MBA, PhD) preferred.  Proven track record o…",
+   "salary_label": "~₹10–20 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 25,
+   "tier": "C",
+   "reasons": [
+    "stretch: asks 5+ yrs"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4484945637"
+    }
+   ],
+   "variants": [
+    "Transformation Delivery Consultant, Associate Manager (Lifesciences)"
+   ],
+   "key": "vynamic|associate consultant delivery manager transformation",
+   "first_seen": "2026-10-29",
    "last_seen": "2026-12-13",
    "is_new": false
   },
@@ -2060,7 +2362,7 @@
    ],
    "key": "lister digital|manager product",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -2104,6 +2406,48 @@
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-13",
    "is_new": false
+  },
+  {
+   "company": "Wipro",
+   "title": "AI QE LEAD L1",
+   "location": "India",
+   "url": "https://careers.wipro.com/job/AI-QE-LEAD-L1/225223-en_US",
+   "source": "indeed",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "watchlist",
+   "band": "unknown",
+   "exp_min": 5.0,
+   "exp_max": 8.0,
+   "exp_label": "5-8 yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹28–45 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 23,
+   "tier": "C",
+   "reasons": [
+    "stretch: asks 5-8 yrs"
+   ],
+   "sources": [
+    "indeed"
+   ],
+   "links": [
+    {
+     "source": "indeed",
+     "url": "https://careers.wipro.com/job/AI-QE-LEAD-L1/225223-en_US"
+    }
+   ],
+   "variants": [
+    "AI QE LEAD L1"
+   ],
+   "key": "wipro|ai lead qe",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "is_new": true
   },
   {
    "company": "Wipro",
@@ -2188,6 +2532,90 @@
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
    "is_new": false
+  },
+  {
+   "company": "Time Technoplast Ltd",
+   "title": "Business Development Manager",
+   "location": "Mumbai",
+   "url": "https://www.linkedin.com/jobs/view/4499528665",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 5.0,
+   "exp_max": null,
+   "exp_label": "5+ yrs",
+   "mba": "Yes: …Electrical / Electronics / Mechanical, MBA – Mktg advantage  Experience : 5+ years…",
+   "salary_label": "~₹18–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 13,
+   "tier": "C",
+   "reasons": [
+    "stretch: asks 5+ yrs"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499528665"
+    }
+   ],
+   "variants": [
+    "Business Development Manager"
+   ],
+   "key": "time technoplast|business development manager",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "is_new": true
+  },
+  {
+   "company": "HyrEzy Talent Solutions",
+   "title": "Performance & Growth Marketing Manager",
+   "location": "Bengaluru",
+   "url": "https://www.iimjobs.com/j/performance-growth-marketing-manager-payments-1752188",
+   "source": "iimjobs",
+   "posted": "2026-12-12",
+   "exp_text": "5-8 years experience",
+   "salary_min": 2200000.0,
+   "salary_max": 3000000.0,
+   "currency": "INR",
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 5.0,
+   "exp_max": 8.0,
+   "exp_label": "5-8 yrs",
+   "mba": "Not mentioned",
+   "salary_label": "₹22–30 LPA",
+   "salary_kind": "stated",
+   "region": "india",
+   "relevance": 13,
+   "tier": "C",
+   "reasons": [
+    "stretch: asks 5-8 yrs"
+   ],
+   "sources": [
+    "iimjobs"
+   ],
+   "links": [
+    {
+     "source": "iimjobs",
+     "url": "https://www.iimjobs.com/j/performance-growth-marketing-manager-payments-1752188"
+    }
+   ],
+   "variants": [
+    "Performance & Growth Marketing Manager"
+   ],
+   "key": "hyrezy talent|growth manager marketing performance",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "is_new": true
   },
   {
    "company": "Titan Company",
@@ -2316,7 +2744,7 @@
    "key": "amazon|analyst business ies support titan",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Wakefit",
@@ -2357,7 +2785,7 @@
    ],
    "key": "wakefit|customer manager operations support vendor",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -2441,7 +2869,7 @@
    ],
    "key": "wakefit|manager quality training",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -2655,6 +3083,94 @@
    "is_new": false
   },
   {
+   "company": "PepsiCo",
+   "title": "Manager - Ecommerce",
+   "location": "Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4490890374",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4490890374"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4491961038"
+    }
+   ],
+   "variants": [
+    "Manager - Ecommerce"
+   ],
+   "key": "pepsico|ecommerce manager",
+   "first_seen": "2026-09-15",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "Microsoft",
+   "title": "Lease Cost Manager",
+   "location": "Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4501726418",
+   "source": "linkedin",
+   "posted": "2026-12-12",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4501726418"
+    }
+   ],
+   "variants": [
+    "Lease Cost Manager"
+   ],
+   "key": "microsoft|cost lease manager",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "company": "EY GDS",
    "title": "PAS - IMT Service Activation - Manager",
    "location": "Bengaluru",
@@ -2745,48 +3261,6 @@
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-13",
    "is_new": false
-  },
-  {
-   "company": "Microsoft",
-   "title": "Lease Cost Manager",
-   "location": "Hyderabad",
-   "url": "https://www.linkedin.com/jobs/view/4501726418",
-   "source": "linkedin",
-   "posted": "2026-12-12",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4501726418"
-    }
-   ],
-   "variants": [
-    "Lease Cost Manager"
-   ],
-   "key": "microsoft|cost lease manager",
-   "first_seen": "2026-12-13",
-   "last_seen": "2026-12-13",
-   "is_new": true
   },
   {
    "company": "Rippling India",
@@ -2939,6 +3413,48 @@
    "is_new": false
   },
   {
+   "company": "United Breweries Ltd.",
+   "title": "Senior Manager – Revenue & Margin Growth (RMG)",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4499138446",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 4.0,
+   "exp_max": 5.0,
+   "exp_label": "4-5 yrs",
+   "mba": "Yes: …fairs, where relevant  Qualification:   MBA (strategy, marketing or finance) prefer…",
+   "salary_label": "~₹28–45 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 32,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499138446"
+    }
+   ],
+   "variants": [
+    "Senior Manager – Revenue & Margin Growth (RMG)"
+   ],
+   "key": "united breweries|growth manager margin revenue",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "is_new": true
+  },
+  {
    "company": "Deloitte USI",
    "title": "Consultant, Strategy, Growth, and Transformation - Pricing Strategy- Second Innings",
    "location": "India",
@@ -2982,9 +3498,52 @@
    "is_new": false
   },
   {
+   "company": "KeyValue",
+   "title": "Product Manager",
+   "location": "Kochi",
+   "url": "https://www.linkedin.com/jobs/view/4494512887",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Yes: …trategy.  What makes you a great fit:   MBA from a reputable institution, with a pr…",
+   "salary_label": "~₹18–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 28,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4494512887"
+    }
+   ],
+   "variants": [
+    "Product Manager"
+   ],
+   "key": "keyvalue|manager product",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "company": "Mosaic Wellness",
    "title": "National Key Accounts Manager for Modern Trade",
-   "location": "India",
+   "location": "Thane",
    "url": "https://mosaicwellness.keka.com/careers/jobdetails/100172?source=indeed%20job%20posts",
    "source": "indeed",
    "posted": "2026-12-11",
@@ -3007,12 +3566,17 @@
     "MBA/PG asked or preferred"
    ],
    "sources": [
-    "indeed"
+    "indeed",
+    "careers portal"
    ],
    "links": [
     {
      "source": "indeed",
      "url": "https://mosaicwellness.keka.com/careers/jobdetails/100172?source=indeed%20job%20posts"
+    },
+    {
+     "source": "careers portal",
+     "url": "https://mosaicwellness.keka.com/careers/jobdetails/100172"
     }
    ],
    "variants": [
@@ -3021,7 +3585,7 @@
    "key": "mosaic wellness|accounts key manager modern national trade",
    "first_seen": "2026-12-13",
    "last_seen": "2026-12-13",
-   "is_new": true
+   "is_new": false
   },
   {
    "company": "Mosaicwellness",
@@ -3417,6 +3981,48 @@
    "is_new": false
   },
   {
+   "company": "DESRI",
+   "title": "Senior Analyst - Strategy Specialist",
+   "location": "Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4449323032",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 2.0,
+   "exp_max": 4.0,
+   "exp_label": "2-4 yrs",
+   "mba": "Yes: …ce.  Qualifications  Candidates holding MBA or relevant degree with 2–4 years of ex…",
+   "salary_label": "~₹10–20 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 21,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4449323032"
+    }
+   ],
+   "variants": [
+    "Senior Analyst - Strategy Specialist"
+   ],
+   "key": "desri|analyst specialist strategy",
+   "first_seen": "2026-10-08",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "company": "EY GDS",
    "title": "Associate - Markets - National - CBS - C&I - MAT - Solution Activation - Gurgaon",
    "location": "Gurugram",
@@ -3510,10 +4116,57 @@
    "is_new": false
   },
   {
+   "company": "MSD",
+   "title": "Manager Strategic Forecasting",
+   "location": "Pune",
+   "url": "https://www.linkedin.com/jobs/view/4492416482",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "watchlist",
+   "band": "unknown",
+   "exp_min": 3.0,
+   "exp_max": null,
+   "exp_label": "3+ yrs",
+   "mba": "Yes: …ropriate.   Qualification and Skills    Postgraduate degree in business, engineering, pharm…",
+   "salary_label": "~₹18–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 20,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4492416482"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4492418454"
+    }
+   ],
+   "variants": [
+    "Manager Strategic Forecasting",
+    "Senior Manager Strategic Forecasting"
+   ],
+   "key": "msd|forecasting manager strategic",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "company": "Paytm Payments Services",
-   "title": "Key Account Manager - Associate - MMB Core - Bidar",
-   "location": "Bidar · Bengaluru · Chitradurga · Davanagere · Mandya · Raichur · Rangareddy · Belgaum · Bellary · Nagpur · Mumbai · Mysore · Pune · Thane · Dharwad · Satara · Jagtial",
-   "url": "https://jobs.lever.co/paytmpayments/9a4735d5-bfae-4c6b-8353-05ddcbae1d45",
+   "title": "Key Account Manager - Associate - MMB Core - (Nagpur)",
+   "location": "Nagpur · Bengaluru · Mumbai · Mysore · Pune · Thane · Chitradurga · Davanagere · Mandya · Raichur · Rangareddy · Belgaum · Bellary · Bidar · Dharwad · Satara · Jagtial",
+   "url": "https://jobs.lever.co/paytmpayments/66490a8e-6ecb-4971-b1d5-a37ca740f6fc",
    "source": "careers portal",
    "posted": "2026-12-11",
    "exp_text": "",
@@ -3541,7 +4194,27 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/9a4735d5-bfae-4c6b-8353-05ddcbae1d45"
+     "url": "https://jobs.lever.co/paytmpayments/66490a8e-6ecb-4971-b1d5-a37ca740f6fc"
+    },
+    {
+     "source": "careers portal",
+     "url": "https://jobs.lever.co/paytmpayments/334cb92c-941d-4db3-b00d-e96ed9bb4b13"
+    },
+    {
+     "source": "careers portal",
+     "url": "https://jobs.lever.co/paytmpayments/75b70bfc-89e9-4def-90d5-156cc67c2e82"
+    },
+    {
+     "source": "careers portal",
+     "url": "https://jobs.lever.co/paytmpayments/e7b0671b-18eb-4b76-8a5b-ae8cad003820"
+    },
+    {
+     "source": "careers portal",
+     "url": "https://jobs.lever.co/paytmpayments/cf629148-527d-4d1d-9cbd-f0a196642caa"
+    },
+    {
+     "source": "careers portal",
+     "url": "https://jobs.lever.co/paytmpayments/1e006366-9907-46e8-8aae-376c339eb70e"
     },
     {
      "source": "careers portal",
@@ -3585,27 +4258,7 @@
     },
     {
      "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/66490a8e-6ecb-4971-b1d5-a37ca740f6fc"
-    },
-    {
-     "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/334cb92c-941d-4db3-b00d-e96ed9bb4b13"
-    },
-    {
-     "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/75b70bfc-89e9-4def-90d5-156cc67c2e82"
-    },
-    {
-     "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/e7b0671b-18eb-4b76-8a5b-ae8cad003820"
-    },
-    {
-     "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/cf629148-527d-4d1d-9cbd-f0a196642caa"
-    },
-    {
-     "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/1e006366-9907-46e8-8aae-376c339eb70e"
+     "url": "https://jobs.lever.co/paytmpayments/9a4735d5-bfae-4c6b-8353-05ddcbae1d45"
     },
     {
      "source": "careers portal",
@@ -3621,7 +4274,12 @@
     }
    ],
    "variants": [
-    "Key Account Manager - Associate - MMB Core - Bidar",
+    "Key Account Manager - Associate - MMB Core - (Nagpur)",
+    "Key Account Manager - Associate - MMB Core - Bengaluru",
+    "Key Account Manager - Associate - MMB Core - Mumbai",
+    "Key Account Manager - Associate - MMB Core - Mysore",
+    "Key Account Manager - Associate - MMB Core - Pune",
+    "Key Account Manager - Associate - MMB Core - Thane",
     "Key Account Manager - Associate - MMB Core - Chikkamagaluru",
     "Key Account Manager - Associate - MMB Core - CHITRADURGA",
     "Key Account Manager - Associate - MMB Core - Davanagare",
@@ -3632,18 +4290,55 @@
     "Key Account Manager - Associate - MMB Core -Bellari",
     "Key Account Manager - Associate - MMB Core -Udupi",
     "Key Account Manager: Associate - MMB Core - K V Rangareddy",
-    "Key Account Manager - Associate - MMB Core - (Nagpur)",
-    "Key Account Manager - Associate - MMB Core - Bengaluru",
-    "Key Account Manager - Associate - MMB Core - Mumbai",
-    "Key Account Manager - Associate - MMB Core - Mysore",
-    "Key Account Manager - Associate - MMB Core - Pune",
-    "Key Account Manager - Associate - MMB Core - Thane",
+    "Key Account Manager - Associate - MMB Core - Bidar",
     "Key Account Manager - Associate - MMB Core - Dharwad",
     "Key Account Manager - Associate - MMB Core - Satara",
     "Key Account Manager - Associate - MMB Core - Jagtial"
    ],
-   "key": "paytm payments|account associate bidar core key manager mmb",
+   "key": "paytm payments|account associate core key manager mmb",
    "first_seen": "2026-12-05",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "PwC India",
+   "title": "IN_Sr Associate_SAP MM_Enterprise Apps SAP_Advisory_Gurgaon",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4488830462",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": 4.0,
+   "exp_max": 7.0,
+   "exp_label": "4-7 yrs",
+   "mba": "Yes: …*Education Qualification      BE/BTech/MBA/MCA/CAs    Education (if blank, degree…",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 19,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4488830462"
+    }
+   ],
+   "variants": [
+    "IN_Sr Associate_SAP MM_Enterprise Apps SAP_Advisory_Gurgaon"
+   ],
+   "key": "pwc|advisory apps associate enterprise gurgaon mm sap",
+   "first_seen": "2026-09-25",
    "last_seen": "2026-12-13",
    "is_new": false
   },
@@ -3989,6 +4684,49 @@
    "is_new": false
   },
   {
+   "company": "Mars",
+   "title": "Senior Manager, Strategic Sourcing - Renewable Energy - APMEA",
+   "location": "Greater Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4475462247",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "watchlist",
+   "band": "unknown",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Yes: …es.  Job Specifications/Qualifications  MBA, Engineering, Economics, or Equivalent…",
+   "salary_label": "~₹28–45 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 13,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4475462247"
+    }
+   ],
+   "variants": [
+    "Senior Manager, Strategic Sourcing - Renewable Energy - APMEA"
+   ],
+   "key": "mars|apmea energy manager renewable sourcing strategic",
+   "first_seen": "2026-10-07",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "company": "Deloitte USI",
    "title": "Associate - Content Management - Hyderabad/ Bengaluru",
    "location": "Bengaluru",
@@ -4070,7 +4808,7 @@
    ],
    "key": "pwc|associate capital corporate gurugram human ifs responsibility social",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -4646,9 +5384,9 @@
   },
   {
    "company": "Deloitte USI",
-   "title": "Salesforce CPQ- Consultant, Technical Transformation- Sales & Service- Second Innings- Customer",
+   "title": "Salesforce LWC- Consultant, Technical Transformation - Second Innings- Sales & Service - Customer",
    "location": "Bengaluru",
-   "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Salesforce-CPQ-Second-Innings-Consultant-Technical-Transformation/378068",
+   "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Second-Innings-Salesforce-LWC-Consultant-Technical-Transformation/378066",
    "source": "careers portal",
    "posted": "2026-12-11",
    "exp_text": "",
@@ -4675,18 +5413,18 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Salesforce-CPQ-Second-Innings-Consultant-Technical-Transformation/378068"
+     "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Second-Innings-Salesforce-LWC-Consultant-Technical-Transformation/378066"
     },
     {
      "source": "careers portal",
-     "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Second-Innings-Salesforce-LWC-Consultant-Technical-Transformation/378066"
+     "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Salesforce-CPQ-Second-Innings-Consultant-Technical-Transformation/378068"
     }
    ],
    "variants": [
-    "Salesforce CPQ- Consultant, Technical Transformation- Sales & Service- Second Innings- Customer",
-    "Salesforce LWC- Consultant, Technical Transformation - Second Innings- Sales & Service - Customer"
+    "Salesforce LWC- Consultant, Technical Transformation - Second Innings- Sales & Service - Customer",
+    "Salesforce CPQ- Consultant, Technical Transformation- Sales & Service- Second Innings- Customer"
    ],
-   "key": "deloitte usi|consultant cpq customer innings sales salesforce second service technical transformation",
+   "key": "deloitte usi|consultant customer innings lwc sales salesforce second service technical transformation",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-13",
    "is_new": false
@@ -5322,6 +6060,49 @@
    "is_new": false
   },
   {
+   "company": "Accenture Strategy",
+   "title": "I&P GN - SONG - Commerce - Commerce Execution - Consultant",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4500112913",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 17,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500112913"
+    }
+   ],
+   "variants": [
+    "I&P GN - SONG - Commerce - Commerce Execution - Consultant"
+   ],
+   "key": "accenture strategy|commerce consultant execution gn p song",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "is_new": true
+  },
+  {
    "company": "Mastercard",
    "title": "Senior Analyst - Deal Management",
    "location": "Gurugram",
@@ -5744,6 +6525,92 @@
    "is_new": false
   },
   {
+   "company": "Accenture Strategy",
+   "title": "I&P GN - I&E - Energy - Consultant - Process Excellence-PE",
+   "location": "Gurugram · Bengaluru · Navi Mumbai · Mumbai Metropolitan",
+   "url": "https://www.linkedin.com/jobs/view/4500416718",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": 3.0,
+   "exp_max": 7.0,
+   "exp_label": "3-7 yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 14,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500416718"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500420561"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500407962"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500422493"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4498715639"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4498725026"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4498718542"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4498702972"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4498727088"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4498723137"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500134118"
+    }
+   ],
+   "variants": [
+    "I&P GN - I&E - Energy - Consultant - Process Excellence-PE",
+    "I&P GN-I&E-Banking-Consultant-Process Excellence-PE",
+    "I&P GN - I&E - Insurance - Consultant - Process Excellence-PE",
+    "I&P GN - I&E - Insurance - Manager - Process Excellence-PE",
+    "I&P GN - SC&E –  Consultant - Process Excellence-PE"
+   ],
+   "key": "accenture strategy|consultant e energy excellence gn p pe process",
+   "first_seen": "2026-11-16",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
    "company": "Amazon",
    "title": "Sr. Product Manager - Tech, NCRC",
    "location": "Bengaluru",
@@ -6043,7 +6910,7 @@
    ],
    "key": "nexx zeal|b2b market saas sdr",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -6896,49 +7763,6 @@
    "is_new": false
   },
   {
-   "company": "EY GDS",
-   "title": "CBS-BMC-Technology Enablement-Supervising Associate-BMC Product Manager-CJA And AJO",
-   "location": "Kochi",
-   "url": "https://www.linkedin.com/jobs/view/4462221531",
-   "source": "linkedin",
-   "posted": "2026-12-11",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 5,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4462221531"
-    }
-   ],
-   "variants": [
-    "CBS-BMC-Technology Enablement-Supervising Associate-BMC Product Manager-CJA And AJO"
-   ],
-   "key": "ey gds|ajo associate bmc cbs cja enablement manager product supervising technology",
-   "first_seen": "2026-09-26",
-   "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
    "company": "PwC India",
    "title": "Provider Health Transformation - Experienced Associate",
    "location": "Bengaluru East",
@@ -7021,7 +7845,7 @@
    ],
    "key": "accenture strategy|c consultant cpr gn s t tech ts",
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -7081,6 +7905,49 @@
    "key": "accenture strategy|business manager transformation",
    "first_seen": "2026-10-13",
    "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "company": "EY GDS",
+   "title": "CBS-BMC-Technology Enablement-Supervising Associate-BMC Product Manager-CJA And AJO",
+   "location": "Kochi",
+   "url": "https://www.linkedin.com/jobs/view/4462221531",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 5,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4462221531"
+    }
+   ],
+   "variants": [
+    "CBS-BMC-Technology Enablement-Supervising Associate-BMC Product Manager-CJA And AJO"
+   ],
+   "key": "ey gds|ajo associate bmc cbs cja enablement manager product supervising technology",
+   "first_seen": "2026-09-26",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -7175,7 +8042,7 @@
    ],
    "key": "mondelez|management manager performance product",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -7624,7 +8491,7 @@
    ],
    "key": "pine|manager product",
    "first_seen": "2026-10-18",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -8013,6 +8880,46 @@
    "is_new": false
   },
   {
+   "company": "Hindustan Unilever",
+   "title": "Assistant Manager Intercompany PEC and Governance",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4500125695",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": 2.0,
+   "exp_max": 4.0,
+   "exp_label": "2-4 yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 8,
+   "tier": "C",
+   "reasons": [],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500125695"
+    }
+   ],
+   "variants": [
+    "Assistant Manager Intercompany PEC and Governance"
+   ],
+   "key": "hindustan unilever|assistant governance intercompany manager pec",
+   "first_seen": "2026-11-13",
+   "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
    "company": "EY GDS",
    "title": "WAM-Manager",
    "location": "India",
@@ -8052,46 +8959,6 @@
    "key": "ey gds|manager wam",
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
-   "company": "Hindustan Unilever",
-   "title": "Assistant Manager Intercompany PEC and Governance",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4500125695",
-   "source": "linkedin",
-   "posted": "2026-12-11",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": 2.0,
-   "exp_max": 4.0,
-   "exp_label": "2-4 yrs",
-   "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 8,
-   "tier": "C",
-   "reasons": [],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500125695"
-    }
-   ],
-   "variants": [
-    "Assistant Manager Intercompany PEC and Governance"
-   ],
-   "key": "hindustan unilever|assistant governance intercompany manager pec",
-   "first_seen": "2026-11-13",
-   "last_seen": "2026-12-12",
    "is_new": false
   },
   {
@@ -8787,14 +9654,14 @@
    ],
    "key": "makemytrip|air manager supply",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
-   "company": "EY GDS",
-   "title": "Conflicts Management-Associate Analyst",
-   "location": "Gurugram",
-   "url": "https://www.linkedin.com/jobs/view/4500157003",
+   "company": "PwC India",
+   "title": "Sales Operations-Associate 2-Bangalore",
+   "location": "Bengaluru East",
+   "url": "https://www.linkedin.com/jobs/view/4437674263",
    "source": "linkedin",
    "posted": "2026-12-11",
    "exp_text": "",
@@ -8821,14 +9688,14 @@
    "links": [
     {
      "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500157003"
+     "url": "https://www.linkedin.com/jobs/view/4437674263"
     }
    ],
    "variants": [
-    "Conflicts Management-Associate Analyst"
+    "Sales Operations-Associate 2-Bangalore"
    ],
-   "key": "ey gds|analyst associate conflicts management",
-   "first_seen": "2026-12-11",
+   "key": "pwc|associate operations sales",
+   "first_seen": "2026-11-21",
    "last_seen": "2026-12-13",
    "is_new": false
   },
@@ -8871,7 +9738,7 @@
    ],
    "key": "pwc|manager operations sales",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -8914,133 +9781,6 @@
    "key": "pwc|accelerated associate solutions",
    "first_seen": "2026-10-08",
    "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
-   "company": "ReNew",
-   "title": "Manager - Inverter Specialist (Solar O&M)",
-   "location": "Gurugram",
-   "url": "https://www.linkedin.com/jobs/view/4499153001",
-   "source": "linkedin",
-   "posted": "2026-12-11",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "large_indian",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹10–16 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "estimated pay may be below 20 LPA",
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4499153001"
-    }
-   ],
-   "variants": [
-    "Manager - Inverter Specialist (Solar O&M)"
-   ],
-   "key": "renew|inverter manager specialist",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
-   "company": "PepsiCo",
-   "title": "Deputy Manager - Sales Admin & Ops",
-   "location": "Hyderabad",
-   "url": "https://www.linkedin.com/jobs/view/4491636614",
-   "source": "linkedin",
-   "posted": "2026-12-11",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4491636614"
-    }
-   ],
-   "variants": [
-    "Deputy Manager - Sales Admin & Ops"
-   ],
-   "key": "pepsico|admin deputy manager ops sales",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
-   "company": "PepsiCo",
-   "title": "R&D Digital Platforms Assoc Analyst",
-   "location": "India",
-   "url": "https://pepsicojobs.com/jobs/481634/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-   "source": "indeed",
-   "posted": "2026-12-11",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": 5.0,
-   "exp_max": 6.0,
-   "exp_label": "5-6 yrs",
-   "mba": "Not mentioned",
-   "salary_label": "~₹20–32 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "stretch: asks 5-6 yrs"
-   ],
-   "sources": [
-    "indeed"
-   ],
-   "links": [
-    {
-     "source": "indeed",
-     "url": "https://pepsicojobs.com/jobs/481634/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
-    }
-   ],
-   "variants": [
-    "R&D Digital Platforms Assoc Analyst"
-   ],
-   "key": "pepsico|analyst assoc d digital platforms r",
-   "first_seen": "2026-09-18",
-   "last_seen": "2026-12-12",
    "is_new": false
   },
   {
@@ -9132,6 +9872,132 @@
    ],
    "key": "accenture strategy|business imu manager operation",
    "first_seen": "2026-12-10",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "PepsiCo",
+   "title": "Deputy Manager - Sales Admin & Ops",
+   "location": "Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4491636614",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4491636614"
+    }
+   ],
+   "variants": [
+    "Deputy Manager - Sales Admin & Ops"
+   ],
+   "key": "pepsico|admin deputy manager ops sales",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "PepsiCo",
+   "title": "R&D Digital Platforms Assoc Analyst",
+   "location": "India",
+   "url": "https://pepsicojobs.com/jobs/481634/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+   "source": "indeed",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": 5.0,
+   "exp_max": 6.0,
+   "exp_label": "5-6 yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "stretch: asks 5-6 yrs"
+   ],
+   "sources": [
+    "indeed"
+   ],
+   "links": [
+    {
+     "source": "indeed",
+     "url": "https://pepsicojobs.com/jobs/481634/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+    }
+   ],
+   "variants": [
+    "R&D Digital Platforms Assoc Analyst"
+   ],
+   "key": "pepsico|analyst assoc d digital platforms r",
+   "first_seen": "2026-09-18",
+   "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "company": "EY GDS",
+   "title": "Conflicts Management-Associate Analyst",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4500157003",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500157003"
+    }
+   ],
+   "variants": [
+    "Conflicts Management-Associate Analyst"
+   ],
+   "key": "ey gds|analyst associate conflicts management",
+   "first_seen": "2026-12-11",
    "last_seen": "2026-12-13",
    "is_new": false
   },
@@ -9258,6 +10124,49 @@
    ],
    "key": "mastercard|administration business manager",
    "first_seen": "2026-10-07",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "ReNew",
+   "title": "Manager - Inverter Specialist (Solar O&M)",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4499153001",
+   "source": "linkedin",
+   "posted": "2026-12-11",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "large_indian",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹10–16 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "estimated pay may be below 20 LPA",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499153001"
+    }
+   ],
+   "variants": [
+    "Manager - Inverter Specialist (Solar O&M)"
+   ],
+   "key": "renew|inverter manager specialist",
+   "first_seen": "2026-12-11",
    "last_seen": "2026-12-13",
    "is_new": false
   },
@@ -9872,7 +10781,7 @@
    ],
    "key": "licious|area manager",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-13",
    "is_new": false
   },
   {
@@ -13042,6 +13951,48 @@
    "is_new": false
   },
   {
+   "company": "Microsoft",
+   "title": "Digital Enterprise Support Specialist- Services Sales",
+   "location": "Mumbai",
+   "url": "https://www.linkedin.com/jobs/view/4492449763",
+   "source": "linkedin",
+   "posted": "2026-12-10",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": 4.0,
+   "exp_max": null,
+   "exp_label": "4+ yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 15,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4492449763"
+    }
+   ],
+   "variants": [
+    "Digital Enterprise Support Specialist- Services Sales"
+   ],
+   "key": "microsoft|digital enterprise sales services specialist support",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
    "company": "EY GDS",
    "title": "Global C and I Strategic Operations Support",
    "location": "Kochi",
@@ -13133,48 +14084,6 @@
    ],
    "key": "ey gds|c global operations specialist strategic",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
-   "company": "Microsoft",
-   "title": "Digital Enterprise Support Specialist- Services Sales",
-   "location": "Mumbai",
-   "url": "https://www.linkedin.com/jobs/view/4492449763",
-   "source": "linkedin",
-   "posted": "2026-12-10",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": 4.0,
-   "exp_max": null,
-   "exp_label": "4+ yrs",
-   "mba": "Not mentioned",
-   "salary_label": "~₹20–32 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 15,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4492449763"
-    }
-   ],
-   "variants": [
-    "Digital Enterprise Support Specialist- Services Sales"
-   ],
-   "key": "microsoft|digital enterprise sales services specialist support",
-   "first_seen": "2026-12-11",
    "last_seen": "2026-12-12",
    "is_new": false
   },
@@ -13357,88 +14266,6 @@
    "key": "google|management manager program workforce",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
-   "company": "Accenture Strategy",
-   "title": "I&P GN - I&E - Energy - Consultant - Process Excellence-PE",
-   "location": "Gurugram · Bengaluru · Navi Mumbai · Mumbai Metropolitan",
-   "url": "https://www.linkedin.com/jobs/view/4500416718",
-   "source": "linkedin",
-   "posted": "2026-12-10",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": 3.0,
-   "exp_max": 7.0,
-   "exp_label": "3-7 yrs",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 14,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500416718"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500420561"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500407962"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500422493"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4498715639"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4498725026"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4498718542"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4498702972"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4498727088"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4498723137"
-    }
-   ],
-   "variants": [
-    "I&P GN - I&E - Energy - Consultant - Process Excellence-PE",
-    "I&P GN-I&E-Banking-Consultant-Process Excellence-PE",
-    "I&P GN - I&E - Insurance - Consultant - Process Excellence-PE",
-    "I&P GN - I&E - Insurance - Manager - Process Excellence-PE",
-    "I&P GN - SC&E –  Consultant - Process Excellence-PE"
-   ],
-   "key": "accenture strategy|consultant e energy excellence gn p pe process",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -15353,6 +16180,49 @@
    "is_new": false
   },
   {
+   "company": "PepsiCo",
+   "title": "Executive Manager - AI Platform and Observability",
+   "location": "Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4476596804",
+   "source": "linkedin",
+   "posted": "2026-12-10",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 7,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4476596804"
+    }
+   ],
+   "variants": [
+    "Executive Manager - AI Platform and Observability"
+   ],
+   "key": "pepsico|ai executive manager observability platform",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
    "company": "EY GDS",
    "title": "Product Manager-Customer Contact Experience Services",
    "location": "Bengaluru · Gurugram · Trivandrum",
@@ -15396,46 +16266,46 @@
    "is_new": false
   },
   {
-   "company": "PepsiCo",
-   "title": "Executive Manager - AI Platform and Observability",
-   "location": "Hyderabad",
-   "url": "https://www.linkedin.com/jobs/view/4476596804",
-   "source": "linkedin",
+   "company": "Urban Company",
+   "title": "Sales Consultant",
+   "location": "Mumbai",
+   "url": "https://www.instahyre.com/job-575809-sales-consultant-at-urban-company-mumbai/",
+   "source": "instahyre",
    "posted": "2026-12-10",
    "exp_text": "",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
+   "group": "target",
+   "band": "unicorn",
    "exp_min": null,
    "exp_max": null,
    "exp_label": "not stated",
    "mba": "Not mentioned",
-   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_label": "~₹16–26 LPA (est.)",
    "salary_kind": "estimated",
    "region": "india",
-   "relevance": 7,
+   "relevance": 5,
    "tier": "B",
    "reasons": [
     "relevant to CV (MBA not mentioned)",
     "experience not stated"
    ],
    "sources": [
-    "linkedin"
+    "instahyre"
    ],
    "links": [
     {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4476596804"
+     "source": "instahyre",
+     "url": "https://www.instahyre.com/job-575809-sales-consultant-at-urban-company-mumbai/"
     }
    ],
    "variants": [
-    "Executive Manager - AI Platform and Observability"
+    "Sales Consultant"
    ],
-   "key": "pepsico|ai executive manager observability platform",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "key": "urban|consultant sales",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -15731,49 +16601,6 @@
    "key": "phonepe|manager partnership",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
-   "company": "Urban Company",
-   "title": "Sales Consultant",
-   "location": "Mumbai",
-   "url": "https://www.instahyre.com/job-575809-sales-consultant-at-urban-company-mumbai/",
-   "source": "instahyre",
-   "posted": "2026-12-10",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "target",
-   "band": "unicorn",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–26 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 5,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "instahyre"
-   ],
-   "links": [
-    {
-     "source": "instahyre",
-     "url": "https://www.instahyre.com/job-575809-sales-consultant-at-urban-company-mumbai/"
-    }
-   ],
-   "variants": [
-    "Sales Consultant"
-   ],
-   "key": "urban|consultant sales",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -17867,90 +18694,6 @@
    "is_new": false
   },
   {
-   "company": "EY GDS",
-   "title": "General Insurance Pricing & Ops Advisory (Financial Services) Manager/Senior Manager, BC",
-   "location": "Singapore",
-   "url": "https://www.linkedin.com/jobs/view/4455853329",
-   "source": "linkedin",
-   "posted": "2026-12-10",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "not stated",
-   "salary_kind": "unknown",
-   "region": "international",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4455853329"
-    }
-   ],
-   "variants": [
-    "General Insurance Pricing & Ops Advisory (Financial Services) Manager/Senior Manager, BC"
-   ],
-   "key": "ey gds|advisory bc general insurance manager ops pricing",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
-   "company": "EY GDS",
-   "title": "CBS-AWS-SSR-EA CoE-Associate-Executive Assistant",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4498389172",
-   "source": "linkedin",
-   "posted": "2026-12-10",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4498389172"
-    }
-   ],
-   "variants": [
-    "CBS-AWS-SSR-EA CoE-Associate-Executive Assistant"
-   ],
-   "key": "ey gds|assistant associate aws cbs coe ea executive ssr",
-   "first_seen": "2026-10-15",
-   "last_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
    "company": "PwC India",
    "title": "Deals Advisory - Tangible Valuation - Associate",
    "location": "Kolkata",
@@ -17989,90 +18732,6 @@
    ],
    "key": "pwc|advisory associate deals tangible valuation",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
-   "is_new": false
-  },
-  {
-   "company": "ReNew",
-   "title": "Deputy Manager - SCADA (Wind & Solar)",
-   "location": "Gurugram",
-   "url": "https://www.linkedin.com/jobs/view/4500695369",
-   "source": "linkedin",
-   "posted": "2026-12-10",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "large_indian",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–26 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500695369"
-    }
-   ],
-   "variants": [
-    "Deputy Manager - SCADA (Wind & Solar)"
-   ],
-   "key": "renew|deputy manager scada",
-   "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "company": "PepsiCo",
-   "title": "Manager - Ecommerce",
-   "location": "Hyderabad",
-   "url": "https://www.linkedin.com/jobs/view/4490890374",
-   "source": "linkedin",
-   "posted": "2026-12-10",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4490890374"
-    }
-   ],
-   "variants": [
-    "Manager - Ecommerce"
-   ],
-   "key": "pepsico|ecommerce manager",
-   "first_seen": "2026-09-15",
    "last_seen": "2026-12-12",
    "is_new": false
   },
@@ -18283,6 +18942,132 @@
    ],
    "key": "pepsico|management manager revenue",
    "first_seen": "2026-09-21",
+   "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "company": "Walmart",
+   "title": "(IND) SENIOR, DATA ANALYST",
+   "location": "In Ka Bangalore Home Office Ptpp1",
+   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR--DATA-ANALYST_R-2663823",
+   "source": "careers portal",
+   "posted": "2026-12-10",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "target",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "careers portal"
+   ],
+   "links": [
+    {
+     "source": "careers portal",
+     "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR--DATA-ANALYST_R-2663823"
+    }
+   ],
+   "variants": [
+    "(IND) SENIOR, DATA ANALYST"
+   ],
+   "key": "walmart|analyst data",
+   "first_seen": "2026-09-16",
+   "last_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "company": "EY GDS",
+   "title": "General Insurance Pricing & Ops Advisory (Financial Services) Manager/Senior Manager, BC",
+   "location": "Singapore",
+   "url": "https://www.linkedin.com/jobs/view/4455853329",
+   "source": "linkedin",
+   "posted": "2026-12-10",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "not stated",
+   "salary_kind": "unknown",
+   "region": "international",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4455853329"
+    }
+   ],
+   "variants": [
+    "General Insurance Pricing & Ops Advisory (Financial Services) Manager/Senior Manager, BC"
+   ],
+   "key": "ey gds|advisory bc general insurance manager ops pricing",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "company": "EY GDS",
+   "title": "CBS-AWS-SSR-EA CoE-Associate-Executive Assistant",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4498389172",
+   "source": "linkedin",
+   "posted": "2026-12-10",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4498389172"
+    }
+   ],
+   "variants": [
+    "CBS-AWS-SSR-EA CoE-Associate-Executive Assistant"
+   ],
+   "key": "ey gds|assistant associate aws cbs coe ea executive ssr",
+   "first_seen": "2026-10-15",
    "last_seen": "2026-12-12",
    "is_new": false
   },
@@ -18507,23 +19292,23 @@
    "is_new": false
   },
   {
-   "company": "Walmart",
-   "title": "(IND) SENIOR, DATA ANALYST",
-   "location": "In Ka Bangalore Home Office Ptpp1",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR--DATA-ANALYST_R-2663823",
-   "source": "careers portal",
+   "company": "ReNew",
+   "title": "Deputy Manager - SCADA (Wind & Solar)",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4500695369",
+   "source": "linkedin",
    "posted": "2026-12-10",
    "exp_text": "",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
-   "group": "target",
-   "band": "mnc_top",
+   "group": "similar",
+   "band": "large_indian",
    "exp_min": null,
    "exp_max": null,
    "exp_label": "not stated",
    "mba": "Not mentioned",
-   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_label": "~₹16–26 LPA (est.)",
    "salary_kind": "estimated",
    "region": "india",
    "relevance": 0,
@@ -18532,19 +19317,19 @@
     "experience not stated"
    ],
    "sources": [
-    "careers portal"
+    "linkedin"
    ],
    "links": [
     {
-     "source": "careers portal",
-     "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/XMLNAME--IND--SENIOR--DATA-ANALYST_R-2663823"
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500695369"
     }
    ],
    "variants": [
-    "(IND) SENIOR, DATA ANALYST"
+    "Deputy Manager - SCADA (Wind & Solar)"
    ],
-   "key": "walmart|analyst data",
-   "first_seen": "2026-09-16",
+   "key": "renew|deputy manager scada",
+   "first_seen": "2026-12-10",
    "last_seen": "2026-12-11",
    "is_new": false
   },
@@ -21446,9 +22231,9 @@
   },
   {
    "company": "Getwingapp",
-   "title": "Strategic Initiatives Lead – Office of the CEO",
+   "title": "Strategic Initiatives Lead",
    "location": "Singapore",
-   "url": "https://jobs.lever.co/getwingapp/7b114b87-a8d4-4ccd-9301-ea3b3e9d9f97",
+   "url": "https://jobs.lever.co/getwingapp/75851d7d-1147-424b-909f-cfc2d546d0b7",
    "source": "careers portal",
    "posted": "2026-12-09",
    "exp_text": "",
@@ -21461,9 +22246,9 @@
    "exp_max": 7.0,
    "exp_label": "3-7 yrs",
    "mba": "Not mentioned",
-   "salary_label": "~₹28–45 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
+   "salary_label": "not stated",
+   "salary_kind": "unknown",
+   "region": "international",
    "relevance": 20,
    "tier": "B",
    "reasons": [
@@ -21475,27 +22260,27 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://jobs.lever.co/getwingapp/7b114b87-a8d4-4ccd-9301-ea3b3e9d9f97"
+     "url": "https://jobs.lever.co/getwingapp/75851d7d-1147-424b-909f-cfc2d546d0b7"
     },
     {
      "source": "careers portal",
-     "url": "https://jobs.lever.co/getwingapp/75851d7d-1147-424b-909f-cfc2d546d0b7"
+     "url": "https://jobs.lever.co/getwingapp/7b114b87-a8d4-4ccd-9301-ea3b3e9d9f97"
     }
    ],
    "variants": [
-    "Strategic Initiatives Lead – Office of the CEO",
-    "Strategic Initiatives Lead"
+    "Strategic Initiatives Lead",
+    "Strategic Initiatives Lead – Office of the CEO"
    ],
-   "key": "getwingapp|ceo initiatives lead strategic",
+   "key": "getwingapp|initiatives lead strategic",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-13",
    "is_new": false
   },
   {
    "company": "Getwingapp",
-   "title": "Strategy & Operations Lead",
+   "title": "Strategy & Business Operations Lead",
    "location": "Singapore",
-   "url": "https://jobs.lever.co/getwingapp/53d75929-bfa4-4844-8f46-224e1d4c0ce9",
+   "url": "https://jobs.lever.co/getwingapp/e585e818-a211-4b4f-adcf-42b578150d0c",
    "source": "careers portal",
    "posted": "2026-12-09",
    "exp_text": "",
@@ -21508,9 +22293,9 @@
    "exp_max": 7.0,
    "exp_label": "3-7 yrs",
    "mba": "Not mentioned",
-   "salary_label": "~₹28–45 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
+   "salary_label": "not stated",
+   "salary_kind": "unknown",
+   "region": "international",
    "relevance": 20,
    "tier": "B",
    "reasons": [
@@ -21522,18 +22307,18 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://jobs.lever.co/getwingapp/53d75929-bfa4-4844-8f46-224e1d4c0ce9"
+     "url": "https://jobs.lever.co/getwingapp/e585e818-a211-4b4f-adcf-42b578150d0c"
     },
     {
      "source": "careers portal",
-     "url": "https://jobs.lever.co/getwingapp/e585e818-a211-4b4f-adcf-42b578150d0c"
+     "url": "https://jobs.lever.co/getwingapp/53d75929-bfa4-4844-8f46-224e1d4c0ce9"
     }
    ],
    "variants": [
-    "Strategy & Operations Lead",
-    "Strategy & Business Operations Lead"
+    "Strategy & Business Operations Lead",
+    "Strategy & Operations Lead"
    ],
-   "key": "getwingapp|lead operations strategy",
+   "key": "getwingapp|business lead operations strategy",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-13",
    "is_new": false
@@ -23200,6 +23985,92 @@
    "is_new": false
   },
   {
+   "company": "PwC India",
+   "title": "Business Analyst Data Modelling-Associate - Kolkata Y-14 - Technology Consulting",
+   "location": "Kolkata",
+   "url": "https://www.linkedin.com/jobs/view/4500242465",
+   "source": "linkedin",
+   "posted": "2026-12-09",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 8,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500242465"
+    }
+   ],
+   "variants": [
+    "Business Analyst Data Modelling-Associate - Kolkata Y-14 - Technology Consulting"
+   ],
+   "key": "pwc|analyst associate business consulting data modelling technology y",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "company": "PwC India",
+   "title": "Senior Associate - Strategy -Operations Strategy – Bangalore",
+   "location": "Bengaluru East",
+   "url": "https://www.linkedin.com/jobs/view/4490475661",
+   "source": "linkedin",
+   "posted": "2026-12-09",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 8,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4490475661"
+    }
+   ],
+   "variants": [
+    "Senior Associate - Strategy -Operations Strategy – Bangalore"
+   ],
+   "key": "pwc|associate operations strategy",
+   "first_seen": "2026-11-17",
+   "last_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
    "company": "Visa",
    "title": "Senior Manager - Card Portfolio Optimization Consulting, VCA X",
    "location": "Bengaluru · In Bengaluru",
@@ -23292,135 +24163,6 @@
    "is_new": false
   },
   {
-   "company": "PwC India",
-   "title": "Business Analyst Data Modelling-Associate - Kolkata Y-14 - Technology Consulting",
-   "location": "Kolkata",
-   "url": "https://www.linkedin.com/jobs/view/4500242465",
-   "source": "linkedin",
-   "posted": "2026-12-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 8,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500242465"
-    }
-   ],
-   "variants": [
-    "Business Analyst Data Modelling-Associate - Kolkata Y-14 - Technology Consulting"
-   ],
-   "key": "pwc|analyst associate business consulting data modelling technology y",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "company": "PwC India",
-   "title": "Senior Associate - Strategy -Operations Strategy – Bangalore",
-   "location": "Bengaluru East",
-   "url": "https://www.linkedin.com/jobs/view/4490475661",
-   "source": "linkedin",
-   "posted": "2026-12-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 8,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4490475661"
-    }
-   ],
-   "variants": [
-    "Senior Associate - Strategy -Operations Strategy – Bangalore"
-   ],
-   "key": "pwc|associate operations strategy",
-   "first_seen": "2026-11-17",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "company": "Rippling India",
-   "title": "Product Lead, PEO Growth",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4500274224",
-   "source": "linkedin",
-   "posted": "2026-12-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "startup",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹45–75 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 8,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500274224"
-    }
-   ],
-   "variants": [
-    "Product Lead, PEO Growth"
-   ],
-   "key": "rippling|growth lead peo product",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "company": "Mastercard",
    "title": "Manager, Solutions Growth & Enablement",
    "location": "Singapore",
@@ -23503,6 +24245,49 @@
    ],
    "key": "flipkart|assistant business development manager",
    "first_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "company": "Rippling India",
+   "title": "Product Lead, PEO Growth",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4500274224",
+   "source": "linkedin",
+   "posted": "2026-12-09",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "startup",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹45–75 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 8,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500274224"
+    }
+   ],
+   "variants": [
+    "Product Lead, PEO Growth"
+   ],
+   "key": "rippling|growth lead peo product",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
    "is_new": false
   },
@@ -23730,49 +24515,6 @@
    "is_new": false
   },
   {
-   "company": "EY GDS",
-   "title": "Client Technology-Ops And Support-AI Innovation And Vendor Management Lead",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4483648145",
-   "source": "linkedin",
-   "posted": "2026-12-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹38–58 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 7,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4483648145"
-    }
-   ],
-   "variants": [
-    "Client Technology-Ops And Support-AI Innovation And Vendor Management Lead"
-   ],
-   "key": "ey gds|ai client innovation lead management ops support technology vendor",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "company": "PwC India",
    "title": "US DAT- AI Governance-Manager",
    "location": "Bengaluru East",
@@ -23898,6 +24640,49 @@
    ],
    "key": "accenture strategy|ai practitioner transformation",
    "first_seen": "2026-11-21",
+   "last_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "company": "EY GDS",
+   "title": "Client Technology-Ops And Support-AI Innovation And Vendor Management Lead",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4483648145",
+   "source": "linkedin",
+   "posted": "2026-12-09",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹38–58 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 7,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4483648145"
+    }
+   ],
+   "variants": [
+    "Client Technology-Ops And Support-AI Innovation And Vendor Management Lead"
+   ],
+   "key": "ey gds|ai client innovation lead management ops support technology vendor",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-11",
    "is_new": false
   },
@@ -24374,49 +25159,6 @@
    "is_new": false
   },
   {
-   "company": "KPMG India",
-   "title": "ODD - Associate Consultant",
-   "location": "Gurugram · Mumbai",
-   "url": "https://www.instahyre.com/job-568902-odd-associate-consultant-at-kpmg-2-gurgaon-mumbai/",
-   "source": "instahyre",
-   "posted": "2026-12-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 5,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "instahyre"
-   ],
-   "links": [
-    {
-     "source": "instahyre",
-     "url": "https://www.instahyre.com/job-568902-odd-associate-consultant-at-kpmg-2-gurgaon-mumbai/"
-    }
-   ],
-   "variants": [
-    "ODD - Associate Consultant"
-   ],
-   "key": "kpmg|associate consultant odd",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "company": "Walmart",
    "title": "Staff, Product Manager",
    "location": "In Ka Bangalore Home Office Ptpp1",
@@ -24509,6 +25251,49 @@
    "key": "walmart|manager program staff technical",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "KPMG India",
+   "title": "ODD - Associate Consultant",
+   "location": "Gurugram · Mumbai",
+   "url": "https://www.instahyre.com/job-568902-odd-associate-consultant-at-kpmg-2-gurgaon-mumbai/",
+   "source": "instahyre",
+   "posted": "2026-12-09",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 5,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "instahyre"
+   ],
+   "links": [
+    {
+     "source": "instahyre",
+     "url": "https://www.instahyre.com/job-568902-odd-associate-consultant-at-kpmg-2-gurgaon-mumbai/"
+    }
+   ],
+   "variants": [
+    "ODD - Associate Consultant"
+   ],
+   "key": "kpmg|associate consultant odd",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -27559,48 +28344,6 @@
    "is_new": false
   },
   {
-   "company": "EY GDS",
-   "title": "EYP-CorpStrat-Senior Manager",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4497958159",
-   "source": "linkedin",
-   "posted": "2026-12-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹38–58 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4497958159"
-    }
-   ],
-   "variants": [
-    "EYP-CorpStrat-Senior Manager"
-   ],
-   "key": "ey gds|corpstrat eyp manager",
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "company": "PwC India",
    "title": "Associate - Deals - Private Equity Value Creation (PEVC)",
    "location": "Bengaluru East",
@@ -27738,23 +28481,23 @@
    "is_new": false
   },
   {
-   "company": "Rippling India",
-   "title": "Account Manager",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4476502581",
+   "company": "Accenture Strategy",
+   "title": "Campaign Management Manager",
+   "location": "Mumbai Metropolitan",
+   "url": "https://www.linkedin.com/jobs/view/4498290310",
    "source": "linkedin",
    "posted": "2026-12-09",
    "exp_text": "",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
-   "group": "startup",
-   "band": "mnc_top",
+   "group": "similar",
+   "band": "big4",
    "exp_min": null,
    "exp_max": null,
    "exp_label": "not stated",
    "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_label": "~₹26–42 LPA (est.)",
    "salary_kind": "estimated",
    "region": "india",
    "relevance": 0,
@@ -27768,35 +28511,39 @@
    "links": [
     {
      "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4476502581"
+     "url": "https://www.linkedin.com/jobs/view/4498290310"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4492743004"
     }
    ],
    "variants": [
-    "Account Manager"
+    "Campaign Management Manager"
    ],
-   "key": "rippling|account manager",
-   "first_seen": "2026-10-06",
+   "key": "accenture strategy|campaign management manager",
+   "first_seen": "2026-12-05",
    "last_seen": "2026-12-11",
    "is_new": false
   },
   {
-   "company": "Rippling India",
-   "title": "EOR Operations Analyst (US)",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4500253961",
-   "source": "linkedin",
+   "company": "Accenture Strategy",
+   "title": "Creative Production Associate",
+   "location": "Mumbai",
+   "url": "https://www.instahyre.com/job-570279-creative-production-associate-at-accenture-2-mumbai/",
+   "source": "instahyre",
    "posted": "2026-12-09",
    "exp_text": "",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
-   "group": "startup",
-   "band": "mnc_top",
+   "group": "similar",
+   "band": "big4",
    "exp_min": null,
    "exp_max": null,
    "exp_label": "not stated",
    "mba": "Not mentioned",
-   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_label": "~₹16–24 LPA (est.)",
    "salary_kind": "estimated",
    "region": "india",
    "relevance": 0,
@@ -27805,25 +28552,20 @@
     "experience not stated"
    ],
    "sources": [
-    "linkedin",
-    "indeed"
+    "instahyre"
    ],
    "links": [
     {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500253961"
-    },
-    {
-     "source": "indeed",
-     "url": "https://ats.rippling.com/rippling/jobs/81f01aaa-5691-44b1-a83b-00a9826ca8aa?jobSite=Indeed"
+     "source": "instahyre",
+     "url": "https://www.instahyre.com/job-570279-creative-production-associate-at-accenture-2-mumbai/"
     }
    ],
    "variants": [
-    "EOR Operations Analyst (US)"
+    "Creative Production Associate"
    ],
-   "key": "rippling|analyst eor operations",
-   "first_seen": "2026-09-22",
-   "last_seen": "2026-12-10",
+   "key": "accenture strategy|associate creative production",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "is_new": false
   },
   {
@@ -27953,94 +28695,6 @@
    "is_new": false
   },
   {
-   "company": "Accenture Strategy",
-   "title": "Campaign Management Manager",
-   "location": "Mumbai Metropolitan",
-   "url": "https://www.linkedin.com/jobs/view/4498290310",
-   "source": "linkedin",
-   "posted": "2026-12-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹26–42 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4498290310"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4492743004"
-    }
-   ],
-   "variants": [
-    "Campaign Management Manager"
-   ],
-   "key": "accenture strategy|campaign management manager",
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
-   "company": "Accenture Strategy",
-   "title": "Creative Production Associate",
-   "location": "Mumbai",
-   "url": "https://www.instahyre.com/job-570279-creative-production-associate-at-accenture-2-mumbai/",
-   "source": "instahyre",
-   "posted": "2026-12-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "instahyre"
-   ],
-   "links": [
-    {
-     "source": "instahyre",
-     "url": "https://www.instahyre.com/job-570279-creative-production-associate-at-accenture-2-mumbai/"
-    }
-   ],
-   "variants": [
-    "Creative Production Associate"
-   ],
-   "key": "accenture strategy|associate creative production",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "is_new": false
-  },
-  {
    "company": "Alvarez & Marsal",
    "title": "Manager, Change Management, DTS - Global Capability Center",
    "location": "Gurugram",
@@ -28121,6 +28775,48 @@
    ],
    "key": "alvarez and marsal|capability center chain digital global implementation manager pi supply",
    "first_seen": "2026-10-26",
+   "last_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "company": "EY GDS",
+   "title": "EYP-CorpStrat-Senior Manager",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4497958159",
+   "source": "linkedin",
+   "posted": "2026-12-09",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹38–58 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4497958159"
+    }
+   ],
+   "variants": [
+    "EYP-CorpStrat-Senior Manager"
+   ],
+   "key": "ey gds|corpstrat eyp manager",
+   "first_seen": "2026-10-17",
    "last_seen": "2026-12-11",
    "is_new": false
   },
@@ -28337,6 +29033,95 @@
    "key": "salesforce|analyst experience social",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "company": "Rippling India",
+   "title": "Account Manager",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4476502581",
+   "source": "linkedin",
+   "posted": "2026-12-09",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "startup",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4476502581"
+    }
+   ],
+   "variants": [
+    "Account Manager"
+   ],
+   "key": "rippling|account manager",
+   "first_seen": "2026-10-06",
+   "last_seen": "2026-12-11",
+   "is_new": false
+  },
+  {
+   "company": "Rippling India",
+   "title": "EOR Operations Analyst (US)",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4500253961",
+   "source": "linkedin",
+   "posted": "2026-12-09",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "startup",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin",
+    "indeed"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500253961"
+    },
+    {
+     "source": "indeed",
+     "url": "https://ats.rippling.com/rippling/jobs/81f01aaa-5691-44b1-a83b-00a9826ca8aa?jobSite=Indeed"
+    }
+   ],
+   "variants": [
+    "EOR Operations Analyst (US)"
+   ],
+   "key": "rippling|analyst eor operations",
+   "first_seen": "2026-09-22",
+   "last_seen": "2026-12-10",
    "is_new": false
   },
   {
@@ -29917,6 +30702,48 @@
    "is_new": false
   },
   {
+   "company": "Mars",
+   "title": "Key Accounts Manager - Quick Commerce; Royal Canin India; Bengaluru",
+   "location": "Bengaluru East",
+   "url": "https://www.linkedin.com/jobs/view/4489743903",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "discovered",
+   "band": "unknown",
+   "exp_min": 3.0,
+   "exp_max": null,
+   "exp_label": "3+ yrs",
+   "mba": "Yes: …ducation & Professional Qualifications  MBA or Equivalent Degree  Knowledge / Exper…",
+   "salary_label": "~₹18–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 21,
+   "tier": "A",
+   "reasons": [
+    "MBA/PG asked or preferred"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4489743903"
+    }
+   ],
+   "variants": [
+    "Key Accounts Manager - Quick Commerce; Royal Canin India; Bengaluru"
+   ],
+   "key": "mars|accounts canin commerce key manager quick royal",
+   "first_seen": "2026-10-28",
+   "last_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
    "company": "Procter & Gamble",
    "title": "Senior Manager - Analytics and Insights",
    "location": "Mumbai Metropolitan",
@@ -29956,48 +30783,6 @@
    ],
    "key": "procter and gamble|analytics insights manager",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "company": "Mars",
-   "title": "Key Accounts Manager - Quick Commerce; Royal Canin India; Bengaluru",
-   "location": "Bengaluru East",
-   "url": "https://www.linkedin.com/jobs/view/4489743903",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "discovered",
-   "band": "unknown",
-   "exp_min": 3.0,
-   "exp_max": null,
-   "exp_label": "3+ yrs",
-   "mba": "Yes: …ducation & Professional Qualifications  MBA or Equivalent Degree  Knowledge / Exper…",
-   "salary_label": "~₹18–32 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 21,
-   "tier": "A",
-   "reasons": [
-    "MBA/PG asked or preferred"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4489743903"
-    }
-   ],
-   "variants": [
-    "Key Accounts Manager - Quick Commerce; Royal Canin India; Bengaluru"
-   ],
-   "key": "mars|accounts canin commerce key manager quick royal",
-   "first_seen": "2026-10-28",
    "last_seen": "2026-12-09",
    "is_new": false
   },
@@ -34400,6 +35185,92 @@
    "is_new": false
   },
   {
+   "company": "Accenture Strategy",
+   "title": "S&C GN - TS&T – TO VRO - Consultant",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4499043583",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 5,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499043583"
+    }
+   ],
+   "variants": [
+    "S&C GN - TS&T – TO VRO - Consultant"
+   ],
+   "key": "accenture strategy|c consultant gn s t ts vro",
+   "first_seen": "2026-11-04",
+   "last_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "company": "Accenture Strategy",
+   "title": "I&P-GN-SC&E- Consultant- VCR - Advisory & Value Framework",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4499061000",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 5,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)",
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499061000"
+    }
+   ],
+   "variants": [
+    "I&P-GN-SC&E- Consultant- VCR - Advisory & Value Framework"
+   ],
+   "key": "accenture strategy|advisory consultant e framework gn p sc value vcr",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
    "company": "Visa",
    "title": "Sr. Systems Analyst(Source to Pay Transformation Manager)",
    "location": "In Bengaluru",
@@ -34487,92 +35358,6 @@
    ],
    "key": "ey gds|consultant implementation manufacturing sco staff",
    "first_seen": "2026-10-13",
-   "last_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "company": "Accenture Strategy",
-   "title": "S&C GN - TS&T – TO VRO - Consultant",
-   "location": "Gurugram",
-   "url": "https://www.linkedin.com/jobs/view/4499043583",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 5,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4499043583"
-    }
-   ],
-   "variants": [
-    "S&C GN - TS&T – TO VRO - Consultant"
-   ],
-   "key": "accenture strategy|c consultant gn s t ts vro",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "company": "Accenture Strategy",
-   "title": "I&P-GN-SC&E- Consultant- VCR - Advisory & Value Framework",
-   "location": "Gurugram",
-   "url": "https://www.linkedin.com/jobs/view/4499061000",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 5,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4499061000"
-    }
-   ],
-   "variants": [
-    "I&P-GN-SC&E- Consultant- VCR - Advisory & Value Framework"
-   ],
-   "key": "accenture strategy|advisory consultant e framework gn p sc value vcr",
-   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
    "is_new": false
   },
@@ -36425,6 +37210,46 @@
    "is_new": false
   },
   {
+   "company": "PwC India",
+   "title": "Azure Databricks+Guidewire - Senior Associate",
+   "location": "Bengaluru East",
+   "url": "https://www.linkedin.com/jobs/view/4481461999",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": 4.0,
+   "exp_max": null,
+   "exp_label": "4+ yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 1,
+   "tier": "C",
+   "reasons": [],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4481461999"
+    }
+   ],
+   "variants": [
+    "Azure Databricks+Guidewire - Senior Associate"
+   ],
+   "key": "pwc|associate azure databricks guidewire",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
    "company": "Visa",
    "title": "Senior Manager, Marketing 360",
    "location": "Singapore",
@@ -36467,46 +37292,6 @@
    "is_new": false
   },
   {
-   "company": "PwC India",
-   "title": "Azure Databricks+Guidewire - Senior Associate",
-   "location": "Bengaluru East",
-   "url": "https://www.linkedin.com/jobs/view/4481461999",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": 4.0,
-   "exp_max": null,
-   "exp_label": "4+ yrs",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 1,
-   "tier": "C",
-   "reasons": [],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4481461999"
-    }
-   ],
-   "variants": [
-    "Azure Databricks+Guidewire - Senior Associate"
-   ],
-   "key": "pwc|associate azure databricks guidewire",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
    "company": "Snabbit",
    "title": "Marketing Analyst",
    "location": "Bengaluru",
@@ -36545,6 +37330,216 @@
    ],
    "key": "snabbit|analyst marketing",
    "first_seen": "2026-11-17",
+   "last_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
+   "company": "PwC India",
+   "title": "Business Analyst+Guidewire - Senior Associate",
+   "location": "Bengaluru East",
+   "url": "https://www.linkedin.com/jobs/view/4481468754",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4481468754"
+    }
+   ],
+   "variants": [
+    "Business Analyst+Guidewire - Senior Associate"
+   ],
+   "key": "pwc|analyst associate business guidewire",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
+   "company": "Accenture Strategy",
+   "title": "I&P GN - SC&E – Manager - S&P – Fieldglass",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4499052370",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹26–42 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499052370"
+    }
+   ],
+   "variants": [
+    "I&P GN - SC&E – Manager - S&P – Fieldglass"
+   ],
+   "key": "accenture strategy|e fieldglass gn manager p s sc",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "company": "Accenture Strategy",
+   "title": "Order to Cash Operations Manager",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4499054200",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹26–42 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499054200"
+    }
+   ],
+   "variants": [
+    "Order to Cash Operations Manager"
+   ],
+   "key": "accenture strategy|cash manager operations order",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
+   "company": "PepsiCo",
+   "title": "Deputy Manager - GSE MDM",
+   "location": "Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4427841696",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4427841696"
+    }
+   ],
+   "variants": [
+    "Deputy Manager - GSE MDM"
+   ],
+   "key": "pepsico|deputy gse manager mdm",
+   "first_seen": "2026-10-02",
+   "last_seen": "2026-12-08",
+   "is_new": false
+  },
+  {
+   "company": "Microsoft",
+   "title": "Manager - Digital Account Executive",
+   "location": "Mumbai",
+   "url": "https://www.linkedin.com/jobs/view/4491573684",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4491573684"
+    }
+   ],
+   "variants": [
+    "Manager - Digital Account Executive"
+   ],
+   "key": "microsoft|account digital executive manager",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
    "is_new": false
   },
@@ -36601,6 +37596,98 @@
    ],
    "key": "visa|analyst product",
    "first_seen": "2026-09-23",
+   "last_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
+   "company": "Hindustan Unilever",
+   "title": "Assistant Manager- Distribution Planning",
+   "location": "Mumbai",
+   "url": "https://www.linkedin.com/jobs/view/4496982333",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4496982333"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4497745192"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499017442"
+    }
+   ],
+   "variants": [
+    "Assistant Manager- Distribution Planning"
+   ],
+   "key": "hindustan unilever|assistant distribution manager planning",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "company": "Alvarez & Marsal",
+   "title": "Senior Associate, Global Project Management – IT, Real Estate & Procurement, GESS - Global Capability Center",
+   "location": "Gurugram",
+   "url": "https://www.linkedin.com/jobs/view/4500030212",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4500030212"
+    }
+   ],
+   "variants": [
+    "Senior Associate, Global Project Management – IT, Real Estate & Procurement, GESS - Global Capability Center"
+   ],
+   "key": "alvarez and marsal|associate capability center estate gess global it management procurement project real",
+   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
    "is_new": false
   },
@@ -36694,392 +37781,6 @@
    ],
    "key": "ey gds|deal eyp manager technology",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "company": "PwC India",
-   "title": "Business Analyst+Guidewire - Senior Associate",
-   "location": "Bengaluru East",
-   "url": "https://www.linkedin.com/jobs/view/4481468754",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4481468754"
-    }
-   ],
-   "variants": [
-    "Business Analyst+Guidewire - Senior Associate"
-   ],
-   "key": "pwc|analyst associate business guidewire",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "company": "Microsoft",
-   "title": "Manager - Digital Account Executive",
-   "location": "Mumbai",
-   "url": "https://www.linkedin.com/jobs/view/4491573684",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹20–32 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4491573684"
-    }
-   ],
-   "variants": [
-    "Manager - Digital Account Executive"
-   ],
-   "key": "microsoft|account digital executive manager",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "company": "Rippling India",
-   "title": "Product Lead, Benefits Marketplace",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4499060779",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "startup",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹45–75 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4499060779"
-    }
-   ],
-   "variants": [
-    "Product Lead, Benefits Marketplace"
-   ],
-   "key": "rippling|benefits lead marketplace product",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "company": "Rippling India",
-   "title": "Product Operations - Senior Analyst",
-   "location": "Bengaluru",
-   "url": "https://www.linkedin.com/jobs/view/4491552008",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "startup",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹20–32 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4491552008"
-    }
-   ],
-   "variants": [
-    "Product Operations - Senior Analyst"
-   ],
-   "key": "rippling|analyst operations product",
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "company": "PepsiCo",
-   "title": "Deputy Manager - GSE MDM",
-   "location": "Hyderabad",
-   "url": "https://www.linkedin.com/jobs/view/4427841696",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4427841696"
-    }
-   ],
-   "variants": [
-    "Deputy Manager - GSE MDM"
-   ],
-   "key": "pepsico|deputy gse manager mdm",
-   "first_seen": "2026-10-02",
-   "last_seen": "2026-12-08",
-   "is_new": false
-  },
-  {
-   "company": "Accenture Strategy",
-   "title": "I&P GN - SC&E – Manager - S&P – Fieldglass",
-   "location": "Gurugram",
-   "url": "https://www.linkedin.com/jobs/view/4499052370",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹26–42 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4499052370"
-    }
-   ],
-   "variants": [
-    "I&P GN - SC&E – Manager - S&P – Fieldglass"
-   ],
-   "key": "accenture strategy|e fieldglass gn manager p s sc",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "company": "Accenture Strategy",
-   "title": "Order to Cash Operations Manager",
-   "location": "Gurugram",
-   "url": "https://www.linkedin.com/jobs/view/4499054200",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹26–42 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4499054200"
-    }
-   ],
-   "variants": [
-    "Order to Cash Operations Manager"
-   ],
-   "key": "accenture strategy|cash manager operations order",
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
-   "company": "Hindustan Unilever",
-   "title": "Assistant Manager- Distribution Planning",
-   "location": "Mumbai",
-   "url": "https://www.linkedin.com/jobs/view/4496982333",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4496982333"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4497745192"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4499017442"
-    }
-   ],
-   "variants": [
-    "Assistant Manager- Distribution Planning"
-   ],
-   "key": "hindustan unilever|assistant distribution manager planning",
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-10",
-   "is_new": false
-  },
-  {
-   "company": "Alvarez & Marsal",
-   "title": "Senior Associate, Global Project Management – IT, Real Estate & Procurement, GESS - Global Capability Center",
-   "location": "Gurugram",
-   "url": "https://www.linkedin.com/jobs/view/4500030212",
-   "source": "linkedin",
-   "posted": "2026-12-08",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹20–32 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4500030212"
-    }
-   ],
-   "variants": [
-    "Senior Associate, Global Project Management – IT, Real Estate & Procurement, GESS - Global Capability Center"
-   ],
-   "key": "alvarez and marsal|associate capability center estate gess global it management procurement project real",
-   "first_seen": "2026-12-09",
    "last_seen": "2026-12-09",
    "is_new": false
   },
@@ -37199,6 +37900,90 @@
    "key": "salesforce|manager project",
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-12",
+   "is_new": false
+  },
+  {
+   "company": "Rippling India",
+   "title": "Product Lead, Benefits Marketplace",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4499060779",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "startup",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹45–75 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4499060779"
+    }
+   ],
+   "variants": [
+    "Product Lead, Benefits Marketplace"
+   ],
+   "key": "rippling|benefits lead marketplace product",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "is_new": false
+  },
+  {
+   "company": "Rippling India",
+   "title": "Product Operations - Senior Analyst",
+   "location": "Bengaluru",
+   "url": "https://www.linkedin.com/jobs/view/4491552008",
+   "source": "linkedin",
+   "posted": "2026-12-08",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "startup",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹20–32 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4491552008"
+    }
+   ],
+   "variants": [
+    "Product Operations - Senior Analyst"
+   ],
+   "key": "rippling|analyst operations product",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "is_new": false
   },
   {
@@ -43145,48 +43930,6 @@
    "is_new": false
   },
   {
-   "company": "EY GDS",
-   "title": "Resource Manager",
-   "location": "India",
-   "url": "https://careers.ey.com/ey/job/Kochi-Resource-Manager-KL-682303/1463810833/",
-   "source": "indeed",
-   "posted": "2026-12-07",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": 5.0,
-   "exp_max": 10.0,
-   "exp_label": "5-10 yrs",
-   "mba": "Not mentioned",
-   "salary_label": "~₹26–42 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 9,
-   "tier": "C",
-   "reasons": [
-    "stretch: asks 5-10 yrs"
-   ],
-   "sources": [
-    "indeed"
-   ],
-   "links": [
-    {
-     "source": "indeed",
-     "url": "https://careers.ey.com/ey/job/Kochi-Resource-Manager-KL-682303/1463810833/"
-    }
-   ],
-   "variants": [
-    "Resource Manager"
-   ],
-   "key": "ey gds|manager resource",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "is_new": false
-  },
-  {
    "company": "PwC India",
    "title": "IN_Senior Associate_CSV_ITRA_Advisory_Bangalore",
    "location": "India",
@@ -43264,6 +44007,48 @@
    "key": "pwc|advisory associate banaglore csv itra",
    "first_seen": "2026-12-07",
    "last_seen": "2026-12-09",
+   "is_new": false
+  },
+  {
+   "company": "EY GDS",
+   "title": "Resource Manager",
+   "location": "India",
+   "url": "https://careers.ey.com/ey/job/Kochi-Resource-Manager-KL-682303/1463810833/",
+   "source": "indeed",
+   "posted": "2026-12-07",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": 5.0,
+   "exp_max": 10.0,
+   "exp_label": "5-10 yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹26–42 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 9,
+   "tier": "C",
+   "reasons": [
+    "stretch: asks 5-10 yrs"
+   ],
+   "sources": [
+    "indeed"
+   ],
+   "links": [
+    {
+     "source": "indeed",
+     "url": "https://careers.ey.com/ey/job/Kochi-Resource-Manager-KL-682303/1463810833/"
+    }
+   ],
+   "variants": [
+    "Resource Manager"
+   ],
+   "key": "ey gds|manager resource",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
    "is_new": false
   },
   {
@@ -44085,60 +44870,6 @@
    "is_new": false
   },
   {
-   "company": "EY GDS",
-   "title": "Microsoft-F and O Technical- Manager",
-   "location": "Mumbai · Kolkata · Bengaluru · Pune",
-   "url": "https://www.linkedin.com/jobs/view/4496453442",
-   "source": "linkedin",
-   "posted": "2026-12-07",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹26–42 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4496453442"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4496445630"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4496446623"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4496450520"
-    }
-   ],
-   "variants": [
-    "Microsoft-F and O Technical- Manager"
-   ],
-   "key": "ey gds|f manager microsoft o technical",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "is_new": false
-  },
-  {
    "company": "PwC India",
    "title": "IN_Manager_Change Manager_GCC_Advisory_Bangalore",
    "location": "Bengaluru",
@@ -44272,6 +45003,60 @@
    "key": "pepsico|customer executive foods sales",
    "first_seen": "2026-09-25",
    "last_seen": "2026-12-08",
+   "is_new": false
+  },
+  {
+   "company": "EY GDS",
+   "title": "Microsoft-F and O Technical- Manager",
+   "location": "Mumbai · Kolkata · Bengaluru · Pune",
+   "url": "https://www.linkedin.com/jobs/view/4496453442",
+   "source": "linkedin",
+   "posted": "2026-12-07",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹26–42 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4496453442"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4496445630"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4496446623"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4496450520"
+    }
+   ],
+   "variants": [
+    "Microsoft-F and O Technical- Manager"
+   ],
+   "key": "ey gds|f manager microsoft o technical",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "is_new": false
   },
   {
@@ -46470,6 +47255,98 @@
    "is_new": false
   },
   {
+   "company": "PwC India",
+   "title": "Agentic Diagnostics & Insights-Senior Associate-Bangalore",
+   "location": "Bengaluru East",
+   "url": "https://www.linkedin.com/jobs/view/4454108506",
+   "source": "linkedin",
+   "posted": "2026-12-06",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "big4",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹16–24 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4454108506"
+    }
+   ],
+   "variants": [
+    "Agentic Diagnostics & Insights-Senior Associate-Bangalore"
+   ],
+   "key": "pwc|agentic associate diagnostics insights",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
+   "is_new": false
+  },
+  {
+   "company": "PepsiCo",
+   "title": "Assistant Manager - People Solutions",
+   "location": "Hyderabad",
+   "url": "https://www.linkedin.com/jobs/view/4495798683",
+   "source": "linkedin",
+   "posted": "2026-12-06",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "similar",
+   "band": "mnc_top",
+   "exp_min": null,
+   "exp_max": null,
+   "exp_label": "not stated",
+   "mba": "Not mentioned",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 0,
+   "tier": "C",
+   "reasons": [
+    "experience not stated"
+   ],
+   "sources": [
+    "linkedin"
+   ],
+   "links": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4495798683"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4496113136"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4480676736"
+    }
+   ],
+   "variants": [
+    "Assistant Manager - People Solutions"
+   ],
+   "key": "pepsico|assistant manager people solutions",
+   "first_seen": "2026-11-14",
+   "last_seen": "2026-12-08",
+   "is_new": false
+  },
+  {
    "company": "EY GDS",
    "title": "GMS-Manager-Splunk TechOps",
    "location": "Pune · Gurugram · Noida · Hyderabad · Bengaluru · Kolkata",
@@ -46532,48 +47409,6 @@
    "is_new": false
   },
   {
-   "company": "PwC India",
-   "title": "Agentic Diagnostics & Insights-Senior Associate-Bangalore",
-   "location": "Bengaluru East",
-   "url": "https://www.linkedin.com/jobs/view/4454108506",
-   "source": "linkedin",
-   "posted": "2026-12-06",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "big4",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹16–24 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4454108506"
-    }
-   ],
-   "variants": [
-    "Agentic Diagnostics & Insights-Senior Associate-Bangalore"
-   ],
-   "key": "pwc|agentic associate diagnostics insights",
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-07",
-   "is_new": false
-  },
-  {
    "company": "ReNew",
    "title": "Assistant Manager - Stores Mgmt",
    "location": "India",
@@ -46613,56 +47448,6 @@
    "key": "renew|assistant manager mgmt stores",
    "first_seen": "2026-12-06",
    "last_seen": "2026-12-07",
-   "is_new": false
-  },
-  {
-   "company": "PepsiCo",
-   "title": "Assistant Manager - People Solutions",
-   "location": "Hyderabad",
-   "url": "https://www.linkedin.com/jobs/view/4495798683",
-   "source": "linkedin",
-   "posted": "2026-12-06",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "similar",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹30–50 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 0,
-   "tier": "C",
-   "reasons": [
-    "experience not stated"
-   ],
-   "sources": [
-    "linkedin"
-   ],
-   "links": [
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4495798683"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4496113136"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4480676736"
-    }
-   ],
-   "variants": [
-    "Assistant Manager - People Solutions"
-   ],
-   "key": "pepsico|assistant manager people solutions",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-12-08",
    "is_new": false
   },
   {
@@ -47366,9 +48151,9 @@
   },
   {
    "company": "Capco",
-   "title": "Lead Data Analytics Consultant",
+   "title": "Senior Data Analytics Consultant ",
    "location": "Uk London",
-   "url": "https://job-boards.greenhouse.io/capco/jobs/7573808",
+   "url": "https://job-boards.greenhouse.io/capco/jobs/7573811",
    "source": "careers portal",
    "posted": "2026-12-04",
    "exp_text": "",
@@ -47396,18 +48181,18 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://job-boards.greenhouse.io/capco/jobs/7573808"
+     "url": "https://job-boards.greenhouse.io/capco/jobs/7573811"
     },
     {
      "source": "careers portal",
-     "url": "https://job-boards.greenhouse.io/capco/jobs/7573811"
+     "url": "https://job-boards.greenhouse.io/capco/jobs/7573808"
     }
    ],
    "variants": [
-    "Lead Data Analytics Consultant",
-    "Senior Data Analytics Consultant"
+    "Senior Data Analytics Consultant",
+    "Lead Data Analytics Consultant"
    ],
-   "key": "capco|analytics consultant data lead",
+   "key": "capco|analytics consultant data",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-13",
    "is_new": false
@@ -48369,20 +49154,20 @@
   },
   {
    "company": "Dr. B. Lal Clinical Laboratory Pvt. Ltd.",
-   "title": "Business Development Manager/Area Business Manager - Kota",
-   "location": "Kota · Jaipur · Agra · Bhilwara",
-   "url": "https://drblal.keka.com/careers/jobdetails/144173",
+   "title": "Business Development Manager/Area Business Manager - Jaipur",
+   "location": "Jaipur · Kota · Agra · Bhilwara",
+   "url": "https://drblal.keka.com/careers/jobdetails/149082",
    "source": "careers portal",
    "posted": "2026-12-03",
-   "exp_text": "1-4 experience",
+   "exp_text": "2 Years experience",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "group": "watchlist",
    "band": "unknown",
-   "exp_min": 1.0,
-   "exp_max": 4.0,
-   "exp_label": "1-4 yrs",
+   "exp_min": 2.0,
+   "exp_max": null,
+   "exp_label": "2+ yrs",
    "mba": "Yes: …Administration, or a related field; an MBA in Marketing or Healthcare Management w…",
    "salary_label": "~₹18–32 LPA (est.)",
    "salary_kind": "estimated",
@@ -48400,11 +49185,11 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://drblal.keka.com/careers/jobdetails/144173"
+     "url": "https://drblal.keka.com/careers/jobdetails/149082"
     },
     {
      "source": "careers portal",
-     "url": "https://drblal.keka.com/careers/jobdetails/149082"
+     "url": "https://drblal.keka.com/careers/jobdetails/144173"
     },
     {
      "source": "careers portal",
@@ -48432,13 +49217,13 @@
     }
    ],
    "variants": [
-    "Business Development Manager/Area Business Manager - Kota",
     "Business Development Manager/Area Business Manager - Jaipur",
+    "Business Development Manager/Area Business Manager - Kota",
     "Business Development Manager/Area Business Manager - Agra",
     "Business Development Manager/Area Business Manager - Bhilwara",
     "Business Development Manager"
    ],
-   "key": "dr b lal clinical laboratory|area business development kota manager",
+   "key": "dr b lal clinical laboratory|area business development manager",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-13",
    "is_new": false
@@ -49929,9 +50714,9 @@
   },
   {
    "company": "Paytm Payments Services",
-   "title": "Key Account Manager - Team Lead - EDC Retail - Hyderabad",
-   "location": "Hyderabad · Tirunelveli · Delhi",
-   "url": "https://jobs.lever.co/paytmpayments/f291792a-c366-4b2c-8c6a-c426b2d12bd0",
+   "title": "Key Account Manager - Team Lead - EDC Premium -New Delhi",
+   "location": "Delhi · Tirunelveli · Hyderabad",
+   "url": "https://jobs.lever.co/paytmpayments/87536af1-02be-48d3-87e5-9be0446aa9ef",
    "source": "careers portal",
    "posted": "2026-12-03",
    "exp_text": "",
@@ -49959,7 +50744,7 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/f291792a-c366-4b2c-8c6a-c426b2d12bd0"
+     "url": "https://jobs.lever.co/paytmpayments/87536af1-02be-48d3-87e5-9be0446aa9ef"
     },
     {
      "source": "careers portal",
@@ -49967,16 +50752,16 @@
     },
     {
      "source": "careers portal",
-     "url": "https://jobs.lever.co/paytmpayments/87536af1-02be-48d3-87e5-9be0446aa9ef"
+     "url": "https://jobs.lever.co/paytmpayments/f291792a-c366-4b2c-8c6a-c426b2d12bd0"
     }
    ],
    "variants": [
-    "Key Account Manager - Team Lead - EDC Retail - Hyderabad",
-    "Key Account Manager - Team Lead - EDC Retail - Tirunelveli",
     "Key Account Manager - Team Lead - EDC Premium -New Delhi",
+    "Key Account Manager - Team Lead - EDC Retail - Tirunelveli",
+    "Key Account Manager - Team Lead - EDC Retail - Hyderabad",
     "Key Account Manager - Team Lead - EDC Premium - Delhi"
    ],
-   "key": "paytm payments|account edc key lead manager retail team",
+   "key": "paytm payments|account edc key lead manager premium team",
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-13",
    "is_new": false
@@ -60605,26 +61390,68 @@
    "is_new": false
   },
   {
-   "company": "Deloitte USI",
-   "title": "Services Associate – CS&G – Office of MDM - PEI COE",
-   "location": "Hyderabad",
-   "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-CS-G-Office-of-MDM-L25-PEI-COE-Analyst-Hyderabad/373482",
+   "company": "Urban Company",
+   "title": "Category Manager - Copy",
+   "location": "Bengaluru",
+   "url": "https://urbancompany.turbohire.co/job/publicjobs/6d411ece-6cd6-43b2-82d0-5bd2ad3ed7c9?utm_source=CareerPage",
    "source": "careers portal",
-   "posted": "2026-10-29",
+   "posted": "2026-10-27",
    "exp_text": "",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "group": "target",
-   "band": "big4",
-   "exp_min": 1.0,
-   "exp_max": 3.0,
-   "exp_label": "1-3 yrs",
-   "mba": "Yes: …s in writing and verbally.  Preferred:  Postgraduate/MBA Finance or related field  1-3 year…",
-   "salary_label": "~₹16–24 LPA (est.)",
+   "band": "unicorn",
+   "exp_min": 2.0,
+   "exp_max": null,
+   "exp_label": "2+ yrs",
+   "mba": "Not mentioned",
+   "salary_label": "~₹25–40 LPA (est.)",
    "salary_kind": "estimated",
    "region": "india",
-   "relevance": 8,
+   "relevance": 20,
+   "tier": "B",
+   "reasons": [
+    "relevant to CV (MBA not mentioned)"
+   ],
+   "sources": [
+    "careers portal"
+   ],
+   "links": [
+    {
+     "source": "careers portal",
+     "url": "https://urbancompany.turbohire.co/job/publicjobs/6d411ece-6cd6-43b2-82d0-5bd2ad3ed7c9?utm_source=CareerPage"
+    }
+   ],
+   "variants": [
+    "Category Manager - Copy"
+   ],
+   "key": "urban|category copy manager",
+   "first_seen": "2026-10-27",
+   "last_seen": "2026-12-13",
+   "is_new": false
+  },
+  {
+   "company": "Google",
+   "title": "Industry Manager, Video, Automotive, Large Customer Sales",
+   "location": "Gurugram",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/96107531096466118-strategy-and-operations-senior-associate-gso-ads-central",
+   "source": "careers portal",
+   "posted": "2026-10-13",
+   "exp_text": "",
+   "salary_min": null,
+   "salary_max": null,
+   "currency": null,
+   "group": "target",
+   "band": "mnc_top",
+   "exp_min": 4.0,
+   "exp_max": null,
+   "exp_label": "4+ yrs",
+   "mba": "Yes: …management.  Preferred qualifications:  MBA or graduate degree, or equivalent pract…",
+   "salary_label": "~₹30–50 LPA (est.)",
+   "salary_kind": "estimated",
+   "region": "india",
+   "relevance": 28,
    "tier": "A",
    "reasons": [
     "MBA/PG asked or preferred"
@@ -60635,41 +61462,41 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-CS-G-Office-of-MDM-L25-PEI-COE-Analyst-Hyderabad/373482"
+     "url": "https://www.google.com/about/careers/applications/jobs/results/96107531096466118-strategy-and-operations-senior-associate-gso-ads-central"
     }
    ],
    "variants": [
-    "Services Associate – CS&G – Office of MDM - PEI COE"
+    "Industry Manager, Video, Automotive, Large Customer Sales"
    ],
-   "key": "deloitte usi|associate coe cs g mdm pei services",
-   "first_seen": "2026-10-29",
+   "key": "google|automotive customer industry large manager sales video",
+   "first_seen": "2026-10-13",
    "last_seen": "2026-12-13",
    "is_new": false
   },
   {
    "company": "Google",
-   "title": "Technical Program Manager, AI Products, ISM Product Operations",
-   "location": "Bengaluru",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/113095953186988742-data-engineer",
+   "title": "Field Sales Representative, Edtechs and Education, Google Cloud",
+   "location": "Gurugram",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/126086437182284486-program-manager-enablement-and-governance",
    "source": "careers portal",
-   "posted": "2026-10-09",
+   "posted": "2026-10-01",
    "exp_text": "",
    "salary_min": null,
    "salary_max": null,
    "currency": null,
    "group": "target",
    "band": "mnc_top",
-   "exp_min": 3.0,
+   "exp_min": 5.0,
    "exp_max": null,
-   "exp_label": "3+ yrs",
+   "exp_label": "5+ yrs",
    "mba": "Not mentioned",
    "salary_label": "~₹30–50 LPA (est.)",
    "salary_kind": "estimated",
    "region": "india",
-   "relevance": 18,
-   "tier": "B",
+   "relevance": 7,
+   "tier": "C",
    "reasons": [
-    "relevant to CV (MBA not mentioned)"
+    "stretch: asks 5+ yrs"
    ],
    "sources": [
     "careers portal"
@@ -60677,99 +61504,14 @@
    "links": [
     {
      "source": "careers portal",
-     "url": "https://www.google.com/about/careers/applications/jobs/results/113095953186988742-data-engineer"
+     "url": "https://www.google.com/about/careers/applications/jobs/results/126086437182284486-program-manager-enablement-and-governance"
     }
    ],
    "variants": [
-    "Technical Program Manager, AI Products, ISM Product Operations"
+    "Field Sales Representative, Edtechs and Education, Google Cloud"
    ],
-   "key": "google|ai ism manager operations product products program technical",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
-   "company": "Google",
-   "title": "Silicon SoC Integration Design Lead, Google Cloud",
-   "location": "Gurugram",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/86394433565532870-business-development-manager-new-business-sales-english",
-   "source": "careers portal",
-   "posted": "2026-10-09",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "target",
-   "band": "mnc_top",
-   "exp_min": null,
-   "exp_max": null,
-   "exp_label": "not stated",
-   "mba": "Not mentioned",
-   "salary_label": "~₹45–75 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 13,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)",
-    "experience not stated"
-   ],
-   "sources": [
-    "careers portal"
-   ],
-   "links": [
-    {
-     "source": "careers portal",
-     "url": "https://www.google.com/about/careers/applications/jobs/results/86394433565532870-business-development-manager-new-business-sales-english"
-    }
-   ],
-   "variants": [
-    "Silicon SoC Integration Design Lead, Google Cloud"
-   ],
-   "key": "google|cloud design integration lead silicon soc",
-   "first_seen": "2026-10-09",
-   "last_seen": "2026-12-13",
-   "is_new": false
-  },
-  {
-   "company": "Google",
-   "title": "Marketing Science Lead",
-   "location": "Bengaluru",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/72984291536970438-technical-program-manager",
-   "source": "careers portal",
-   "posted": "2026-09-21",
-   "exp_text": "",
-   "salary_min": null,
-   "salary_max": null,
-   "currency": null,
-   "group": "target",
-   "band": "mnc_top",
-   "exp_min": 1.0,
-   "exp_max": null,
-   "exp_label": "1+ yrs",
-   "mba": "Not mentioned",
-   "salary_label": "~₹45–75 LPA (est.)",
-   "salary_kind": "estimated",
-   "region": "india",
-   "relevance": 16,
-   "tier": "B",
-   "reasons": [
-    "relevant to CV (MBA not mentioned)"
-   ],
-   "sources": [
-    "careers portal"
-   ],
-   "links": [
-    {
-     "source": "careers portal",
-     "url": "https://www.google.com/about/careers/applications/jobs/results/72984291536970438-technical-program-manager"
-    }
-   ],
-   "variants": [
-    "Marketing Science Lead"
-   ],
-   "key": "google|lead marketing science",
-   "first_seen": "2026-09-21",
+   "key": "google|cloud edtechs education field representative sales",
+   "first_seen": "2026-10-01",
    "last_seen": "2026-12-13",
    "is_new": false
   }

@@ -1,29 +1,37 @@
-# Job Hunt – 2026-12-13 01:15 UTC
+# Job Hunt – 2026-12-13 06:06 UTC
 
-**4 new roles today** · 1316 active on the dashboard
+**7 new roles today** · 1333 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 10442 | 1365 | 33 |
+| careers portal | 10477 | 1371 | 32 |
 | hirist | 29 | 4 | 0 |
-| iimjobs | 727 | 34 | 0 |
-| indeed | 978 | 407 | 3 |
-| linkedin | 675 | 332 | 13 |
+| iimjobs | 760 | 39 | 1 |
+| indeed | 965 | 401 | 3 |
+| linkedin | 473 | 226 | 19 |
 
-Auto-watchlist: 400 companies (38 with a readable portal) · added: Mosaic Wellness, RekNomics
+Auto-watchlist: 400 companies (37 with a readable portal) · added: Sure, United Breweries Ltd., Bunge, KeyValue, DESRI
 
-ATS search (ddgs): 13/440 queries run (17 failed), 41 portals seen, 0 new companies
+ATS search (ddgs): 19/440 queries run (11 failed), 48 portals seen, 0 new companies
 
-## Tier A (1)
+## Tier A (2)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Mosaic Wellness | National Key Accounts Manager for Modern Trade | India | 3+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://mosaicwellness.keka.com/careers/jobdetails/100172?source=indeed%20job%20posts) |
+| Ketto | Program Manager - Clinical & Coaching Operations | Mumbai | 3-10 yrs | Yes | ₹15–25 LPA | [open](https://ketto.keka.com/careers/jobdetails/149930) |
+| United Breweries Ltd. | Senior Manager – Revenue & Margin Growth (RMG) | Bengaluru | 4-5 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499138446) |
+
+## Tier B (2)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Knya | Founder’s Office | Mumbai | 2-4 yrs | – | ~₹18–30 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499538199) |
+| Accenture Strategy | I&P GN - SONG - Commerce - Commerce Execution - Consultant | Gurugram | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500112913) |
 
 ## Tier C (3)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| PwC India | IN_Associate_Project Managemnt_IGT Social_Advisory_Bhopal | Bhopal | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501742589) |
-| Amazon | Business Analyst Support, IES Titan | Bengaluru | 1+ yrs | – | ~₹20–32 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10626666/business-analyst-support-ies-titan) |
-| Microsoft | Lease Cost Manager | Hyderabad | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501726418) |
+| Wipro | AI QE LEAD L1 | India | 5-8 yrs | – | ~₹28–45 LPA (est.) | [open](https://careers.wipro.com/job/AI-QE-LEAD-L1/225223-en_US) |
+| Time Technoplast Ltd | Business Development Manager | Mumbai | 5+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4499528665) |
+| HyrEzy Talent Solutions | Performance & Growth Marketing Manager | Bengaluru | 5-8 yrs | – | ₹22–30 LPA | [open](https://www.iimjobs.com/j/performance-growth-marketing-manager-payments-1752188) |

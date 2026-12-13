@@ -1434,6 +1434,12 @@
    "jobs": 30,
    "errors": []
   },
+  "portal:keka:Mosaic Wellness": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 35,
+   "errors": []
+  },
   "portal:keka:Mosaicwellness": {
    "ok": 1,
    "failed": 0,
@@ -1907,19 +1913,19 @@
   "linkedin": {
    "ok": 123,
    "failed": 0,
-   "jobs": 155,
+   "jobs": 128,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 520,
+   "jobs": 345,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 978,
+   "jobs": 965,
    "errors": []
   },
   "discovery:google": {
@@ -1931,7 +1937,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 727,
+   "jobs": 760,
    "errors": []
   },
   "hirist": {
@@ -1960,38 +1966,40 @@
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 13,
-  "queries_failed": 17,
-  "results": 107,
-  "ats_links": 57,
-  "tenants_found": 41,
-  "skipped_known": 21,
-  "skipped_recent": 14,
+  "queries_run": 19,
+  "queries_failed": 11,
+  "results": 152,
+  "ats_links": 85,
+  "tenants_found": 48,
+  "skipped_known": 16,
+  "skipped_recent": 25,
   "added": [],
   "errors": [
-   "site:apply.workable.com (\"Founder's Office\" OR \"Chief of Sta\u2026: DDGSException: No results found.",
-   "site:jobs.smartrecruiters.com (\"Founder's Office\" OR \"Chief \u2026: DDGSException: No results found.",
-   "site:recruitee.com (\"Founder's Office\" OR \"Chief of Staff\") \u2026: DDGSException: No results found."
+   "site:keka.com/careers (\"Strategy Manager\" OR \"Strategy Assoc\u2026: DDGSException: No results found.",
+   "site:jobs.lever.co (\"Strategy Manager\" OR \"Strategy Associat\u2026: DDGSException: No results found.",
+   "site:boards.greenhouse.io (\"Strategy Manager\" OR \"Strategy A\u2026: DDGSException: No results found."
   ],
   "stopped_early": false,
   "vetting": {
-   "checked": 6,
+   "checked": 7,
    "kept": 0,
    "unreadable": 1,
    "no_matching_role": [
-    "Hop",
-    "CSC Generation",
-    "Woven by Toyota",
-    "New Relic",
-    "Glomo"
+    "Foundation",
+    "Norm",
+    "Strix",
+    "Zifo",
+    "Precision Medicine Group",
+    "Novo Nordisk Foundation"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 6,
-  "linkedin": 4
+  "careers portal": 13,
+  "linkedin": 48,
+  "iimjobs": 1
  },
- "linkedin_detail_blocked": true,
+ "linkedin_detail_blocked": false,
  "workday": {
   "got_429": 13,
   "stopped_early": true
@@ -1999,23 +2007,24 @@
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 10442,
-   "after_filters": 1365,
-   "kept_new": 33
+   "raw": 10477,
+   "after_filters": 1371,
+   "kept_new": 32
   },
   "linkedin": {
-   "raw": 675,
-   "after_filters": 332,
-   "kept_new": 13
+   "raw": 473,
+   "after_filters": 226,
+   "kept_new": 19
   },
   "indeed": {
-   "raw": 978,
-   "after_filters": 407,
+   "raw": 965,
+   "after_filters": 401,
    "kept_new": 3
   },
   "iimjobs": {
-   "raw": 727,
-   "after_filters": 34
+   "raw": 760,
+   "after_filters": 39,
+   "kept_new": 1
   },
   "hirist": {
    "raw": 29,
@@ -2025,18 +2034,21 @@
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Mosaic Wellness",
-   "RekNomics"
+   "Sure",
+   "United Breweries Ltd.",
+   "Bunge",
+   "KeyValue",
+   "DESRI"
   ],
-  "with_portal": 38
+  "with_portal": 37
  },
  "counts": {
-  "raw": 12851,
-  "after_filters": 2142,
-  "judged": 213,
-  "kept": 49,
+  "raw": 12704,
+  "after_filters": 2041,
+  "judged": 286,
+  "kept": 55,
   "duplicates_folded": 34,
-  "on_dashboard": 1316,
+  "on_dashboard": 1333,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
