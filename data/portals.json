@@ -853,6 +853,21 @@
   "type": null,
   "checked": "2026-12-01"
  },
+ "Bayer": {
+  "type": "workday",
+  "tenant": "bayer",
+  "wd": "wd103",
+  "site": "Bayer_External_Career_Site",
+  "search": [
+   "India",
+   "Bengaluru",
+   "Gurugram",
+   "Mumbai",
+   "Hyderabad"
+  ],
+  "harvested": true,
+  "checked": "2026-12-14"
+ },
  "Bazana!": {
   "type": null,
   "checked": "2026-11-18"
@@ -1583,6 +1598,10 @@
  "Coral Educational Services": {
   "type": null,
   "checked": "2026-11-02"
+ },
+ "Core Institute of Technology": {
+  "type": null,
+  "checked": "2026-12-14"
  },
  "Corenza": {
   "type": null,
@@ -2700,6 +2719,12 @@
  "GALAXY OFFICE AUTOMATION": {
   "type": null,
   "checked": "2026-11-19"
+ },
+ "GAMEBERRY LABS PRIVATE LIMITED": {
+  "type": "keka",
+  "tenant": "gameberry",
+  "harvested": true,
+  "checked": "2026-12-14"
  },
  "GARIMA ECC PVT LTD": {
   "type": null,
@@ -5027,6 +5052,10 @@
  "NationBuilding Foundation of India": {
   "type": null,
   "checked": "2026-11-02"
+ },
+ "National Payments Corporation of India": {
+  "type": null,
+  "checked": "2026-12-14"
  },
  "Native": {
   "type": null,
