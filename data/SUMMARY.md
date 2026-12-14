@@ -1,29 +1,39 @@
-# Job Hunt – 2026-12-14 00:50 UTC
+# Job Hunt – 2026-12-14 05:19 UTC
 
-**4 new roles today** · 1324 active on the dashboard
+**9 new roles today** · 1317 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 10574 | 1361 | 34 |
-| hirist | 13 | 2 | 0 |
-| iimjobs | 415 | 21 | 0 |
-| indeed | 814 | 284 | 2 |
-| linkedin | 412 | 197 | 8 |
+| careers portal | 9905 | 1297 | 36 |
+| hirist | 15 | 3 | 0 |
+| iimjobs | 432 | 25 | 2 |
+| indeed | 808 | 295 | 2 |
+| linkedin | 562 | 220 | 7 |
 
-Auto-watchlist: 388 companies (36 with a readable portal)
+Auto-watchlist: 391 companies (36 with a readable portal) · added: National Payments Corporation of India, Core Institute of Technology
 
-ATS search (ddgs): 3/440 queries run (6 failed), 0 portals seen, 0 new companies · STOPPED EARLY (search engine limiting us)
+ATS search (ddgs): 19/440 queries run (11 failed), 50 portals seen, 1 new companies · Intangles (keka:intangles)
 
-## Tier B (2)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| PwC India | IN_Specialist 3_GTM Strategy_Customer Consulting_Advisory_Bangalore | India | not stated | – | ~₹16–24 LPA (est.) | [open](https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Bengaluru-Millenia/IN-Specialist-3-GTM-Strategy-Customer-Consulting-Advisory-Bangalore_DB_013065) |
-| Column | Growth (Russian speaking) | Dubai · United Arab Emirates | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4485119396) |
-
-## Tier C (2)
+## Tier A (1)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| EY GDS | ACR - Stat Reporting - Manager | Gurugram | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4483473666) |
-| KPMG India | Manager – ERS (GRC - Financial Services) | Dubai · United Arab Emirates | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4442619247) |
+| Core Institute of Technology | Partnership Development Manager | India | 0-3 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://in.indeed.com/viewjob?jk=389779db97a99f32) |
+
+## Tier B (5)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Accenture Strategy | Business Transformation Specialist | Mumbai Metropolitan | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501901983) |
+| Urban Company | Senior Manager - Operations & Strategy | Bengaluru · Guwahati · Mumbai · Hyderabad | 2-5 yrs | – | ~₹36–55 LPA (est.) | [open](https://www.iimjobs.com/j/urban-company-senior-manager-operations-strategy-1752239) |
+| National Payments Corporation of India | NFS Product Manager | Mumbai | 3-8 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/npci-nfs-product-manager-1752249) |
+| Otavo.ai | Growth Manager | Delhi | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4500676057) |
+| Intangles | Technical Program Manager | Pune | not stated | – | ₹30–35 LPA | [open](https://intangles.keka.com/careers/jobdetails/170286) |
+
+## Tier C (3)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Medtronic | Corporate Development/Business Development Program Manager | Mumbai | 5+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501912564) |
+| Medanta | Strategic & Operations Program Manager – Pharmacy & Labs | Gurugram | 5-10 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501921039) |
+| Accenture Strategy | Specialist / Team Lead - Performance Marketing | Hyderabad | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501914524) |
