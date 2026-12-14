@@ -1,20 +1,4 @@
 {
- "8views": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager",
-   "Senior Brand Manager (GMR)"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "keka",
-   "tenant": "8views",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "ADK PIPES PRIVATE LIMITED": {
   "first_seen": "2026-12-13",
   "hits": 1,
@@ -109,21 +93,6 @@
    "Associate / Product Manager"
   ],
   "last_hit": "2026-12-03"
- },
- "Accops": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Business Operations & Analytics"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "keka",
-   "tenant": "accops",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "AccorHotel": {
   "first_seen": "2026-12-05",
@@ -247,12 +216,12 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 191,
+  "hits": 194,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
   ],
-  "last_hit": "2026-12-13"
+  "last_hit": "2026-12-14"
  },
  "Aistra": {
   "first_seen": "2026-12-08",
@@ -735,32 +704,17 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 44,
+  "hits": 45,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
    "AI Business Analyst",
    "AI Programme Manager - Wealth & Asset Management "
   ],
-  "last_hit": "2026-12-13",
+  "last_hit": "2026-12-14",
   "ats": {
    "type": "greenhouse",
    "tenant": "capco",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
- "Capula Investment Management Ltd": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Quantitative Strategist (PhD)"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "workable",
-   "tenant": "capula-investment-management-ltd",
    "harvested": true
   },
   "via": "ats-dork"
@@ -884,13 +838,13 @@
  },
  "Column": {
   "first_seen": "2026-12-10",
-  "hits": 0,
+  "hits": 1,
   "band": "unknown",
   "titles": [
    "Growth (Russian speaking)",
    "Growth (French speaking)"
   ],
-  "last_hit": "2026-12-10",
+  "last_hit": "2026-12-14",
   "ats": {
    "type": "ashby",
    "tenant": "column",
@@ -952,23 +906,6 @@
   ],
   "last_hit": "2026-12-05"
  },
- "Cynlr": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Founder's Office - GTM",
-   "Operations Generalist",
-   "Founder Staff - Branding"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "ashby",
-   "tenant": "cynlr",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "DESRI": {
   "first_seen": "2026-12-13",
   "hits": 1,
@@ -998,14 +935,14 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 95,
+  "hits": 97,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
    "Business Development Manager - Abu Dhabi",
    "Business Development Manager - Dubai"
   ],
-  "last_hit": "2026-12-13",
+  "last_hit": "2026-12-14",
   "ats": {
    "type": "greenhouse",
    "tenant": "deliveroo",
@@ -1078,12 +1015,12 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 199,
+  "hits": 200,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
   ],
-  "last_hit": "2026-12-13"
+  "last_hit": "2026-12-14"
  },
  "Drishti IAS": {
   "first_seen": "2026-12-04",
@@ -1094,23 +1031,6 @@
    "Manager - Institutional Partnerships & Strategic Collaborations"
   ],
   "last_hit": "2026-12-08"
- },
- "Drivetrain": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Associate - Growth Marketing",
-   "Business Analyst - Customer Platform",
-   "Program Manager - Founders Office"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "lever",
-   "tenant": "drivetrain",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "EBANX": {
   "first_seen": "2026-12-03",
@@ -1494,14 +1414,14 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 33,
+  "hits": 35,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
    "Business Operations Lead – Customer Lifecycle",
    "Business Operations Lead – Customer Lifecycle"
   ],
-  "last_hit": "2026-12-13",
+  "last_hit": "2026-12-14",
   "ats": {
    "type": "lever",
    "tenant": "getwingapp",
@@ -1708,29 +1628,14 @@
   },
   "via": "ats-dork"
  },
- "ION Group": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Senior Business Analyst (contractor), London"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "lever",
-   "tenant": "ion",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "IQVIA": {
   "first_seen": "2026-11-25",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Consultant - FIC"
   ],
-  "last_hit": "2026-12-03"
+  "last_hit": "2026-12-14"
  },
  "Identixweb": {
   "first_seen": "2026-12-05",
@@ -1991,14 +1896,14 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 37,
+  "hits": 38,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
    "Hospitality Lead, Founder's Office",
    "Policy Program Manager"
   ],
-  "last_hit": "2026-12-13",
+  "last_hit": "2026-12-14",
   "ats": {
    "type": "greenhouse",
    "tenant": "karya",
@@ -2148,21 +2053,6 @@
   "ats": {
    "type": "keka",
    "tenant": "lendenclub",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
- "Leucine": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Founder's Office - Generalist"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "workable",
-   "tenant": "leucine",
    "harvested": true
   },
   "via": "ats-dork"
@@ -2804,14 +2694,14 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 331,
+  "hits": 344,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
    "Business Operations Associate- KYC_Noida",
    "Cluster Manager -  Manager - QR - Chandigarh"
   ],
-  "last_hit": "2026-12-13",
+  "last_hit": "2026-12-14",
   "ats": {
    "type": "lever",
    "tenant": "paytmpayments",
@@ -2948,13 +2838,13 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 31,
+  "hits": 32,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
    "Business Development Manager"
   ],
-  "last_hit": "2026-12-13",
+  "last_hit": "2026-12-14",
   "ats": {
    "type": "ashby",
    "tenant": "qlub",
@@ -3190,21 +3080,6 @@
   ],
   "last_hit": "2026-12-09"
  },
- "Richpanel 1": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Growth Marketer"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "workable",
-   "tenant": "richpanel-1",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Rocket Learning": {
   "first_seen": "2026-12-11",
   "hits": 1,
@@ -3242,12 +3117,12 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 41,
+  "hits": 42,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
   ],
-  "last_hit": "2026-12-13",
+  "last_hit": "2026-12-14",
   "ats": {
    "type": "smartrecruiters",
    "tenant": "SAPITBusinessSysteme",
@@ -3662,23 +3537,6 @@
   ],
   "last_hit": "2026-12-10"
  },
- "TVS NEXT": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Senior Business Analyst",
-   "Business Analyst",
-   "Business Analyst (ERP)"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "keka",
-   "tenant": "tvsnext",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Teachmint": {
   "first_seen": "2026-12-04",
   "hits": 3,
@@ -3845,21 +3703,6 @@
   ],
   "last_hit": "2026-12-04"
  },
- "Truecaller": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Ads Strategy Manager – Pricing & Revenue"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "greenhouse",
-   "tenant": "truecaller",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "TurnerTownsend": {
   "first_seen": "2026-12-04",
   "hits": 0,
@@ -3929,21 +3772,6 @@
    "Entrepreneur-in-Residence - Founders Office"
   ],
   "last_hit": "2026-12-11"
- },
- "Uffizio": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "keka",
-   "tenant": "uffizio",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "Uipath": {
   "first_seen": "2026-12-06",
@@ -4082,23 +3910,6 @@
   "ats": {
    "type": "workable",
    "tenant": "valsoft-corp",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
- "Vashi Integrated": {
-  "first_seen": "2026-12-03",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager",
-   "Business Development Manager",
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-12-03",
-  "ats": {
-   "type": "keka",
-   "tenant": "vashi",
    "harvested": true
   },
   "via": "ats-dork"
