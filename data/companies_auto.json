@@ -204,7 +204,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 218,
+  "hits": 221,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -219,6 +219,15 @@
    "Forward Deployed Consultant (FDC)"
   ],
   "last_hit": "2026-12-08"
+ },
+ "Allocator One Group": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Senior Manager, Business Development, Emerging Fund Managers"
+  ],
+  "last_hit": "2026-12-16"
  },
  "AlphaSense": {
   "first_seen": "2026-12-07",
@@ -379,6 +388,23 @@
    "Associate Consultant - Pharma Competitive Intelligence"
   ],
   "last_hit": "2026-12-11"
+ },
+ "Atlys": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Program Manager",
+   "Fulfilment Associate",
+   "Associate Program Manager"
+  ],
+  "last_hit": "2026-12-16",
+  "ats": {
+   "type": "ashby",
+   "tenant": "atlys",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Attero Recycling": {
   "first_seen": "2026-12-03",
@@ -674,6 +700,15 @@
   ],
   "last_hit": "2026-12-05"
  },
+ "CG-VAK Software & Exports": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager - Oncology"
+  ],
+  "last_hit": "2026-12-16"
+ },
  "CRISIL": {
   "first_seen": "2026-12-09",
   "hits": 1,
@@ -694,7 +729,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 54,
+  "hits": 55,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -926,7 +961,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 117,
+  "hits": 119,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1145,22 +1180,6 @@
   },
   "via": "ats-dork"
  },
- "Emma Sleep": {
-  "first_seen": "2026-12-04",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Category Growth Manager",
-   "Offline Growth Manager (Remote)"
-  ],
-  "last_hit": "2026-12-04",
-  "ats": {
-   "type": "lever",
-   "tenant": "emma-sleep",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "EnergyBridge Tech India Pvt Ltd": {
   "first_seen": "2026-12-09",
   "hits": 1,
@@ -1231,12 +1250,12 @@
  },
  "Expertrons": {
   "first_seen": "2026-11-12",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Business Co-founder"
   ],
-  "last_hit": "2026-12-07"
+  "last_hit": "2026-12-16"
  },
  "Export Genius": {
   "first_seen": "2026-12-08",
@@ -1340,7 +1359,7 @@
  },
  "Freecharge": {
   "first_seen": "2026-12-16",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Associate Product Manager II - Product Management",
@@ -1363,23 +1382,6 @@
   },
   "via": "ats-dork"
  },
- "Fresh Prints": {
-  "first_seen": "2026-12-04",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Growth Strategist (Retention)",
-   "Operations Associate - Supply Chain",
-   "Production Artist - Branded Merchandise & Apparel"
-  ],
-  "last_hit": "2026-12-04",
-  "ats": {
-   "type": "greenhouse",
-   "tenant": "freshprints",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "GAMEBERRY LABS PRIVATE LIMITED": {
   "first_seen": "2026-12-14",
   "hits": 1,
@@ -1391,12 +1393,12 @@
  },
  "Gartner": {
   "first_seen": "2026-09-30",
-  "hits": 165,
+  "hits": 167,
   "band": "unknown",
   "titles": [
    "Consultant - Digital Strategy & AI Enabled Transformation"
   ],
-  "last_hit": "2026-12-11"
+  "last_hit": "2026-12-16"
  },
  "Genpact": {
   "first_seen": "2026-09-23",
@@ -1409,7 +1411,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 51,
+  "hits": 53,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1441,6 +1443,15 @@
    "Growth Marketing Manager"
   ],
   "last_hit": "2026-12-08"
+ },
+ "GoodSpace AI": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "b2b marketing"
+  ],
+  "last_hit": "2026-12-16"
  },
  "GradGuide": {
   "first_seen": "2026-12-15",
@@ -1652,12 +1663,12 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 44,
+  "hits": 49,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
   ],
-  "last_hit": "2026-12-13"
+  "last_hit": "2026-12-16"
  },
  "Innefu Labs": {
   "first_seen": "2026-12-09",
@@ -1859,7 +1870,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 47,
+  "hits": 48,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2110,15 +2121,6 @@
    "Junior Brand Strategist"
   ],
   "last_hit": "2026-12-06"
- },
- "MAERSK": {
-  "first_seen": "2026-12-03",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Assistant Category Manager - EMR and Depot"
-  ],
-  "last_hit": "2026-12-04"
  },
  "MAVEN SILICON": {
   "first_seen": "2026-12-11",
@@ -2767,6 +2769,15 @@
   },
   "via": "ats-dork"
  },
+ "PUMA Group": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager Ecommerce Growth"
+  ],
+  "last_hit": "2026-12-16"
+ },
  "Pandit Ventures Private Limited": {
   "first_seen": "2026-12-05",
   "hits": 1,
@@ -2795,7 +2806,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 441,
+  "hits": 453,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2945,7 +2956,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 40,
+  "hits": 41,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -3223,7 +3234,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 50,
+  "hits": 51,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3356,7 +3367,7 @@
  },
  "Scimplify": {
   "first_seen": "2026-12-16",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Program Manager - Strategy"
@@ -3784,23 +3795,6 @@
   },
   "via": "ats-dork"
  },
- "The Economist Group": {
-  "first_seen": "2026-12-02",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager – Academic & Government",
-   "Creative Strategy Manager, Events",
-   "Strategic Partnerships Manager - B2B2C Subscriptions"
-  ],
-  "last_hit": "2026-12-04",
-  "ats": {
-   "type": "greenhouse",
-   "tenant": "theeconomistgroup",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "The/Nudge": {
   "first_seen": "2026-11-12",
   "hits": 43,
@@ -3828,15 +3822,6 @@
   ],
   "last_hit": "2026-12-15"
  },
- "Time Hack": {
-  "first_seen": "2026-11-23",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "Assistant Product Manager"
-  ],
-  "last_hit": "2026-12-04"
- },
  "Titan": {
   "first_seen": "2026-12-07",
   "hits": 2,
@@ -3846,6 +3831,15 @@
    "Product Category Marketing Manager"
   ],
   "last_hit": "2026-12-07"
+ },
+ "Toffee Coffee Roasters": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Growth Manager - E-commerce & D2C"
+  ],
+  "last_hit": "2026-12-16"
  },
  "Torque Communications": {
   "first_seen": "2026-12-15",
@@ -4148,14 +4142,14 @@
  },
  "WPP Media": {
   "first_seen": "2026-12-06",
-  "hits": 13,
+  "hits": 14,
   "band": "unknown",
   "titles": [
    "Associate, Marketplace and Partnerships",
    "Manager, Marketplace and Partnerships",
    "Manager, Marketplace &Partnership, India"
   ],
-  "last_hit": "2026-12-15",
+  "last_hit": "2026-12-16",
   "ats": {
    "type": "greenhouse",
    "tenant": "wppmedia",
@@ -4198,12 +4192,12 @@
  },
  "Weekday (YC W21)": {
   "first_seen": "2026-11-23",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Business Development Manager"
   ],
-  "last_hit": "2026-12-04"
+  "last_hit": "2026-12-16"
  },
  "West Pharmaceutical Services": {
   "first_seen": "2026-12-10",
@@ -4395,15 +4389,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "Zorpa.Ai": {
-  "first_seen": "2026-11-26",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "Product and Growth Associate"
-  ],
-  "last_hit": "2026-12-04"
  },
  "dunnhumby": {
   "first_seen": "2026-12-05",
