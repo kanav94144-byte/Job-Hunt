@@ -213,7 +213,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 212,
+  "hits": 215,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -269,6 +269,23 @@
    "Business Development Manager (Techno-Commercial)"
   ],
   "last_hit": "2026-12-07"
+ },
+ "AnimalNutritionHealthNederlandBV": {
+  "first_seen": "2026-12-16",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Business Manager"
+  ],
+  "last_hit": "2026-12-16",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "AnimalNutritionHealthNederlandBV",
+   "harvested": true,
+   "company_id": "AnimalNutritionHealthNederlandBV",
+   "country": "in"
+  },
+  "via": "ats-dork"
  },
  "Animon Live": {
   "first_seen": "2026-12-04",
@@ -695,7 +712,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 52,
+  "hits": 53,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -936,7 +953,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 113,
+  "hits": 115,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1409,7 +1426,7 @@
  },
  "Genpact": {
   "first_seen": "2026-09-23",
-  "hits": 54,
+  "hits": 55,
   "band": "unknown",
   "titles": [
    "Consultant - Enterprise Risk Advisory 4B"
@@ -1418,7 +1435,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 47,
+  "hits": 49,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1480,12 +1497,12 @@
  },
  "HCLTech": {
   "first_seen": "2026-10-29",
-  "hits": 23,
+  "hits": 24,
   "band": "unknown",
   "titles": [
    "AI Advisory -Deputy Manager"
   ],
-  "last_hit": "2026-12-15"
+  "last_hit": "2026-12-16"
  },
  "HMGroup": {
   "first_seen": "2026-12-08",
@@ -1886,7 +1903,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 45,
+  "hits": 46,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2020,15 +2037,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "LeitMotif Solutions": {
-  "first_seen": "2026-12-04",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "AI Product Marketing Strategist"
-  ],
-  "last_hit": "2026-12-04"
  },
  "Lendenclub": {
   "first_seen": "2026-12-07",
@@ -2260,6 +2268,15 @@
   ],
   "last_hit": "2026-12-12"
  },
+ "Meragi Events": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Senior Manager - Venue Partnerships"
+  ],
+  "last_hit": "2026-12-16"
+ },
  "Meraki Connect": {
   "first_seen": "2026-12-11",
   "hits": 1,
@@ -2436,6 +2453,16 @@
   },
   "via": "ats-dork"
  },
+ "NVISH Solutions": {
+  "first_seen": "2026-12-16",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "AI Product Manager",
+   "Data Product Manager - Inventory Management"
+  ],
+  "last_hit": "2026-12-16"
+ },
  "Nagarro": {
   "first_seen": "2026-11-29",
   "hits": 3,
@@ -2562,12 +2589,12 @@
  },
  "NoBrokerHood": {
   "first_seen": "2026-12-02",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Regional Manager - Brand Partnerships"
   ],
-  "last_hit": "2026-12-12"
+  "last_hit": "2026-12-16"
  },
  "NxtWave": {
   "first_seen": "2026-12-13",
@@ -2767,7 +2794,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 417,
+  "hits": 429,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2838,12 +2865,12 @@
  },
  "Praxis Global Alliance": {
   "first_seen": "2026-12-08",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Praxis Global Alliance – Senior Consultant – Food & Agriculture"
   ],
-  "last_hit": "2026-12-08"
+  "last_hit": "2026-12-16"
  },
  "Prequate Advisory": {
   "first_seen": "2026-12-10",
@@ -2894,6 +2921,15 @@
   },
   "via": "ats-dork"
  },
+ "Prozo": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager - New Business Development"
+  ],
+  "last_hit": "2026-12-16"
+ },
  "Prānaa": {
   "first_seen": "2026-12-10",
   "hits": 1,
@@ -2923,7 +2959,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 38,
+  "hits": 39,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2986,23 +3022,6 @@
    "Product Manager"
   ],
   "last_hit": "2026-12-07"
- },
- "Quince": {
-  "first_seen": "2026-12-04",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Manager, CRM Category Expansion",
-   "Senior Category Manager, Home - Bedding UK/EU",
-   "Senior Category Manager, Home EU"
-  ],
-  "last_hit": "2026-12-04",
-  "ats": {
-   "type": "greenhouse",
-   "tenant": "quince",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "RK WORLDINFOCOM PRIVATE LIMITED": {
   "first_seen": "2026-12-11",
@@ -3112,15 +3131,6 @@
   },
   "via": "ats-dork"
  },
- "Recnaile": {
-  "first_seen": "2026-12-04",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Corporate Development Executive — Founder’s Office"
-  ],
-  "last_hit": "2026-12-04"
- },
  "Reddit": {
   "first_seen": "2026-12-05",
   "hits": 1,
@@ -3144,6 +3154,23 @@
    "Senior Product Manager"
   ],
   "last_hit": "2026-12-13"
+ },
+ "Rentokil Initial": {
+  "first_seen": "2026-12-16",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Business Analyst - IT - Goregaon, Mumbai",
+   "Business Analyst- IT",
+   "E-Commerce Marketing Manager"
+  ],
+  "last_hit": "2026-12-16",
+  "ats": {
+   "type": "workable",
+   "tenant": "rentokil-initial",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Rethink Passion": {
   "first_seen": "2026-12-05",
@@ -3210,7 +3237,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 48,
+  "hits": 49,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3332,14 +3359,14 @@
  },
  "Sciative - We Price Right": {
   "first_seen": "2026-12-07",
-  "hits": 5,
+  "hits": 7,
   "band": "unknown",
   "titles": [
    "Revenue Strategy Analyst",
    "Product Manager",
    "Marketing Manager - AI SaaS Products"
   ],
-  "last_hit": "2026-12-15"
+  "last_hit": "2026-12-16"
  },
  "ServiceNow": {
   "first_seen": "2026-12-02",
@@ -3377,15 +3404,6 @@
    "SENIOR ASSOCIATE, FOUNDER'S OFFICE"
   ],
   "last_hit": "2026-12-14"
- },
- "Shivalik Institute of Real Estate": {
-  "first_seen": "2026-12-04",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "SEO And Growth Marketing Manager"
-  ],
-  "last_hit": "2026-12-04"
  },
  "ShopBack": {
   "first_seen": "2026-12-09",
@@ -3520,15 +3538,6 @@
   },
   "via": "ats-dork"
  },
- "Smart Node": {
-  "first_seen": "2026-12-04",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Brand & Growth Manager"
-  ],
-  "last_hit": "2026-12-04"
- },
  "Smith+Nephew": {
   "first_seen": "2026-12-09",
   "hits": 1,
@@ -3655,12 +3664,12 @@
  },
  "Sunstone": {
   "first_seen": "2026-11-27",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Growth Marketing Manager"
   ],
-  "last_hit": "2026-12-10"
+  "last_hit": "2026-12-16"
  },
  "Sure": {
   "first_seen": "2026-12-13",
@@ -3983,12 +3992,12 @@
  },
  "Univest": {
   "first_seen": "2026-12-05",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Growth Manager"
   ],
-  "last_hit": "2026-12-05"
+  "last_hit": "2026-12-16"
  },
  "Unlimit": {
   "first_seen": "2026-12-07",
