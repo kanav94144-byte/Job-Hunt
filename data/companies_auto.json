@@ -170,13 +170,13 @@
  },
  "Airpay": {
   "first_seen": "2026-12-09",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Banking Alliance and Partnerships Manager",
    "Business Analyst"
   ],
-  "last_hit": "2026-12-09",
+  "last_hit": "2026-12-16",
   "ats": {
    "type": "keka",
    "tenant": "airpay",
@@ -204,7 +204,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 221,
+  "hits": 224,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -313,15 +313,6 @@
    "Chief of Staff ( Role to be based in India)"
   ],
   "last_hit": "2026-12-16"
- },
- "AppsForBharat": {
-  "first_seen": "2026-11-05",
-  "hits": 5,
-  "band": "unknown",
-  "titles": [
-   "Product Manager"
-  ],
-  "last_hit": "2026-12-04"
  },
  "Arcesium LLC": {
   "first_seen": "2026-12-06",
@@ -729,7 +720,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 55,
+  "hits": 56,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -819,7 +810,7 @@
  },
  "Cocoblu Retail": {
   "first_seen": "2026-12-16",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Category Manager / Vendor Manager opportunity_Cocoblu Retail_1 to 4 years only"
@@ -961,7 +952,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 119,
+  "hits": 122,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1102,15 +1093,6 @@
    "Program and Delivery Manager - AI and Data Delivery"
   ],
   "last_hit": "2026-12-16"
- },
- "EbizON": {
-  "first_seen": "2026-11-18",
-  "hits": 27,
-  "band": "unknown",
-  "titles": [
-   "Business Development Associate ll Noida"
-  ],
-  "last_hit": "2026-12-04"
  },
  "ElevateIQ University": {
   "first_seen": "2026-12-06",
@@ -1292,14 +1274,14 @@
  },
  "Fairdealmarket": {
   "first_seen": "2026-12-03",
-  "hits": 6,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "Product Marketing Executive – Revenue & Growth",
    "Product Marketing Manager – Revenue & Growth",
    "Program Manager - Category Analytics"
   ],
-  "last_hit": "2026-12-15",
+  "last_hit": "2026-12-16",
   "ats": {
    "type": "keka",
    "tenant": "fairdealmarket",
@@ -1333,14 +1315,14 @@
  },
  "Founderlink": {
   "first_seen": "2026-12-14",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "AI Growth Marketer",
    "Growth Consultant- Startup",
    "Growth Consultant - SME Team"
   ],
-  "last_hit": "2026-12-15",
+  "last_hit": "2026-12-16",
   "ats": {
    "type": "keka",
    "tenant": "founderlink",
@@ -1359,7 +1341,7 @@
  },
  "Freecharge": {
   "first_seen": "2026-12-16",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Associate Product Manager II - Product Management",
@@ -1411,7 +1393,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 53,
+  "hits": 55,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1495,6 +1477,22 @@
    "harvested": true,
    "company_id": "HMGroup",
    "country": "in"
+  },
+  "via": "ats-dork"
+ },
+ "Hadley Designs": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Affiliate & Influencer Growth Manager",
+   "Amazon Marketplace Manager"
+  ],
+  "last_hit": "2026-12-16",
+  "ats": {
+   "type": "workable",
+   "tenant": "hadley-designs",
+   "harvested": true
   },
   "via": "ats-dork"
  },
@@ -1868,9 +1866,18 @@
   ],
   "last_hit": "2026-12-11"
  },
+ "Karo Sambhav": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Founder's Office cum Financial Controller"
+  ],
+  "last_hit": "2026-12-16"
+ },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 48,
+  "hits": 49,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2608,23 +2615,6 @@
   ],
   "last_hit": "2026-12-13"
  },
- "OLIVER - APAC": {
-  "first_seen": "2026-12-04",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "APAC Brand Manager ",
-   "APAC Brand Manager ",
-   "APAC Brand Manager "
-  ],
-  "last_hit": "2026-12-04",
-  "ats": {
-   "type": "greenhouse",
-   "tenant": "oliverseapac",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "OLX India": {
   "first_seen": "2026-12-15",
   "hits": 1,
@@ -2806,7 +2796,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 453,
+  "hits": 465,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2956,7 +2946,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 41,
+  "hits": 42,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -3234,7 +3224,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 51,
+  "hits": 52,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -4123,6 +4113,24 @@
   ],
   "last_hit": "2026-12-07"
  },
+ "WCube": {
+  "first_seen": "2026-12-16",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Category Sourcing Executive",
+   "Category Sourcing Executive"
+  ],
+  "last_hit": "2026-12-16",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "WCube",
+   "harvested": true,
+   "company_id": "WCube",
+   "country": "in"
+  },
+  "via": "ats-dork"
+ },
  "WPP": {
   "first_seen": "2026-12-03",
   "hits": 8,
@@ -4165,6 +4173,15 @@
    "Growth & Customer Success Associate"
   ],
   "last_hit": "2026-12-05"
+ },
+ "Watermelon Ads Kuriachira": {
+  "first_seen": "2026-12-16",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development"
+  ],
+  "last_hit": "2026-12-16"
  },
  "Wati Dot I O": {
   "first_seen": "2026-12-07",
@@ -4423,15 +4440,6 @@
    "Manager Strategic Account"
   ],
   "last_hit": "2026-12-16"
- },
- "futurejobs.ai": {
-  "first_seen": "2026-12-05",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Product Manager – Resident App | Consumer Product"
-  ],
-  "last_hit": "2026-12-05"
  },
  "i-TEK RFID": {
   "first_seen": "2026-12-15",

@@ -137,10 +137,12 @@
    "errors": []
   },
   "portal:workday:Mastercard": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 85,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+   ]
   },
   "portal:lever:CRED": {
    "ok": 1,
@@ -179,10 +181,12 @@
    "errors": []
   },
   "portal:workday:PayPal": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 37,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+   ]
   },
   "portal:workday:PwC India": {
    "ok": 0,
@@ -201,14 +205,16 @@
   "portal:workday:Salesforce": {
    "ok": 1,
    "failed": 0,
-   "jobs": 78,
+   "jobs": 79,
    "errors": []
   },
   "portal:workday:Adobe": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 57,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+   ]
   },
   "portal:darwinbox:Zepto": {
    "ok": 0,
@@ -455,10 +461,12 @@
    ]
   },
   "portal:workday:Sprinklr": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 15,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:darwinbox:MoEngage": {
    "ok": 0,
@@ -755,12 +763,10 @@
    "errors": []
   },
   "portal:keka:Eka Care": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://ekacare.keka.com/careers/api/jobs/default/active"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 24,
+   "errors": []
   },
   "portal:keka:The Souled Store": {
    "ok": 1,
@@ -831,12 +837,10 @@
    "errors": []
   },
   "portal:keka:Abcoffee": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://abcoffee.keka.com/careers/api/jobs/default/active"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 21,
+   "errors": []
   },
   "portal:smartrecruiters:AccorHotel": {
    "ok": 1,
@@ -851,12 +855,10 @@
    "errors": []
   },
   "portal:keka:Airpay": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://airpay.keka.com/careers/api/jobs/default/active"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 22,
+   "errors": []
   },
   "portal:darwinbox:Airtel": {
    "ok": 0,
@@ -895,7 +897,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://theapexgroup.wd3.myworkdayjobs.com/wday/cxs/theapexgroup/apexgroupcareers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:greenhouse:Arcesium LLC": {
@@ -908,6 +910,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 9,
+   "errors": []
+  },
+  "portal:ashby:Atlys": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 18,
    "errors": []
   },
   "portal:keka:Attero Recycling": {
@@ -933,7 +941,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://bayer.wd103.myworkdayjobs.com/wday/cxs/bayer/Bayer_External_Career_Site/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workable:Biffa Waste Services": {
@@ -1015,17 +1023,15 @@
    "errors": []
   },
   "portal:keka:Convegenius": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://convegenius.keka.com/careers/api/jobs/default/active"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 38,
+   "errors": []
   },
   "portal:greenhouse:Deliveroo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 144,
+   "jobs": 146,
    "errors": []
   },
   "portal:lever:Distro": {
@@ -1084,12 +1090,6 @@
    "jobs": 21,
    "errors": []
   },
-  "portal:lever:Emma Sleep": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 4,
-   "errors": []
-  },
   "portal:greenhouse:Enterpret": {
    "ok": 1,
    "failed": 0,
@@ -1109,12 +1109,10 @@
    "errors": []
   },
   "portal:keka:Fairdealmarket": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://fairdealmarket.keka.com/careers/api/jobs/default/active"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 33,
+   "errors": []
   },
   "portal:lever:Fireworkhq": {
    "ok": 1,
@@ -1123,23 +1121,15 @@
    "errors": []
   },
   "portal:keka:Founderlink": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://founderlink.keka.com/careers/api/jobs/default/active"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 19,
+   "errors": []
   },
   "portal:ashby:Freehand": {
    "ok": 1,
    "failed": 0,
    "jobs": 8,
-   "errors": []
-  },
-  "portal:greenhouse:Fresh Prints": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 11,
    "errors": []
   },
   "portal:keka:GAMEBERRY LABS PRIVATE LIMITED": {
@@ -1149,16 +1139,20 @@
    "errors": []
   },
   "portal:workday:Gartner": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 37,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Genpact": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 254,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:lever:Getwingapp": {
    "ok": 1,
@@ -1209,10 +1203,12 @@
    "errors": []
   },
   "portal:workday:Ingram Micro": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 48,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workable:Innovaccer Analytics": {
    "ok": 1,
@@ -1243,7 +1239,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://jll.wd1.myworkdayjobs.com/wday/cxs/jll/jllcareers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workable:Jagex Limited": {
@@ -1311,14 +1307,6 @@
    "failed": 0,
    "jobs": 17,
    "errors": []
-  },
-  "portal:workday:MAERSK": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs"
-   ]
   },
   "portal:keka:MAVEN SILICON": {
    "ok": 1,
@@ -1471,7 +1459,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:keka:Praxis Global Alliance": {
@@ -1515,7 +1503,7 @@
   "portal:greenhouse:RZR Global Inc.": {
    "ok": 1,
    "failed": 0,
-   "jobs": 17,
+   "jobs": 16,
    "errors": []
   },
   "portal:ashby:Ramp": {
@@ -1664,12 +1652,6 @@
    "jobs": 111,
    "errors": []
   },
-  "portal:greenhouse:The Economist Group": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 38,
-   "errors": []
-  },
   "portal:keka:The/Nudge": {
    "ok": 1,
    "failed": 0,
@@ -1796,28 +1778,34 @@
    "jobs": 16,
    "errors": []
   },
-  "portal:ashby:Atlys": {
+  "portal:workable:Hadley Designs": {
    "ok": 1,
    "failed": 0,
-   "jobs": 18,
+   "jobs": 3,
+   "errors": []
+  },
+  "portal:smartrecruiters:WCube": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 8,
    "errors": []
   },
   "linkedin": {
-   "ok": 119,
+   "ok": 122,
    "failed": 0,
-   "jobs": 134,
+   "jobs": 164,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 420,
+   "jobs": 339,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1070,
+   "jobs": 1075,
    "errors": []
   },
   "discovery:google": {
@@ -1853,107 +1841,98 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
-  },
-  "descriptions": {
-   "ok": 0,
-   "failed": 41,
-   "jobs": 0,
-   "errors": [
-    "Ingram Micro Business Development | Microsoft | Cloud Sales: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Ingram Micro Client Manager - Business Development | AWS: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Ingram Micro Business Development | AWS: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 17,
-  "queries_failed": 13,
-  "results": 78,
-  "ats_links": 50,
-  "tenants_found": 23,
-  "skipped_known": 5,
-  "skipped_recent": 14,
+  "queries_run": 21,
+  "queries_failed": 9,
+  "results": 132,
+  "ats_links": 98,
+  "tenants_found": 60,
+  "skipped_known": 18,
+  "skipped_recent": 33,
   "added": [
-   "Atlys (ashby:atlys)"
+   "Hadley Designs (workable:hadley-designs)",
+   "WCube (smartrecruiters:WCube)"
   ],
   "errors": [
-   "site:jobs.smartrecruiters.com (\"Quick Commerce\" OR \"Q-Commer\u2026: DDGSException: No results found.",
-   "site:recruitee.com (\"Quick Commerce\" OR \"Q-Commerce\") (\"Mumb\u2026: DDGSException: No results found.",
-   "site:keka.com/careers (\"Quick Commerce\" OR \"Q-Commerce\") (\"M\u2026: DDGSException: No results found."
+   "site:boards.greenhouse.io (\"E-commerce\" OR \"Marketplace\") (\"\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"E-commerce\" OR \"Marketplace\") (\"Delh\u2026: DDGSException: No results found.",
+   "site:jobs.smartrecruiters.com (\"E-commerce\" OR \"Marketplace\"\u2026: DDGSException: No results found."
   ],
   "stopped_early": false,
   "vetting": {
-   "checked": 4,
-   "kept": 1,
+   "checked": 8,
+   "kept": 2,
    "unreadable": 0,
    "no_matching_role": [
-    "Proof",
-    "OnCommerce",
-    "Relay Commerce"
+    "Myhq",
+    "Quo",
+    "WECOMMERCE",
+    "Janes",
+    "Intro",
+    "BradyCorporation3"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 12,
-  "linkedin": 24,
-  "iimjobs": 3
+  "careers portal": 6,
+  "linkedin": 10,
+  "iimjobs": 1
  },
  "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 47,
+  "got_429": 29,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 9989,
-   "after_filters": 1381,
-   "kept_new": 73
+   "raw": 9573,
+   "after_filters": 1282,
+   "kept_new": 41
   },
   "linkedin": {
-   "raw": 554,
-   "after_filters": 298,
-   "kept_new": 23
+   "raw": 503,
+   "after_filters": 266,
+   "kept_new": 16
   },
   "indeed": {
-   "raw": 1070,
-   "after_filters": 453,
-   "kept_new": 5
+   "raw": 1075,
+   "after_filters": 449,
+   "kept_new": 6
   },
   "iimjobs": {
    "raw": 1159,
    "after_filters": 174,
-   "kept_new": 2
+   "kept_new": 1
   },
   "hirist": {
    "raw": 71,
-   "after_filters": 17
+   "after_filters": 18
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Toffee Coffee Roasters",
-   "PUMA Group",
-   "GoodSpace AI",
-   "CG-VAK Software & Exports",
-   "Allocator One Group"
+   "Karo Sambhav",
+   "Watermelon Ads Kuriachira"
   ],
   "with_portal": 34
  },
  "counts": {
-  "raw": 12843,
-  "after_filters": 2323,
-  "judged": 348,
-  "kept": 103,
-  "duplicates_folded": 42,
-  "on_dashboard": 1441,
+  "raw": 12381,
+  "after_filters": 2189,
+  "judged": 155,
+  "kept": 64,
+  "duplicates_folded": 39,
+  "on_dashboard": 1435,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 401
+   "auto": 402
   }
  }
 }

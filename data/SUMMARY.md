@@ -1,45 +1,39 @@
-# Job Hunt – 2026-12-16 20:12 UTC
+# Job Hunt – 2026-12-16 22:43 UTC
 
-**15 new roles today** · 1441 active on the dashboard
+**9 new roles today** · 1435 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 9989 | 1381 | 73 |
-| hirist | 71 | 17 | 0 |
-| iimjobs | 1159 | 174 | 2 |
-| indeed | 1070 | 453 | 5 |
-| linkedin | 554 | 298 | 23 |
+| careers portal | 9573 | 1282 | 41 |
+| hirist | 71 | 18 | 0 |
+| iimjobs | 1159 | 174 | 1 |
+| indeed | 1075 | 449 | 6 |
+| linkedin | 503 | 266 | 16 |
 
-Auto-watchlist: 400 companies (34 with a readable portal) · added: Toffee Coffee Roasters, PUMA Group, GoodSpace AI, CG-VAK Software & Exports, Allocator One Group
+Auto-watchlist: 400 companies (34 with a readable portal) · added: Karo Sambhav, Watermelon Ads Kuriachira
 
-ATS search (ddgs): 17/440 queries run (13 failed), 23 portals seen, 1 new companies · Atlys (ashby:atlys)
+ATS search (ddgs): 21/440 queries run (9 failed), 60 portals seen, 2 new companies · Hadley Designs (workable:hadley-designs), WCube (smartrecruiters:WCube)
 
-## Tier A (2)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Toffee Coffee Roasters | Growth Manager - E-commerce & D2C | Greater Bengaluru | 3-6 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501113862) |
-| GoodSpace AI | b2b marketing | Mumbai | 3-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501118728) |
-
-## Tier B (10)
+## Tier A (4)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Razorpay | Product Manager II - Platforms | Bengaluru | 4+ yrs | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501884840) |
-| Allocator One Group | Senior Manager, Business Development, Emerging Fund Managers | India | not stated | – | ₹25–35 LPA | [open](https://join.com/companies/allocator/17046049-senior-manager-business-development-emerging-fund-managers?pid=a13795120131dbe48464) |
-| Deloitte USI | Coupa-Re Engage-Consultant/Sr Consultant | Bengaluru | 4-10 yrs | – | ~₹26–42 LPA (est.) | [open](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-FY27-Consulting-EP-ServiceNow-Re-Engage-Con-Sr-Con/378609) |
-| Delhivery | Senior Manager Corporate Communications | Bengaluru | 4-7 yrs | – | ~₹38–60 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501191879) |
-| Expertrons | Performance Marketing Manager – B2B & Growth | Mumbai Metropolitan | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501152160) |
-| Amazon | Sr Technical Program Manager, GroceryX  | Bengaluru | 3+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10631112/sr-technical-program-manager-groceryx) |
-| Snabbit | Product Manager | Bengaluru | 3-5 yrs | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503099978) |
-| ZS Associates | Technology Consulting Manager - Supply Chain & Manufacturing | Pune | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501165074) |
-| CG-VAK Software & Exports | Business Development Manager - Oncology | Mumbai | 4-6 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/cg-vak-business-development-manager-oncology-1753184) |
-| Atlys | Program Manager, Guest Delight | Delhi Hq | 4+ yrs | – | ~₹18–32 LPA (est.) | [open](https://jobs.ashbyhq.com/atlys/d47a38d3-fa83-4ad9-95cc-86bea81a8dd4) |
+| Karo Sambhav | Founder's Office cum Financial Controller | Gurugram | 1-3 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501600021) |
+| PwC India | IN_Manager_SAP FSCM FICO_Enterprise Apps-SAP_Advisory_Mumbai | Thane · Greater Kolkata | 4-7 yrs | Yes | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4480334346) |
+| Watermelon Ads Kuriachira | Business Development | India | 2-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://in.indeed.com/viewjob?jk=52df855b08410976) |
+| PwC India | IN_Associate_Metals & Mining_Fuels & Resources S&O_Advisory_Mumbai | India | 1-3 yrs | Yes | ~₹16–24 LPA (est.) | [open](https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Mumbai-Shivaji-Park/IN-Associate-Metals---Mining-Fuels---Resources-S-O-Advisory-Mumbai_779669WD) |
 
-## Tier C (3)
+## Tier B (4)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Microsoft | Sales Excellence Lead, Asean Enteprise | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4503220231) |
-| Traya | Assistant Manager - Quick Commerce | Mumbai | not stated | – | ~₹18–30 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501165491) |
-| Nestle India | Decision Analyst | Gurugram | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503249044) |
+| EY GDS | TAA-TA-Consulting | India | 3-6 yrs | – | ~₹26–42 LPA (est.) | [open](https://careers.ey.com/ey/job/Kochi-TAA-TA-Consulting-KL-682313/1466931133/) |
+| Cocoblu Retail | Senior Account Manager/Key Account Manager opportunity_Cocoblu Retail_2 to 5 years only | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503060856) |
+| Scapia | Category | Bengaluru | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501881879) |
+| Hadley Designs | Affiliate & Influencer Growth Manager | Canada · South Africa · Philippines · Brazil | 3+ yrs | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/55DBCCD5DA) |
+
+## Tier C (1)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| PwC India | EWM- Manager | Bengaluru East | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4501152866) |
