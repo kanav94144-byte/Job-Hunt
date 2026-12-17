@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 84,
+   "jobs": 85,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -63,7 +63,7 @@
   "portal:workday:Walmart": {
    "ok": 1,
    "failed": 0,
-   "jobs": 175,
+   "jobs": 170,
    "errors": []
   },
   "portal:workday:Visa": {
@@ -829,7 +829,7 @@
   "portal:smartrecruiters:AECOM2": {
    "ok": 1,
    "failed": 0,
-   "jobs": 380,
+   "jobs": 381,
    "errors": []
   },
   "portal:ashby:AKOMI": {
@@ -982,12 +982,6 @@
    "jobs": 95,
    "errors": []
   },
-  "portal:lever:Brillio": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 150,
-   "errors": []
-  },
   "portal:greenhouse:Capco": {
    "ok": 1,
    "failed": 0,
@@ -1030,10 +1024,18 @@
    "jobs": 37,
    "errors": []
   },
+  "portal:workday:Cubic Corporation": {
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
+  },
   "portal:greenhouse:Deliveroo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 152,
+   "jobs": 150,
    "errors": []
   },
   "portal:lever:Distro": {
@@ -1051,7 +1053,7 @@
   "portal:greenhouse:DoorDash India": {
    "ok": 1,
    "failed": 0,
-   "jobs": 15,
+   "jobs": 14,
    "errors": []
   },
   "portal:keka:Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
@@ -1186,10 +1188,16 @@
    "jobs": 9,
    "errors": []
   },
+  "portal:greenhouse:IMC": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 24,
+   "errors": []
+  },
   "portal:smartrecruiters:INDEGENELIMITED": {
    "ok": 1,
    "failed": 0,
-   "jobs": 17,
+   "jobs": 18,
    "errors": []
   },
   "portal:keka:Infra360": {
@@ -1339,7 +1347,7 @@
   "portal:workable:Minderacraft": {
    "ok": 1,
    "failed": 0,
-   "jobs": 20,
+   "jobs": 21,
    "errors": []
   },
   "portal:ashby:Mistral Ai": {
@@ -1393,7 +1401,7 @@
   "portal:smartrecruiters:NielsenIQ": {
    "ok": 1,
    "failed": 0,
-   "jobs": 73,
+   "jobs": 74,
    "errors": []
   },
   "portal:ashby:Nivoda": {
@@ -1467,7 +1475,7 @@
   "portal:keka:Praxis Global Alliance": {
    "ok": 1,
    "failed": 0,
-   "jobs": 26,
+   "jobs": 30,
    "errors": []
   },
   "portal:workday:Priceline": {
@@ -1505,7 +1513,7 @@
   "portal:greenhouse:RZR Global Inc.": {
    "ok": 1,
    "failed": 0,
-   "jobs": 16,
+   "jobs": 15,
    "errors": []
   },
   "portal:ashby:Ramp": {
@@ -1541,7 +1549,7 @@
   "portal:smartrecruiters:SAPITBusinessSysteme": {
    "ok": 1,
    "failed": 0,
-   "jobs": 79,
+   "jobs": 80,
    "errors": []
   },
   "portal:greenhouse:Sauce Labs Inc.": {
@@ -1715,10 +1723,12 @@
    "errors": []
   },
   "portal:lever:Veeva Systems": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 97,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=30)"
+   ]
   },
   "portal:smartrecruiters:WCube": {
    "ok": 1,
@@ -1729,13 +1739,13 @@
   "portal:greenhouse:WPP": {
    "ok": 1,
    "failed": 0,
-   "jobs": 114,
+   "jobs": 118,
    "errors": []
   },
   "portal:greenhouse:WPP Media": {
    "ok": 1,
    "failed": 0,
-   "jobs": 246,
+   "jobs": 243,
    "errors": []
   },
   "portal:workable:Wati Dot I O": {
@@ -1780,28 +1790,28 @@
    "jobs": 16,
    "errors": []
   },
-  "portal:greenhouse:IMC": {
+  "portal:greenhouse:Zynga": {
    "ok": 1,
    "failed": 0,
-   "jobs": 24,
+   "jobs": 14,
    "errors": []
   },
   "linkedin": {
    "ok": 123,
    "failed": 0,
-   "jobs": 268,
+   "jobs": 165,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 507,
+   "jobs": 400,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1041,
+   "jobs": 1034,
    "errors": []
   },
   "discovery:google": {
@@ -1813,13 +1823,13 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1597,
+   "jobs": 956,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 77,
+   "jobs": 21,
    "errors": []
   },
   "instahyre": {
@@ -1842,85 +1852,88 @@
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 19,
-  "queries_failed": 11,
-  "results": 109,
-  "ats_links": 96,
-  "tenants_found": 61,
-  "skipped_known": 22,
-  "skipped_recent": 35,
+  "queries_run": 9,
+  "queries_failed": 10,
+  "results": 104,
+  "ats_links": 33,
+  "tenants_found": 32,
+  "skipped_known": 7,
+  "skipped_recent": 22,
   "added": [
-   "IMC (greenhouse:imc)"
+   "Zynga (greenhouse:zyngacareers)"
   ],
   "errors": [
-   "site:jobs.smartrecruiters.com (\"Founder's Office\" OR \"Chief \u2026: DDGSException: No results found.",
-   "site:keka.com/careers (\"Founder's Office\" OR \"Chief of Staff\u2026: DDGSException: No results found.",
-   "site:boards.greenhouse.io (\"Strategy Manager\" OR \"Strategy A\u2026: DDGSException: No results found."
+   "site:job-boards.greenhouse.io (\"Strategy Manager\" OR \"Strate\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Strategy Manager\" OR \"Strategy Assoc\u2026: DDGSException: No results found.",
+   "site:apply.workable.com (\"Strategy Manager\" OR \"Strategy Ass\u2026: DDGSException: No results found."
   ],
-  "stopped_early": false,
+  "stopped_early": true,
   "vetting": {
-   "checked": 4,
+   "checked": 3,
    "kept": 1,
-   "unreadable": 1,
+   "unreadable": 0,
    "no_matching_role": [
-    "AI Access Initiative (2AI)",
-    "Middesk"
+    "FalconX",
+    "Clarkston Consulting"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 14,
-  "linkedin": 1,
-  "iimjobs": 20
+  "careers portal": 8,
+  "linkedin": 41,
+  "iimjobs": 3
  },
- "linkedin_detail_blocked": true,
+ "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 16,
+  "got_429": 13,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 9524,
-   "after_filters": 1232,
-   "kept_new": 40
+   "raw": 9293,
+   "after_filters": 1230,
+   "kept_new": 38
   },
   "linkedin": {
-   "raw": 775,
-   "after_filters": 343,
-   "kept_new": 36
+   "raw": 565,
+   "after_filters": 274,
+   "kept_new": 19
   },
   "indeed": {
-   "raw": 1041,
-   "after_filters": 468,
-   "kept_new": 6
+   "raw": 1034,
+   "after_filters": 455,
+   "kept_new": 3
   },
   "iimjobs": {
-   "raw": 1597,
-   "after_filters": 152,
-   "kept_new": 13
+   "raw": 956,
+   "after_filters": 154,
+   "kept_new": 2
   },
   "hirist": {
-   "raw": 77,
-   "after_filters": 8
+   "raw": 21,
+   "after_filters": 9
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "HEALTHEDGE TECHNOLOGIES INDIA PRIVATE LIMITED",
-   "Open Secret",
-   "Cubic Corporation"
+   "A Premium Fitness Company",
+   "Rusk Media",
+   "Linde",
+   "Feathertouch Daycare",
+   "GoodScore",
+   "Trail"
   ],
-  "with_portal": 35
+  "with_portal": 34
  },
  "counts": {
-  "raw": 13014,
-  "after_filters": 2203,
-  "judged": 476,
-  "kept": 95,
+  "raw": 11869,
+  "after_filters": 2122,
+  "judged": 197,
+  "kept": 62,
   "duplicates_folded": 38,
-  "on_dashboard": 1343,
+  "on_dashboard": 1356,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
