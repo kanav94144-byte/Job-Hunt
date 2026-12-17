@@ -87,6 +87,10 @@
   "type": null,
   "checked": "2026-12-12"
  },
+ "AHG TECHNOLOGIES": {
+  "type": null,
+  "checked": "2026-12-17"
+ },
  "AI CERTs\u00ae": {
   "type": null,
   "checked": "2026-12-09"
@@ -335,6 +339,10 @@
  "AgniKul Cosmos": {
   "type": null,
   "checked": "2026-10-19"
+ },
+ "Agratas \u2013 A Tata Enterprise": {
+  "type": null,
+  "checked": "2026-12-17"
  },
  "Agreem Technologies": {
   "type": null,
@@ -1645,7 +1653,7 @@
  },
  "Corvi Technologies": {
   "type": null,
-  "checked": "2026-12-02"
+  "checked": "2026-12-17"
  },
  "Cosma Fertility": {
   "type": null,
@@ -1699,6 +1707,21 @@
  "Crystamond Global": {
   "type": null,
   "checked": "2026-10-19"
+ },
+ "Cubic Corporation": {
+  "type": "workday",
+  "tenant": "cubic",
+  "wd": "wd1",
+  "site": "cubic_global_careers",
+  "search": [
+   "India",
+   "Bengaluru",
+   "Gurugram",
+   "Mumbai",
+   "Hyderabad"
+  ],
+  "harvested": true,
+  "checked": "2026-12-17"
  },
  "Cult.fit": {
   "type": null,
@@ -2181,6 +2204,10 @@
  "Edwil Pharmaceuticals": {
   "type": null,
   "checked": "2026-12-02"
+ },
+ "Edwisely (A Unit of Hakate Technologies Private Limited": {
+  "type": null,
+  "checked": "2026-12-17"
  },
  "Eka Care": {
   "type": "keka",
@@ -5378,6 +5405,10 @@
   "type": null,
   "checked": "2026-11-05"
  },
+ "Noventiq": {
+  "type": null,
+  "checked": "2026-12-17"
+ },
  "Novus Insights": {
   "type": null,
   "checked": "2026-10-10"
@@ -7295,6 +7326,10 @@
   "type": null,
   "checked": "2026-10-11"
  },
+ "Stemz Healthcare": {
+  "type": null,
+  "checked": "2026-12-17"
+ },
  "Steps India Technology": {
   "type": null,
   "checked": "2026-11-07"
@@ -7371,7 +7406,7 @@
  },
  "Sunshine Teahouse Pvt. Ltd.": {
   "type": null,
-  "checked": "2026-09-29"
+  "checked": "2026-12-17"
  },
  "Sunstone": {
   "type": null,
@@ -8152,6 +8187,10 @@
  "Unistanz Software Private Limited": {
   "type": null,
   "checked": "2026-10-02"
+ },
+ "United Airlines": {
+  "type": null,
+  "checked": "2026-12-17"
  },
  "United Breweries Ltd.": {
   "type": null,
@@ -9158,6 +9197,10 @@
   "tenant": "nference",
   "probed": true,
   "checked": "2026-10-07"
+ },
+ "nooh": {
+  "type": null,
+  "checked": "2026-12-17"
  },
  "noon": {
   "type": null,

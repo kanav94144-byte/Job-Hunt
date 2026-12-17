@@ -222,7 +222,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 226,
+  "hits": 228,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -507,15 +507,6 @@
   ],
   "last_hit": "2026-12-14"
  },
- "Beshak Solutions Private Limited": {
-  "first_seen": "2026-12-05",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Strategy & Special Projects Lead, Beshak"
-  ],
-  "last_hit": "2026-12-05"
- },
  "Beyond Bancard": {
   "first_seen": "2026-12-08",
   "hits": 2,
@@ -524,15 +515,6 @@
    "Product Manager"
   ],
   "last_hit": "2026-12-12"
- },
- "Bhavya Steel": {
-  "first_seen": "2026-12-05",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Export Business Development Manager"
-  ],
-  "last_hit": "2026-12-05"
  },
  "Biffa Waste Services": {
   "first_seen": "2026-12-10",
@@ -676,21 +658,6 @@
   },
   "via": "ats-dork"
  },
- "Brillio": {
-  "first_seen": "2026-12-05",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Analyst - R01573140"
-  ],
-  "last_hit": "2026-12-05",
-  "ats": {
-   "type": "lever",
-   "tenant": "brillio-2",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Bunge": {
   "first_seen": "2026-12-13",
   "hits": 2,
@@ -699,15 +666,6 @@
    "Senior Manager- BBS Program and Integration"
   ],
   "last_hit": "2026-12-15"
- },
- "BuyBuyCart": {
-  "first_seen": "2026-12-05",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-12-05"
  },
  "CG-VAK Software & Exports": {
   "first_seen": "2026-12-16",
@@ -738,7 +696,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 57,
+  "hits": 58,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -914,6 +872,15 @@
   ],
   "last_hit": "2026-12-08"
  },
+ "Cubic Corporation": {
+  "first_seen": "2026-12-17",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Senior Manager, Program Management"
+  ],
+  "last_hit": "2026-12-17"
+ },
  "Cure And Care Wellness": {
   "first_seen": "2026-12-15",
   "hits": 1,
@@ -961,7 +928,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 125,
+  "hits": 128,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1342,7 +1309,7 @@
  },
  "Freecharge": {
   "first_seen": "2026-12-16",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Associate Product Manager II - Product Management",
@@ -1394,7 +1361,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 57,
+  "hits": 59,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1462,6 +1429,15 @@
    "AI Advisory -Deputy Manager"
   ],
   "last_hit": "2026-12-16"
+ },
+ "HEALTHEDGE TECHNOLOGIES INDIA PRIVATE LIMITED": {
+  "first_seen": "2026-12-17",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Product Owner"
+  ],
+  "last_hit": "2026-12-17"
  },
  "HMGroup": {
   "first_seen": "2026-12-08",
@@ -1549,12 +1525,12 @@
  },
  "Hirly": {
   "first_seen": "2026-12-15",
-  "hits": 1,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Senior Product Manager"
   ],
-  "last_hit": "2026-12-15"
+  "last_hit": "2026-12-17"
  },
  "Hookaba": {
   "first_seen": "2026-12-06",
@@ -1582,6 +1558,21 @@
    "Business Transformation Consultant-Supply Chain Planning"
   ],
   "last_hit": "2026-12-15"
+ },
+ "IMC": {
+  "first_seen": "2026-12-17",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Strategist"
+  ],
+  "last_hit": "2026-12-17",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "imc",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "INDEGENELIMITED": {
   "first_seen": "2026-12-05",
@@ -1613,12 +1604,12 @@
  },
  "Indegene": {
   "first_seen": "2026-10-30",
-  "hits": 6,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "Associate Manager - Strategic Initiatives"
   ],
-  "last_hit": "2026-12-07"
+  "last_hit": "2026-12-17"
  },
  "Info Edge India Ltd": {
   "first_seen": "2026-12-09",
@@ -1862,7 +1853,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 50,
+  "hits": 51,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2506,12 +2497,12 @@
  },
  "Neuroniks": {
   "first_seen": "2026-12-07",
-  "hits": 0,
+  "hits": 1,
   "band": "unknown",
   "titles": [
    "Lead Business Analyst"
   ],
-  "last_hit": "2026-12-07",
+  "last_hit": "2026-12-17",
   "ats": {
    "type": "keka",
    "tenant": "neuroniks",
@@ -2702,6 +2693,15 @@
   ],
   "last_hit": "2026-12-09"
  },
+ "Open Secret": {
+  "first_seen": "2026-12-17",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Key Account Manager - Modern Trade"
+  ],
+  "last_hit": "2026-12-17"
+ },
  "Openai": {
   "first_seen": "2026-12-07",
   "hits": 1,
@@ -2806,7 +2806,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 476,
+  "hits": 487,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2956,7 +2956,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 43,
+  "hits": 44,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -3210,7 +3210,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 53,
+  "hits": 54,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3496,14 +3496,14 @@
  },
  "Slurrp": {
   "first_seen": "2026-12-06",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Chief Of Staff",
    "Associate / Sr. Associate - Online Revenue (Ecommerce) - Amazon",
    "Operations Manager - Logistics"
   ],
-  "last_hit": "2026-12-06",
+  "last_hit": "2026-12-17",
   "ats": {
    "type": "keka",
    "tenant": "slurrp",
@@ -3664,12 +3664,12 @@
  },
  "Sunstone": {
   "first_seen": "2026-11-27",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Growth Marketing Manager"
   ],
-  "last_hit": "2026-12-16"
+  "last_hit": "2026-12-17"
  },
  "Sure": {
   "first_seen": "2026-12-13",
@@ -4231,12 +4231,12 @@
  },
  "Wholsum Foods (Slurrp Farm and Mille)": {
   "first_seen": "2026-12-12",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Chief of Staff"
   ],
-  "last_hit": "2026-12-12"
+  "last_hit": "2026-12-17"
  },
  "Wilber & Longenbaugh LLC": {
   "first_seen": "2026-12-09",
