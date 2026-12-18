@@ -7,13 +7,13 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://porter.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 78,
+   "jobs": 82,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -27,7 +27,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://cardekho.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:The Whole Truth": {
@@ -39,7 +39,7 @@
   "portal:smartrecruiters:Swiggy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 132,
+   "jobs": 135,
    "errors": []
   },
   "portal:recruitee:Lenskart": {
@@ -61,10 +61,12 @@
    "errors": []
   },
   "portal:workday:Walmart": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 178,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   ]
   },
   "portal:workday:Visa": {
    "ok": 0,
@@ -79,7 +81,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://1mg.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:smartrecruiters:Rebel Foods": {
@@ -91,7 +93,7 @@
   "portal:smartrecruiters:PhonePe": {
    "ok": 1,
    "failed": 0,
-   "jobs": 185,
+   "jobs": 187,
    "errors": []
   },
   "portal:darwinbox:boAt": {
@@ -99,7 +101,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://boat.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Rapido": {
@@ -107,7 +109,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://rapido.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:makemytrip:MakeMyTrip": {
@@ -127,7 +129,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://delhivery.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:GoKwik": {
@@ -155,7 +157,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://pinelabs.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Juspay": {
@@ -163,7 +165,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://juspay.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:PayU": {
@@ -171,7 +173,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://payu.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:greenhouse:Groww": {
@@ -193,7 +195,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
    ]
   },
   "portal:amazon:Amazon": {
@@ -203,19 +205,17 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 75,
+   "errors": []
   },
   "portal:workday:Adobe": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
    ]
   },
   "portal:darwinbox:Zepto": {
@@ -223,7 +223,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://zepto.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:BigBasket": {
@@ -231,7 +231,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://bigbasket.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:lever:Meesho": {
@@ -245,7 +245,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://purplle.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Kapiva": {
@@ -253,7 +253,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://kapiva.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:workday:Diageo India": {
@@ -261,7 +261,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -269,7 +269,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://cars24.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Ather Energy": {
@@ -277,7 +277,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://atherenergy.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:smartrecruiters:ixigo": {
@@ -291,7 +291,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://oyo.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:NoBroker": {
@@ -299,7 +299,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://nobroker.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Snabbit": {
@@ -307,7 +307,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://snabbit.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Pristyn Care": {
@@ -323,7 +323,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://caratlane.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Licious": {
@@ -331,7 +331,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://licious.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Wakefit": {
@@ -339,7 +339,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://wakefit.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:Snitch": {
@@ -353,7 +353,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://countrydelight.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Pocket FM": {
@@ -361,7 +361,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://pocketfm.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Udaan": {
@@ -369,7 +369,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://udaan.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:Jupiter": {
@@ -383,7 +383,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://zolve.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:Kuku FM": {
@@ -415,7 +415,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -435,7 +435,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://leadsquaredhrms.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:HighRadius": {
@@ -443,7 +443,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://highradius.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Capillary Technologies": {
@@ -451,7 +451,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://capillarytech.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Gupshup": {
@@ -459,7 +459,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://gupshup.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:workday:Sprinklr": {
@@ -467,7 +467,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs"
    ]
   },
   "portal:darwinbox:MoEngage": {
@@ -475,7 +475,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://moengage.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:CleverTap": {
@@ -483,7 +483,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://clevertap.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Uniphore": {
@@ -491,7 +491,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://uniphore.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:greenhouse:Zenoti": {
@@ -541,7 +541,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://darwinbox.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Lentra": {
@@ -549,7 +549,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://lentra.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:Shipsy": {
@@ -569,7 +569,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://perfios.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:Signzy": {
@@ -583,7 +583,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://m2p.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:Mintifi": {
@@ -597,7 +597,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://bharatpe.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:lever:Fi Money": {
@@ -611,7 +611,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://smallcase.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:KreditBee": {
@@ -619,7 +619,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://kreditbee.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:smartrecruiters:Lendingkart": {
@@ -633,7 +633,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://rupeek.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Go Digit": {
@@ -641,7 +641,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://godigit.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Turtlemint": {
@@ -649,7 +649,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://turtlemint.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:Vyapar": {
@@ -663,7 +663,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://bizongo.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Ninjacart": {
@@ -671,7 +671,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://ninjacart.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Games24x7": {
@@ -679,7 +679,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://games24x7.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:MPL": {
@@ -687,7 +687,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://mpl.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:ShareChat": {
@@ -695,7 +695,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://sharechat.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:greenhouse:VerSe Innovation (Dailyhunt)": {
@@ -715,7 +715,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://parkplus.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:CityMall": {
@@ -723,7 +723,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://citymall.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:upGrad": {
@@ -731,7 +731,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://upgrad.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Unacademy": {
@@ -739,7 +739,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://unacademy.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Scaler": {
@@ -747,7 +747,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://interviewbit.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Emeritus": {
@@ -755,7 +755,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://emeritus.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:keka:Truemeds": {
@@ -781,7 +781,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://bewakoof.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Hector Beverages (Paper Boat)": {
@@ -789,7 +789,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://hectorbeverages.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:The Sleep Company": {
@@ -797,7 +797,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://thesleepcompany.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:darwinbox:Duroflex": {
@@ -805,7 +805,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://duroflex.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:greenhouse:BlueStone": {
@@ -829,19 +829,13 @@
   "portal:smartrecruiters:AECOM2": {
    "ok": 1,
    "failed": 0,
-   "jobs": 386,
+   "jobs": 413,
    "errors": []
   },
   "portal:ashby:AKOMI": {
    "ok": 1,
    "failed": 0,
    "jobs": 2,
-   "errors": []
-  },
-  "portal:keka:Abcoffee": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 21,
    "errors": []
   },
   "portal:recruitee:Adalvo": {
@@ -861,19 +855,19 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://airtel.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:ashby:Airwallex": {
    "ok": 1,
    "failed": 0,
-   "jobs": 201,
+   "jobs": 200,
    "errors": []
   },
   "portal:greenhouse:AlphaSense": {
    "ok": 1,
    "failed": 0,
-   "jobs": 83,
+   "jobs": 84,
    "errors": []
   },
   "portal:workable:Anaqua": {
@@ -893,7 +887,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://theapexgroup.wd3.myworkdayjobs.com/wday/cxs/theapexgroup/apexgroupcareers/jobs"
    ]
   },
   "portal:greenhouse:Arcesium LLC": {
@@ -923,7 +917,7 @@
   "portal:workable:BLAST": {
    "ok": 1,
    "failed": 0,
-   "jobs": 4,
+   "jobs": 3,
    "errors": []
   },
   "portal:workable:Bask Health 1": {
@@ -943,19 +937,13 @@
   "portal:workable:Biffa Waste Services": {
    "ok": 1,
    "failed": 0,
-   "jobs": 119,
+   "jobs": 115,
    "errors": []
   },
   "portal:keka:Biofuelcircle": {
    "ok": 1,
    "failed": 0,
    "jobs": 17,
-   "errors": []
-  },
-  "portal:smartrecruiters:BlueberryLabsPrivateLimited": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 91,
    "errors": []
   },
   "portal:keka:Brandstory": {
@@ -973,13 +961,13 @@
   "portal:keka:Bridgestone": {
    "ok": 1,
    "failed": 0,
-   "jobs": 95,
+   "jobs": 94,
    "errors": []
   },
   "portal:greenhouse:Capco": {
    "ok": 1,
    "failed": 0,
-   "jobs": 189,
+   "jobs": 192,
    "errors": []
   },
   "portal:workable:Ciff": {
@@ -1003,7 +991,7 @@
   "portal:smartrecruiters:Colliers": {
    "ok": 1,
    "failed": 0,
-   "jobs": 45,
+   "jobs": 42,
    "errors": []
   },
   "portal:ashby:Column": {
@@ -1015,7 +1003,7 @@
   "portal:keka:Convegenius": {
    "ok": 1,
    "failed": 0,
-   "jobs": 34,
+   "jobs": 35,
    "errors": []
   },
   "portal:workday:Cubic Corporation": {
@@ -1042,12 +1030,6 @@
    "ok": 1,
    "failed": 0,
    "jobs": 15,
-   "errors": []
-  },
-  "portal:greenhouse:DoorDash India": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 14,
    "errors": []
   },
   "portal:keka:Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
@@ -1079,7 +1061,7 @@
   "portal:greenhouse:Emergent Labs": {
    "ok": 1,
    "failed": 0,
-   "jobs": 21,
+   "jobs": 20,
    "errors": []
   },
   "portal:greenhouse:Enterpret": {
@@ -1185,7 +1167,7 @@
   "portal:smartrecruiters:INDEGENELIMITED": {
    "ok": 1,
    "failed": 0,
-   "jobs": 26,
+   "jobs": 25,
    "errors": []
   },
   "portal:keka:Infra360": {
@@ -1211,7 +1193,7 @@
   "portal:greenhouse:Insurity India": {
    "ok": 1,
    "failed": 0,
-   "jobs": 50,
+   "jobs": 51,
    "errors": []
   },
   "portal:keka:Intangles": {
@@ -1285,19 +1267,13 @@
   "portal:smartrecruiters:LinkedIn3": {
    "ok": 1,
    "failed": 0,
-   "jobs": 39,
+   "jobs": 35,
    "errors": []
   },
   "portal:workable:Lokal App": {
    "ok": 1,
    "failed": 0,
    "jobs": 70,
-   "errors": []
-  },
-  "portal:workable:Luxasia": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 17,
    "errors": []
   },
   "portal:keka:MAVEN SILICON": {
@@ -1309,7 +1285,7 @@
   "portal:smartrecruiters:METROMAKRO": {
    "ok": 1,
    "failed": 0,
-   "jobs": 37,
+   "jobs": 29,
    "errors": []
   },
   "portal:darwinbox:Masters Union": {
@@ -1317,19 +1293,13 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://mastersunion.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-18"
    ]
   },
   "portal:workable:Maxwellenergy": {
    "ok": 1,
    "failed": 0,
    "jobs": 21,
-   "errors": []
-  },
-  "portal:workable:Mercari India": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 13,
    "errors": []
   },
   "portal:workable:Minderacraft": {
@@ -1365,7 +1335,7 @@
   "portal:smartrecruiters:Nagarro": {
    "ok": 1,
    "failed": 0,
-   "jobs": 187,
+   "jobs": 186,
    "errors": []
   },
   "portal:keka:Neuralgo": {
@@ -1383,13 +1353,13 @@
   "portal:greenhouse:NiCE": {
    "ok": 1,
    "failed": 0,
-   "jobs": 57,
+   "jobs": 60,
    "errors": []
   },
   "portal:smartrecruiters:NielsenIQ": {
    "ok": 1,
    "failed": 0,
-   "jobs": 75,
+   "jobs": 74,
    "errors": []
   },
   "portal:ashby:Nivoda": {
@@ -1413,7 +1383,7 @@
   "portal:ashby:Openai": {
    "ok": 1,
    "failed": 0,
-   "jobs": 104,
+   "jobs": 105,
    "errors": []
   },
   "portal:workable:Origin 10x": {
@@ -1434,16 +1404,10 @@
    "jobs": 15,
    "errors": []
   },
-  "portal:lever:Pattern": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 9,
-   "errors": []
-  },
   "portal:lever:Paytm Payments Services": {
    "ok": 1,
    "failed": 0,
-   "jobs": 578,
+   "jobs": 579,
    "errors": []
   },
   "portal:smartrecruiters:PetroBot Technologies Pvt Ltd": {
@@ -1453,6 +1417,14 @@
    "errors": []
   },
   "portal:workday:Pfizer": {
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
+  },
+  "portal:workday:Philips": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
@@ -1483,7 +1455,7 @@
   "portal:ashby:Qlub": {
    "ok": 1,
    "failed": 0,
-   "jobs": 15,
+   "jobs": 16,
    "errors": []
   },
   "portal:greenhouse:Quantium": {
@@ -1519,7 +1491,7 @@
   "portal:greenhouse:Razorpay Software Private Limited": {
    "ok": 1,
    "failed": 0,
-   "jobs": 23,
+   "jobs": 22,
    "errors": []
   },
   "portal:workable:Rentokil Initial": {
@@ -1537,7 +1509,7 @@
   "portal:smartrecruiters:SAPITBusinessSysteme": {
    "ok": 1,
    "failed": 0,
-   "jobs": 80,
+   "jobs": 79,
    "errors": []
   },
   "portal:greenhouse:Sauce Labs Inc.": {
@@ -1549,7 +1521,7 @@
   "portal:keka:Scimplify": {
    "ok": 1,
    "failed": 0,
-   "jobs": 117,
+   "jobs": 116,
    "errors": []
   },
   "portal:smartrecruiters:ServiceNow": {
@@ -1605,7 +1577,7 @@
   "portal:smartrecruiters:SmithsGroup2": {
    "ok": 1,
    "failed": 0,
-   "jobs": 87,
+   "jobs": 88,
    "errors": []
   },
   "portal:keka:Stayvista": {
@@ -1635,7 +1607,7 @@
   "portal:keka:Teachmint": {
    "ok": 1,
    "failed": 0,
-   "jobs": 46,
+   "jobs": 50,
    "errors": []
   },
   "portal:keka:TechDome": {
@@ -1668,12 +1640,6 @@
    "jobs": 13,
    "errors": []
   },
-  "portal:keka:TransGanization": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 1,
-   "errors": []
-  },
   "portal:keka:TrueFan": {
    "ok": 1,
    "failed": 0,
@@ -1684,12 +1650,6 @@
    "ok": 1,
    "failed": 0,
    "jobs": 79,
-   "errors": []
-  },
-  "portal:lever:Unlimit": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 9,
    "errors": []
   },
   "portal:greenhouse:VML/WPP Enterprise Solutions": {
@@ -1704,10 +1664,16 @@
    "jobs": 59,
    "errors": []
   },
+  "portal:workable:Validus Risk Management": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 7,
+   "errors": []
+  },
   "portal:workable:Valsoft Corp": {
    "ok": 1,
    "failed": 0,
-   "jobs": 42,
+   "jobs": 41,
    "errors": []
   },
   "portal:lever:Veeva Systems": {
@@ -1725,25 +1691,19 @@
   "portal:greenhouse:WPP": {
    "ok": 1,
    "failed": 0,
-   "jobs": 118,
+   "jobs": 116,
    "errors": []
   },
   "portal:greenhouse:WPP Media": {
    "ok": 1,
    "failed": 0,
-   "jobs": 247,
-   "errors": []
-  },
-  "portal:workable:Wati Dot I O": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 8,
+   "jobs": 249,
    "errors": []
   },
   "portal:lever:Weekday (YC W21)": {
    "ok": 1,
    "failed": 0,
-   "jobs": 55,
+   "jobs": 58,
    "errors": []
   },
   "portal:ashby:Wisdom AI": {
@@ -1773,7 +1733,7 @@
   "portal:greenhouse:dunnhumby": {
    "ok": 1,
    "failed": 0,
-   "jobs": 26,
+   "jobs": 24,
    "errors": []
   },
   "portal:workable:xponentiate": {
@@ -1782,28 +1742,34 @@
    "jobs": 16,
    "errors": []
   },
-  "portal:workable:Validus Risk Management": {
+  "portal:greenhouse:Guidepoint": {
    "ok": 1,
    "failed": 0,
-   "jobs": 7,
+   "jobs": 34,
+   "errors": []
+  },
+  "portal:keka:Automios": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 38,
    "errors": []
   },
   "linkedin": {
    "ok": 123,
    "failed": 0,
-   "jobs": 294,
+   "jobs": 292,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 568,
+   "jobs": 519,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1056,
+   "jobs": 1060,
    "errors": []
   },
   "discovery:google": {
@@ -1815,13 +1781,13 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1332,
+   "jobs": 1495,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 33,
+   "jobs": 39,
    "errors": []
   },
   "instahyre": {
@@ -1839,108 +1805,118 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
+  },
+  "descriptions": {
+   "ok": 0,
+   "failed": 6,
+   "jobs": 0,
+   "errors": [
+    "Salesforce Senior Technical Consultant -Migration-Marketing Cloud: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Salesforce Cloud Account Executive - Marketing cloud, BFSI: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Salesforce Agentforce and Data360 Consumption Lead: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 10,
-  "queries_failed": 14,
-  "results": 84,
-  "ats_links": 44,
-  "tenants_found": 40,
-  "skipped_known": 11,
-  "skipped_recent": 24,
+  "queries_run": 13,
+  "queries_failed": 12,
+  "results": 87,
+  "ats_links": 51,
+  "tenants_found": 42,
+  "skipped_known": 8,
+  "skipped_recent": 26,
   "added": [
-   "Validus Risk Management (workable:validus-risk-management)"
+   "Guidepoint (greenhouse:guidepoint)",
+   "Automios (keka:automios)"
   ],
   "errors": [
-   "site:jobs.smartrecruiters.com (\"Generalist\" OR \"Business Man\u2026: DDGSException: No results found.",
-   "site:recruitee.com (\"Generalist\" OR \"Business Manager\") (\"Gu\u2026: DDGSException: No results found.",
-   "site:keka.com/careers (\"Generalist\" OR \"Business Manager\") (\u2026: DDGSException: No results found."
+   "site:apply.workable.com (\"Strategic Initiatives\" OR \"Special\u2026: DDGSException: No results found.",
+   "site:jobs.smartrecruiters.com (\"Strategic Initiatives\" OR \"S\u2026: DDGSException: No results found.",
+   "site:recruitee.com (\"Strategic Initiatives\" OR \"Special Proj\u2026: DDGSException: No results found."
   ],
   "stopped_early": true,
   "vetting": {
-   "checked": 4,
-   "kept": 1,
+   "checked": 8,
+   "kept": 2,
    "unreadable": 0,
    "no_matching_role": [
-    "NUVACORE",
-    "Fluxon",
-    "Zinnia"
+    "VRChat",
+    "Aleph",
+    "Galaxy",
+    "SGS",
+    "Litellm",
+    "Shaper"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 19,
-  "linkedin": 68,
-  "iimjobs": 30
+  "careers portal": 13,
+  "linkedin": 71,
+  "iimjobs": 10
  },
- "linkedin_detail_blocked": true,
+ "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 17,
+  "got_429": 40,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 8509,
-   "after_filters": 1152,
-   "kept_new": 56
+   "raw": 8319,
+   "after_filters": 1179,
+   "kept_new": 46
   },
   "linkedin": {
-   "raw": 862,
-   "after_filters": 407,
-   "kept_new": 44
+   "raw": 811,
+   "after_filters": 358,
+   "kept_new": 40
   },
   "indeed": {
-   "raw": 1056,
-   "after_filters": 439,
-   "kept_new": 7
+   "raw": 1060,
+   "after_filters": 424,
+   "kept_new": 3
   },
   "iimjobs": {
-   "raw": 1332,
-   "after_filters": 138,
-   "kept_new": 17
+   "raw": 1495,
+   "after_filters": 157,
+   "kept_new": 3
   },
   "hirist": {
-   "raw": 33,
-   "after_filters": 7
+   "raw": 39,
+   "after_filters": 8
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Primelis Wellness",
-   "Taksheela Institute Of Education",
-   "JSW Sports Pvt Ltd",
-   "VIRTUOS",
-   "Alltex Exim Pvt. Ltd.",
-   "Self-employed",
-   "Philips",
-   "Kimirica",
-   "OneMile",
-   "GoMechanic",
-   "Walk In Solutions",
-   "Johnson & Johnson",
-   "Mobisy Technologies",
-   "PanIIT Alumni Reach for Jharkhand Foundation",
-   "Winner Brands",
-   "Bandhoo Solutions and Services Pvt Ltd"
+   "Blue Tea India",
+   "Satya Retail",
+   "NiryatSetu",
+   "LifeCell International Pvt.Ltd",
+   "Arise TechGlobal",
+   "Rishihood University",
+   "CREDMANTRA",
+   "Ecog Core Technologies",
+   "TGHCO HEALTH SUPPORT SERVICES PRIVATE LIMITED",
+   "Antino",
+   "Vedantu Innovations Pvt. Ltd",
+   "CAREERPAGE"
   ],
   "with_portal": 34
  },
  "counts": {
-  "raw": 11792,
-  "after_filters": 2143,
-  "judged": 445,
-  "kept": 124,
-  "duplicates_folded": 38,
-  "on_dashboard": 1275,
+  "raw": 11724,
+  "after_filters": 2126,
+  "judged": 399,
+  "kept": 92,
+  "duplicates_folded": 35,
+  "on_dashboard": 1320,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 401
+   "auto": 402
   }
  }
 }
