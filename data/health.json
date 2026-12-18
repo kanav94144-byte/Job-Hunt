@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 82,
+   "jobs": 84,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -57,16 +57,14 @@
   "portal:google:Google": {
    "ok": 1,
    "failed": 0,
-   "jobs": 160,
+   "jobs": 159,
    "errors": []
   },
   "portal:workday:Walmart": {
-   "ok": 0,
-   "failed": 1,
-   "jobs": 0,
-   "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
-   ]
+   "ok": 1,
+   "failed": 0,
+   "jobs": 178,
+   "errors": []
   },
   "portal:workday:Visa": {
    "ok": 0,
@@ -115,7 +113,7 @@
   "portal:makemytrip:MakeMyTrip": {
    "ok": 1,
    "failed": 0,
-   "jobs": 57,
+   "jobs": 55,
    "errors": []
   },
   "portal:keka:SolarSquare": {
@@ -195,7 +193,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:amazon:Amazon": {
@@ -205,17 +203,19 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 75,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Adobe": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Zepto": {
@@ -261,7 +261,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -415,7 +415,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -467,7 +467,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:MoEngage": {
@@ -829,7 +829,7 @@
   "portal:smartrecruiters:AECOM2": {
    "ok": 1,
    "failed": 0,
-   "jobs": 413,
+   "jobs": 417,
    "errors": []
   },
   "portal:ashby:AKOMI": {
@@ -861,7 +861,7 @@
   "portal:ashby:Airwallex": {
    "ok": 1,
    "failed": 0,
-   "jobs": 200,
+   "jobs": 201,
    "errors": []
   },
   "portal:greenhouse:AlphaSense": {
@@ -887,14 +887,8 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://theapexgroup.wd3.myworkdayjobs.com/wday/cxs/theapexgroup/apexgroupcareers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
-  },
-  "portal:greenhouse:Arcesium LLC": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 16,
-   "errors": []
   },
   "portal:workable:Articore Group": {
    "ok": 1,
@@ -914,10 +908,10 @@
    "jobs": 108,
    "errors": []
   },
-  "portal:workable:BLAST": {
+  "portal:keka:Automios": {
    "ok": 1,
    "failed": 0,
-   "jobs": 3,
+   "jobs": 38,
    "errors": []
   },
   "portal:workable:Bask Health 1": {
@@ -937,7 +931,7 @@
   "portal:workable:Biffa Waste Services": {
    "ok": 1,
    "failed": 0,
-   "jobs": 115,
+   "jobs": 112,
    "errors": []
   },
   "portal:keka:Biofuelcircle": {
@@ -1134,6 +1128,12 @@
    "jobs": 37,
    "errors": []
   },
+  "portal:greenhouse:Guidepoint": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 34,
+   "errors": []
+  },
   "portal:smartrecruiters:HMGroup": {
    "ok": 1,
    "failed": 0,
@@ -1155,7 +1155,7 @@
   "portal:ashby:Headout": {
    "ok": 1,
    "failed": 0,
-   "jobs": 8,
+   "jobs": 7,
    "errors": []
   },
   "portal:greenhouse:IMC": {
@@ -1167,7 +1167,7 @@
   "portal:smartrecruiters:INDEGENELIMITED": {
    "ok": 1,
    "failed": 0,
-   "jobs": 25,
+   "jobs": 24,
    "errors": []
   },
   "portal:keka:Infra360": {
@@ -1317,13 +1317,13 @@
   "portal:keka:Mosaic Wellness": {
    "ok": 1,
    "failed": 0,
-   "jobs": 38,
+   "jobs": 37,
    "errors": []
   },
   "portal:keka:Mosaicwellness": {
    "ok": 1,
    "failed": 0,
-   "jobs": 38,
+   "jobs": 37,
    "errors": []
   },
   "portal:workable:Mythwright": {
@@ -1383,7 +1383,7 @@
   "portal:ashby:Openai": {
    "ok": 1,
    "failed": 0,
-   "jobs": 105,
+   "jobs": 107,
    "errors": []
   },
   "portal:workable:Origin 10x": {
@@ -1536,12 +1536,6 @@
    "jobs": 14,
    "errors": []
   },
-  "portal:ashby:SigNoz": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 16,
-   "errors": []
-  },
   "portal:smartrecruiters:SikaAG": {
    "ok": 1,
    "failed": 0,
@@ -1583,7 +1577,7 @@
   "portal:keka:Stayvista": {
    "ok": 1,
    "failed": 0,
-   "jobs": 99,
+   "jobs": 100,
    "errors": []
   },
   "portal:keka:Swageazy": {
@@ -1619,7 +1613,7 @@
   "portal:recruitee:Tgs": {
    "ok": 1,
    "failed": 0,
-   "jobs": 109,
+   "jobs": 110,
    "errors": []
   },
   "portal:keka:The/Nudge": {
@@ -1697,13 +1691,13 @@
   "portal:greenhouse:WPP Media": {
    "ok": 1,
    "failed": 0,
-   "jobs": 249,
+   "jobs": 254,
    "errors": []
   },
   "portal:lever:Weekday (YC W21)": {
    "ok": 1,
    "failed": 0,
-   "jobs": 58,
+   "jobs": 57,
    "errors": []
   },
   "portal:ashby:Wisdom AI": {
@@ -1733,7 +1727,7 @@
   "portal:greenhouse:dunnhumby": {
    "ok": 1,
    "failed": 0,
-   "jobs": 24,
+   "jobs": 13,
    "errors": []
   },
   "portal:workable:xponentiate": {
@@ -1742,34 +1736,28 @@
    "jobs": 16,
    "errors": []
   },
-  "portal:greenhouse:Guidepoint": {
+  "portal:lever:Nium": {
    "ok": 1,
    "failed": 0,
-   "jobs": 34,
-   "errors": []
-  },
-  "portal:keka:Automios": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 38,
+   "jobs": 23,
    "errors": []
   },
   "linkedin": {
    "ok": 123,
    "failed": 0,
-   "jobs": 292,
+   "jobs": 226,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 519,
+   "jobs": 668,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1060,
+   "jobs": 1084,
    "errors": []
   },
   "discovery:google": {
@@ -1781,13 +1769,13 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 1495,
+   "jobs": 1053,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 39,
+   "jobs": 29,
    "errors": []
   },
   "instahyre": {
@@ -1808,115 +1796,108 @@
   },
   "descriptions": {
    "ok": 0,
-   "failed": 6,
+   "failed": 2,
    "jobs": 0,
    "errors": [
-    "Salesforce Senior Technical Consultant -Migration-Marketing Cloud: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Salesforce Cloud Account Executive - Marketing cloud, BFSI: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Salesforce Agentforce and Data360 Consumption Lead: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "Walmart STAFF, TECHNICAL PROGRAM MANAGER: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Walmart (IND) Manager, Administrative Support: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 13,
-  "queries_failed": 12,
-  "results": 87,
-  "ats_links": 51,
-  "tenants_found": 42,
-  "skipped_known": 8,
+  "queries_run": 17,
+  "queries_failed": 13,
+  "results": 119,
+  "ats_links": 68,
+  "tenants_found": 47,
+  "skipped_known": 16,
   "skipped_recent": 26,
   "added": [
-   "Guidepoint (greenhouse:guidepoint)",
-   "Automios (keka:automios)"
+   "Nium (lever:nium)"
   ],
   "errors": [
-   "site:apply.workable.com (\"Strategic Initiatives\" OR \"Special\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Strategic Initiatives\" OR \"Special P\u2026: DDGSException: No results found.",
    "site:jobs.smartrecruiters.com (\"Strategic Initiatives\" OR \"S\u2026: DDGSException: No results found.",
-   "site:recruitee.com (\"Strategic Initiatives\" OR \"Special Proj\u2026: DDGSException: No results found."
+   "site:keka.com/careers (\"Strategic Initiatives\" OR \"Special P\u2026: DDGSException: No results found."
   ],
-  "stopped_early": true,
+  "stopped_early": false,
   "vetting": {
-   "checked": 8,
-   "kept": 2,
+   "checked": 5,
+   "kept": 1,
    "unreadable": 0,
    "no_matching_role": [
-    "VRChat",
-    "Aleph",
-    "Galaxy",
-    "SGS",
-    "Litellm",
-    "Shaper"
+    "Amantya",
+    "Fullscript",
+    "MATTE PROJECTS",
+    "ShipBob, Inc."
    ]
   }
  },
  "descriptions": {
-  "careers portal": 13,
-  "linkedin": 71,
-  "iimjobs": 10
+  "careers portal": 11,
+  "linkedin": 62,
+  "iimjobs": 4
  },
- "linkedin_detail_blocked": false,
+ "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 40,
+  "got_429": 12,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 8319,
-   "after_filters": 1179,
-   "kept_new": 46
+   "raw": 8404,
+   "after_filters": 1152,
+   "kept_new": 43
   },
   "linkedin": {
-   "raw": 811,
-   "after_filters": 358,
-   "kept_new": 40
+   "raw": 894,
+   "after_filters": 449,
+   "kept_new": 30
   },
   "indeed": {
-   "raw": 1060,
-   "after_filters": 424,
-   "kept_new": 3
+   "raw": 1084,
+   "after_filters": 437,
+   "kept_new": 6
   },
   "iimjobs": {
-   "raw": 1495,
-   "after_filters": 157,
-   "kept_new": 3
+   "raw": 1053,
+   "after_filters": 164,
+   "kept_new": 1
   },
   "hirist": {
-   "raw": 39,
+   "raw": 29,
    "after_filters": 8
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Blue Tea India",
-   "Satya Retail",
-   "NiryatSetu",
-   "LifeCell International Pvt.Ltd",
-   "Arise TechGlobal",
-   "Rishihood University",
-   "CREDMANTRA",
-   "Ecog Core Technologies",
-   "TGHCO HEALTH SUPPORT SERVICES PRIVATE LIMITED",
-   "Antino",
-   "Vedantu Innovations Pvt. Ltd",
-   "CAREERPAGE"
+   "Timeweb Target Private Limited",
+   "URPopular - Influencer Marketing Co",
+   "Interex Arch Designs  Pvt. Ltd.",
+   "Finovista",
+   "Threatcop",
+   "IDfy",
+   "Casa Grande PropCare",
+   "Cummins",
+   "CARE ON CALL"
   ],
   "with_portal": 34
  },
  "counts": {
-  "raw": 11724,
-  "after_filters": 2126,
-  "judged": 399,
-  "kept": 92,
-  "duplicates_folded": 35,
-  "on_dashboard": 1320,
+  "raw": 11464,
+  "after_filters": 2210,
+  "judged": 240,
+  "kept": 80,
+  "duplicates_folded": 34,
+  "on_dashboard": 1351,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 402
+   "auto": 401
   }
  }
 }
