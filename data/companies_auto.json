@@ -195,7 +195,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 234,
+  "hits": 235,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -314,6 +314,15 @@
   ],
   "last_hit": "2026-12-19"
  },
+ "Ara Lumiere": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Brand Strategy and Merchandising Manager"
+  ],
+  "last_hit": "2026-12-19"
+ },
  "Arise TechGlobal": {
   "first_seen": "2026-12-18",
   "hits": 1,
@@ -340,21 +349,6 @@
    "Product Manager | EdTech & AI Innovation"
   ],
   "last_hit": "2026-12-19"
- },
- "Articore Group": {
-  "first_seen": "2026-12-04",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Brand Manager"
-  ],
-  "last_hit": "2026-12-07",
-  "ats": {
-   "type": "workable",
-   "tenant": "articore-group",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "Asian Paints": {
   "first_seen": "2026-12-15",
@@ -524,15 +518,6 @@
   },
   "via": "ats-dork"
  },
- "BitScale": {
-  "first_seen": "2026-11-27",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "Sales Manager - B2B SaaS"
-  ],
-  "last_hit": "2026-12-07"
- },
  "Black Turtle": {
   "first_seen": "2026-12-09",
   "hits": 1,
@@ -577,21 +562,6 @@
    "Program Manager - Product Management"
   ],
   "last_hit": "2026-12-14"
- },
- "Brandstory": {
-  "first_seen": "2026-12-03",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Marketing & Partnerships Manager"
-  ],
-  "last_hit": "2026-12-07",
-  "ats": {
-   "type": "keka",
-   "tenant": "brandstory",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "Bridgestone": {
   "first_seen": "2026-12-08",
@@ -674,7 +644,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 63,
+  "hits": 64,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -927,7 +897,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 134,
+  "hits": 135,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -941,6 +911,15 @@
    "harvested": true
   },
   "via": "ats-dork"
+ },
+ "Deservely Technologies": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Product Owner / Program Manager – Digital Transformation"
+  ],
+  "last_hit": "2026-12-19"
  },
  "Digitide": {
   "first_seen": "2026-12-08",
@@ -1012,15 +991,6 @@
   ],
   "last_hit": "2026-12-11"
  },
- "EVERSANA": {
-  "first_seen": "2026-12-06",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Associate Consultant-HTA"
-  ],
-  "last_hit": "2026-12-07"
- },
  "EXL": {
   "first_seen": "2026-12-06",
   "hits": 2,
@@ -1038,6 +1008,21 @@
    "Program and Delivery Manager - AI and Data Delivery"
   ],
   "last_hit": "2026-12-16"
+ },
+ "Eccouncil": {
+  "first_seen": "2026-12-19",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Certification Operations Manager"
+  ],
+  "last_hit": "2026-12-19",
+  "ats": {
+   "type": "keka",
+   "tenant": "eccouncil",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Ecog Core Technologies": {
   "first_seen": "2026-12-18",
@@ -1211,6 +1196,23 @@
   },
   "via": "ats-dork"
  },
+ "Farfetch": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Loyalty & Customer Growth Manager",
+   "Senior Private Client Growth Manager",
+   "Senior Private Client Growth Manager"
+  ],
+  "last_hit": "2026-12-19",
+  "ats": {
+   "type": "lever",
+   "tenant": "farfetch",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Feathertouch Daycare": {
   "first_seen": "2026-12-17",
   "hits": 1,
@@ -1243,15 +1245,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "Firstprinciple Appsforbharat": {
-  "first_seen": "2026-11-30",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager - Quick Commerce"
-  ],
-  "last_hit": "2026-12-07"
  },
  "Fold8 Consulting": {
   "first_seen": "2026-12-19",
@@ -1327,7 +1320,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 69,
+  "hits": 71,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1606,12 +1599,12 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 49,
+  "hits": 50,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
   ],
-  "last_hit": "2026-12-16"
+  "last_hit": "2026-12-19"
  },
  "Innefu Labs": {
   "first_seen": "2026-12-09",
@@ -1753,21 +1746,6 @@
   ],
   "last_hit": "2026-12-18"
  },
- "Jagex Limited": {
-  "first_seen": "2026-12-02",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Strategy Manager"
-  ],
-  "last_hit": "2026-12-07",
-  "ats": {
-   "type": "workable",
-   "tenant": "jagex-limited",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Jakson Group": {
   "first_seen": "2026-12-14",
   "hits": 3,
@@ -1788,21 +1766,21 @@
  },
  "JioStar": {
   "first_seen": "2026-09-23",
-  "hits": 50,
+  "hits": 51,
   "band": "unknown",
   "titles": [
    "Senior Product Manager (Ads)"
   ],
-  "last_hit": "2026-12-18"
+  "last_hit": "2026-12-19"
  },
  "Johnson & Johnson": {
   "first_seen": "2026-12-18",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Technical Product Manager - Transfer Pricing & Inventory"
   ],
-  "last_hit": "2026-12-18"
+  "last_hit": "2026-12-19"
  },
  "Johnson & Johnson MedTech": {
   "first_seen": "2026-11-22",
@@ -1842,7 +1820,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 56,
+  "hits": 57,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -1944,21 +1922,6 @@
    "Consultant - Executive Search & Business Development"
   ],
   "last_hit": "2026-12-09"
- },
- "Laundryheap": {
-  "first_seen": "2026-12-06",
-  "hits": 4,
-  "band": "unknown",
-  "titles": [
-   "Affiliate & Partnerships Manager - CJ Specialist (D2C / On-Demand)"
-  ],
-  "last_hit": "2026-12-07",
-  "ats": {
-   "type": "workable",
-   "tenant": "laundryheap-2",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "LifeCell International Pvt.Ltd": {
   "first_seen": "2026-12-18",
@@ -2114,6 +2077,23 @@
    "Senior Product Manager"
   ],
   "last_hit": "2026-12-16"
+ },
+ "Marcura": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Category Manager - Towage",
+   "Category Manager - Towage",
+   "Marketing Operations Manager"
+  ],
+  "last_hit": "2026-12-19",
+  "ats": {
+   "type": "workable",
+   "tenant": "marcura",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Mars": {
   "first_seen": "2026-12-08",
@@ -2531,7 +2511,7 @@
  },
  "NoBrokerHood": {
   "first_seen": "2026-12-02",
-  "hits": 11,
+  "hits": 12,
   "band": "unknown",
   "titles": [
    "Regional Manager - Brand Partnerships"
@@ -2721,7 +2701,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 542,
+  "hits": 553,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2889,7 +2869,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 49,
+  "hits": 50,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -3096,26 +3076,9 @@
   ],
   "last_hit": "2026-12-15"
  },
- "SAP Fioneer": {
-  "first_seen": "2026-12-02",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "Business Module Expert - Banking Functional Consultant-Bangalore, India",
-   "Business Module Expert- Banking Technical Consultant- Bangalore, India",
-   "Engagement Lead - Core Banking & Payments Transformation"
-  ],
-  "last_hit": "2026-12-07",
-  "ats": {
-   "type": "workable",
-   "tenant": "fioneer",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 59,
+  "hits": 60,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3129,6 +3092,15 @@
    "country": "in"
   },
   "via": "ats-dork"
+ },
+ "SCALAR": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Operations Manager"
+  ],
+  "last_hit": "2026-12-19"
  },
  "SHYAMOLI (Shyamoli Paribahan Private Limited)": {
   "first_seen": "2026-12-11",
@@ -3299,12 +3271,12 @@
  },
  "Siemens": {
   "first_seen": "2026-11-16",
-  "hits": 7,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "Senior Manager - Business Development"
   ],
-  "last_hit": "2026-12-11"
+  "last_hit": "2026-12-19"
  },
  "Sigmoid": {
   "first_seen": "2026-12-15",
@@ -3934,6 +3906,15 @@
   ],
   "last_hit": "2026-12-09"
  },
+ "Vedantu": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Growth Manager – Offline BD Program Management / GTM"
+  ],
+  "last_hit": "2026-12-19"
+ },
  "Vedantu Innovations Pvt. Ltd": {
   "first_seen": "2026-12-18",
   "hits": 1,
@@ -3967,6 +3948,15 @@
    "Institutional Partnerships Manager"
   ],
   "last_hit": "2026-12-10"
+ },
+ "VodafoneZiggo": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "AGM-Sales Transformation"
+  ],
+  "last_hit": "2026-12-19"
  },
  "WCube": {
   "first_seen": "2026-12-16",
@@ -4224,7 +4214,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 6,
+  "hits": 7,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
