@@ -195,7 +195,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 235,
+  "hits": 236,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -417,6 +417,21 @@
   },
   "via": "ats-dork"
  },
+ "Avenircollective": {
+  "first_seen": "2026-12-19",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Senior Global Brand Manager"
+  ],
+  "last_hit": "2026-12-19",
+  "ats": {
+   "type": "recruitee",
+   "tenant": "avenircollective",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Axis My India": {
   "first_seen": "2026-12-03",
   "hits": 2,
@@ -579,6 +594,15 @@
   },
   "via": "ats-dork"
  },
+ "Buildesk": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Executive - B2B Sales"
+  ],
+  "last_hit": "2026-12-19"
+ },
  "Bunge": {
   "first_seen": "2026-12-13",
   "hits": 2,
@@ -644,7 +668,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 64,
+  "hits": 65,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -661,12 +685,12 @@
  },
  "Cargill": {
   "first_seen": "2026-12-10",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Strategic Agri & Trading Business Development Manager"
   ],
-  "last_hit": "2026-12-11"
+  "last_hit": "2026-12-19"
  },
  "Casa Grande PropCare": {
   "first_seen": "2026-12-18",
@@ -719,21 +743,6 @@
    "Senior Manager – Business Development & Technology Sales"
   ],
   "last_hit": "2026-12-19"
- },
- "Cloudstuff": {
-  "first_seen": "2026-12-07",
-  "hits": 4,
-  "band": "unknown",
-  "titles": [
-   "Performance Marketing Lead (Growth & Operations) - B.Tech"
-  ],
-  "last_hit": "2026-12-07",
-  "ats": {
-   "type": "workable",
-   "tenant": "cloudstuff",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "Cocoblu Retail": {
   "first_seen": "2026-12-16",
@@ -897,7 +906,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 135,
+  "hits": 136,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1320,7 +1329,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 71,
+  "hits": 73,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1820,7 +1829,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 57,
+  "hits": 58,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2035,12 +2044,12 @@
  },
  "MSD": {
   "first_seen": "2026-11-19",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Manager Strategic Forecasting"
   ],
-  "last_hit": "2026-12-13"
+  "last_hit": "2026-12-19"
  },
  "MXV Consulting": {
   "first_seen": "2026-12-15",
@@ -2181,15 +2190,6 @@
    "Strategic Supply Chain - Sourcing Manager (IND)"
   ],
   "last_hit": "2026-12-15"
- },
- "Milliman India": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Healthcare Consultant"
-  ],
-  "last_hit": "2026-12-08"
  },
  "Minderacraft": {
   "first_seen": "2026-12-07",
@@ -2560,15 +2560,6 @@
   },
   "via": "ats-dork"
  },
- "Olyv": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Program Manager at Founder's office"
-  ],
-  "last_hit": "2026-12-08"
- },
  "OneMile": {
   "first_seen": "2026-12-18",
   "hits": 1,
@@ -2701,7 +2692,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 553,
+  "hits": 564,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2770,15 +2761,6 @@
   ],
   "last_hit": "2026-12-14"
  },
- "PlayShifu": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Sales Manager – Growth & New Channels"
-  ],
-  "last_hit": "2026-12-08"
- },
  "Praxis Global Alliance": {
   "first_seen": "2026-12-08",
   "hits": 4,
@@ -2831,6 +2813,15 @@
   },
   "via": "ats-dork"
  },
+ "Property Finder": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Senior Product Manager - Growth"
+  ],
+  "last_hit": "2026-12-19"
+ },
  "Prozo": {
   "first_seen": "2026-12-16",
   "hits": 1,
@@ -2858,18 +2849,9 @@
   ],
   "last_hit": "2026-12-15"
  },
- "Pylon Management Consulting": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Enterprise Partnership Manager"
-  ],
-  "last_hit": "2026-12-08"
- },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 50,
+  "hits": 51,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2948,6 +2930,15 @@
    "harvested": true
   },
   "via": "ats-dork"
+ },
+ "Raheja Solar Food Processing": {
+  "first_seen": "2026-12-19",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Deputy Chief of Staff"
+  ],
+  "last_hit": "2026-12-19"
  },
  "Raise Financial Services": {
   "first_seen": "2026-12-03",
@@ -3078,7 +3069,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 60,
+  "hits": 61,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3908,7 +3899,7 @@
  },
  "Vedantu": {
   "first_seen": "2026-12-19",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Growth Manager – Offline BD Program Management / GTM"
@@ -4133,6 +4124,23 @@
   ],
   "last_hit": "2026-12-11"
  },
+ "Xcellink": {
+  "first_seen": "2026-12-19",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Account Delivery & Operations Manager (ADOM) - Network Infrastructure",
+   "Business Analyst (AL-FNC251007 004/01)",
+   "Business Development Manager/Executive (Bid & Tender) - ST-FNC230711 011/01"
+  ],
+  "last_hit": "2026-12-19",
+  "ats": {
+   "type": "workable",
+   "tenant": "xcellink",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Xoxoday": {
   "first_seen": "2026-12-10",
   "hits": 1,
@@ -4214,7 +4222,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 7,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
