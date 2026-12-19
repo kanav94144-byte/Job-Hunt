@@ -1,59 +1,56 @@
-# Job Hunt – 2026-12-18 19:12 UTC
+# Job Hunt – 2026-12-19 10:44 UTC
 
-**29 new roles today** · 1351 active on the dashboard
+**26 new roles today** · 1268 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 8404 | 1152 | 43 |
-| hirist | 29 | 8 | 0 |
-| iimjobs | 1053 | 164 | 1 |
-| indeed | 1084 | 437 | 6 |
-| linkedin | 894 | 449 | 30 |
+| careers portal | 8210 | 1115 | 37 |
+| hirist | 37 | 7 | 0 |
+| iimjobs | 1210 | 99 | 6 |
+| indeed | 1058 | 402 | 3 |
+| linkedin | 1571 | 647 | 29 |
 
-Auto-watchlist: 400 companies (34 with a readable portal) · added: Timeweb Target Private Limited, URPopular - Influencer Marketing Co, Interex Arch Designs  Pvt. Ltd., Finovista, Threatcop, IDfy, Casa Grande PropCare, Cummins, CARE ON CALL
+Auto-watchlist: 400 companies (35 with a readable portal) · added: Hydro Health, Clino Health Innovation, SciAstra, WorkIndia, ArivuPro, Fold8 Consulting, Crossing Hurdles, Innovapptive
 
-ATS search (ddgs): 17/440 queries run (13 failed), 47 portals seen, 1 new companies · Nium (lever:nium)
+ATS search (ddgs): 17/440 queries run (13 failed), 40 portals seen, 0 new companies
 
-## Tier A (11)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Finovista | AM / Manager – Partnerships & Strategy | Delhi | 4+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502070036) |
-| Interex Arch Designs  Pvt. Ltd. | Business Development Manager for Interior Contracting Company | Mumbai | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502510856) |
-| Umanist NA | Product Manager | Faridabad | 2+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502992105) |
-| Indegene | Associate Manager – Strategy & AI Solutions | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://careers.indegene.com/job/Bangalore-Associate-Manager-Strategy-&-AI-Solutions/62473644) |
-| URPopular - Influencer Marketing Co | Business Development Manager | Mumbai | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502560278) |
-| Casa Grande PropCare | Sales Manager / Business Development Manager | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.casagrandepropcare.com/careers/#) |
-| CARE ON CALL | Business Development Executive | India | 1-3 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://in.indeed.com/viewjob?jk=221429ce0f3d1b41) |
-| Cummins | Corporate Strategy Manager | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://cummins.jobs/AD4DBA48CC85423CB5A83726051ABF1C/job/) |
-| Timeweb Target Private Limited | App Growth & Operations Lead Manager | Jaipur | 3-6 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502972261) |
-| KPMG India | Assistant Manager_FS_IA & Controls_UK (Business) | Bengaluru | 4-6 yrs | Yes | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502978037) |
-| IDfy | Associate Product Manager 2 | Mumbai Metropolitan | 1-2 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503784488) |
-
-## Tier B (10)
+## Tier A (8)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| noon | Business Development Executive, Mid-Market - noon send | Gurugram | 1-2 yrs | – | ~₹16–26 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503985864) |
-| Deloitte USI | Analyst - - Hyderabad | Hyderabad | 1-3 yrs | – | ~₹16–24 LPA (est.) | [open](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-EA-GTLO-Digital-Production-Analyst/379048) |
-| Pine Labs | Lead Product Manager | Mumbai | not stated | – | ~₹36–55 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502508274) |
-| Adobe | Enterprise Sales Account Manager | Mumbai Metropolitan | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502922689) |
-| Clinikally | Brand & Organic Growth Specialist | Gurugram | not stated | – | ~₹10–18 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502926882) |
-| Visa | Senior Manager, Strategy & Operations, VCA (SEA) | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4495814349) |
-| Nium | Senior Manager – Financial Crime Strategy | Bengaluru | not stated | – | ~₹28–45 LPA (est.) | [open](https://jobs.lever.co/nium/2309faa6-a554-4a20-8cf2-174bafaddc8f) |
-| Nium | SVP - Business Development (APAC) | Singapore | not stated | – | not stated | [open](https://jobs.lever.co/nium/e7639547-dba6-4d9b-896b-faa785ccb549) |
-| Nium | Staff Product Manager  – Digital Assets | Bengaluru · Singapore | not stated | – | not stated | [open](https://jobs.lever.co/nium/5ad487ff-a571-46b6-b23f-b6bd23386211) |
-| Nium | Sr Product Manager - Payments Platform | Bengaluru | 3-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://jobs.lever.co/nium/1b8a2c56-d819-4fd9-8058-d0ecdce4fa12) |
+| Clino Health Innovation | Senior Manager – Business Development & Technology Sales | Bhubaneswar | not stated | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504332431) |
+| The Premier Consultants ( Recruitment Company ) | Chief of Staff - Product & Strategy with a Bank | Mumbai Metropolitan · Mumbai · Navi Mumbai · Thane | not stated | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504316980) |
+| Hydro Health | Business Development Manager | Mumbai | 3-7 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503366185) |
+| Innovapptive | Product Manager | India | 3-4 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://innovapptive.applytojob.com/apply/JbntPzH34z/Product-Manager?source=INDE&~) |
+| WorkIndia | Category & Growth Lead | Bengaluru | 4-6 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503958087) |
+| SciAstra | Business Development Manager ( Institutional Partnership ) | Pune | 3-6 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502937342) |
+| Clicktech Retail Private Limited | Business Development Manager | Bengaluru | 2-4 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/business-development-manager-iimmdiisb-1753797) |
+| ArivuPro | Product Manager | EdTech & AI Innovation | Bengaluru | 3-6 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503933856) |
 
-## Tier C (8)
+## Tier B (9)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Deconstruct | Assistant Quality Assurance Manager | Khopoli | 5-10 yrs | – | ~₹18–30 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503958448) |
-| Purplle | Cluster Manager | Pendurthi | not stated | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502504691) |
-| FirstCry | Picking Associate | Coimbatore | not stated | – | ~₹16–26 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504106683) |
-| Accenture Strategy | S&C GN - TS&T - Manager - Enterprise Advisory - EA | Mumbai Metropolitan · Bengaluru · Gurugram | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504122382) |
-| Delhivery | Senior Inside Sales Manager | India | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502521657) |
-| PwC India | AES Salesforce Technical Lead/Manager | Gurugram | not stated | – | ~₹38–58 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4485828087) |
-| VIRTUOS | Lead Consultant (Asana Sales & Solution Consulting) | India | 5-8 yrs | Yes | ~₹28–45 LPA (est.) | [open](https://plumjob.com/jobs/lead-consultant-asana-sales-solution-consulting) |
-| Megma Services | Senior Manager - Business Development | Thane · Mumbai | 5-9 yrs | – | ~₹28–45 LPA (est.) | [open](https://www.iimjobs.com/j/senior-manager-business-development-crm-loyalty-solutions-5-9-yrs-1753783) |
+| Airtribe | Program Manager (Edtech) | Bengaluru | 1-2 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503354302) |
+| Ramp | Organic Growth Lead, International | London | not stated | – | not stated | [open](https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648) |
+| Ramp | Paid Growth Lead, International | London | not stated | – | not stated | [open](https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b) |
+| CG-VAK Software & Exports | Associate - Strategy & Founder's Office | Noida | 3-7 yrs | – | ~₹10–20 LPA (est.) | [open](https://www.iimjobs.com/j/cg-vak-strategy-founders-office-associate-iit-1753794) |
+| Applied Materials | Manager, Programs & Business Operations | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4502526130) |
+| Crossing Hurdles | Business Development Manager | Gurugram | 4-5 yrs | – | ₹20–25 LPA | [open](https://www.iimjobs.com/j/business-development-manager-ai-services-aidata-annotation-1753840) |
+| Talentxo | Founder's Office Associate | Noida | 1-4 yrs | – | ₹20–25 LPA | [open](https://www.iimjobs.com/j/founders-office-associate-strategy-operations-top-7-iit-1753810) |
+| Fold8 Consulting | Consultant - Strategy | Pune · Bengaluru · Hyderabad | 3-8 yrs | – | ~₹10–20 LPA (est.) | [open](https://www.iimjobs.com/j/consultant-strategy-us-healthcare-1753798) |
+| PwC India | Exposure Management Transformation - Associate | Bengaluru East | 1+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4493841355) |
+
+## Tier C (9)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Archer | Strategy & Business Intelligence - Associate/Senior Associate | Mumbai Metropolitan | 5+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504322737) |
+| ADP | India Transformation Office 172795 | India | 5+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://click.appcast.io/t/sABWgLHjDujq7sV3bYvDCsppUnRYy2CI3b2R9l3BJbQ=) |
+| SG OASIS HR CONSULTANCY PVT LTD | Business Development Manager – B2B Sales (On-site & Off-site Catering)-Navi Mumbai/Mumbai | Mumbai | 5-10 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504340216) |
+| Microsoft | Salesperson | Ghazipur | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503312742) |
+| foodpanda | Regional Category Manager (Fresh) | Singapore | 5+ yrs | – | not stated | [open](https://www.linkedin.com/jobs/view/4478426745) |
+| Hindustan Unilever | Assistant Manager - Media Insights and Digital Transformation | Mumbai | 5+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502955698) |
+| PwC India | AWS Migration Specialist - Senior Associate | Bengaluru East | 4+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4459975305) |
+| PwC India | R&R_ TM Investigator – Associate – Bangalore | Bengaluru East | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4493857188) |
+| Alvarez & Marsal | Manager/Sr. Manager - Debt Advisory | Gurugram · Mumbai Metropolitan | not stated | – | ~₹45–75 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504127869) |
