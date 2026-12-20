@@ -67,10 +67,12 @@
    "errors": []
   },
   "portal:workday:Visa": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 98,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs"
+   ]
   },
   "portal:darwinbox:Tata 1mg": {
    "ok": 0,
@@ -135,10 +137,12 @@
    "errors": []
   },
   "portal:workday:Mastercard": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 86,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+   ]
   },
   "portal:lever:CRED": {
    "ok": 1,
@@ -177,17 +181,19 @@
    "errors": []
   },
   "portal:workday:PayPal": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 50,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs"
+   ]
   },
   "portal:workday:PwC India": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:amazon:Amazon": {
@@ -197,16 +203,20 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 68,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Adobe": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 55,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:darwinbox:Zepto": {
    "ok": 0,
@@ -251,7 +261,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -405,7 +415,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -457,7 +467,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:MoEngage": {
@@ -816,6 +826,12 @@
    "jobs": 66,
    "errors": []
   },
+  "portal:greenhouse:66degrees": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 8,
+   "errors": []
+  },
   "portal:smartrecruiters:AECOM2": {
    "ok": 1,
    "failed": 0,
@@ -877,7 +893,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://theapexgroup.wd3.myworkdayjobs.com/wday/cxs/theapexgroup/apexgroupcareers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:ashby:Atlys": {
@@ -1042,12 +1058,6 @@
    "jobs": 12,
    "errors": []
   },
-  "portal:lever:Fireworkhq": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 7,
-   "errors": []
-  },
   "portal:keka:Founderlink": {
    "ok": 1,
    "failed": 0,
@@ -1088,12 +1098,6 @@
    "jobs": 34,
    "errors": []
   },
-  "portal:smartrecruiters:HMGroup": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 109,
-   "errors": []
-  },
   "portal:workable:Hadley Designs": {
    "ok": 1,
    "failed": 0,
@@ -1115,7 +1119,7 @@
   "portal:smartrecruiters:INDEGENELIMITED": {
    "ok": 1,
    "failed": 0,
-   "jobs": 29,
+   "jobs": 31,
    "errors": []
   },
   "portal:workday:Ingram Micro": {
@@ -1248,6 +1252,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 184,
+   "errors": []
+  },
+  "portal:greenhouse:Nasdaq": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 26,
    "errors": []
   },
   "portal:keka:Neuralgo": {
@@ -1409,7 +1419,7 @@
   "portal:smartrecruiters:SAPITBusinessSysteme": {
    "ok": 1,
    "failed": 0,
-   "jobs": 77,
+   "jobs": 78,
    "errors": []
   },
   "portal:greenhouse:Sauce Labs Inc.": {
@@ -1427,7 +1437,7 @@
   "portal:lever:ShopBack": {
    "ok": 1,
    "failed": 0,
-   "jobs": 14,
+   "jobs": 15,
    "errors": []
   },
   "portal:smartrecruiters:SikaAG": {
@@ -1600,6 +1610,12 @@
    "jobs": 44,
    "errors": []
   },
+  "portal:darwinbox:Zydus Group": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 54,
+   "errors": []
+  },
   "portal:greenhouse:Zynga": {
    "ok": 1,
    "failed": 0,
@@ -1618,34 +1634,34 @@
    "jobs": 16,
    "errors": []
   },
-  "portal:greenhouse:66degrees": {
+  "portal:greenhouse:Redwood Software": {
    "ok": 1,
    "failed": 0,
-   "jobs": 8,
+   "jobs": 23,
    "errors": []
   },
-  "portal:greenhouse:Nasdaq": {
+  "portal:greenhouse:Zeta Global": {
    "ok": 1,
    "failed": 0,
-   "jobs": 26,
+   "jobs": 37,
    "errors": []
   },
   "linkedin": {
-   "ok": 118,
+   "ok": 123,
    "failed": 0,
-   "jobs": 144,
+   "jobs": 153,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 760,
+   "jobs": 1069,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 906,
+   "jobs": 880,
    "errors": []
   },
   "discovery:google": {
@@ -1657,13 +1673,13 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 862,
+   "jobs": 258,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 26,
+   "jobs": 9,
    "errors": []
   },
   "instahyre": {
@@ -1681,111 +1697,97 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
-  },
-  "descriptions": {
-   "ok": 0,
-   "failed": 38,
-   "jobs": 0,
-   "errors": [
-    "Adobe Group Manager, Global Customer Operations & Growth: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Adobe Manager, Firefly FDE: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Adobe Senior Technical Consultant: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 16,
-  "queries_failed": 14,
-  "results": 183,
-  "ats_links": 95,
-  "tenants_found": 70,
-  "skipped_known": 18,
-  "skipped_recent": 40,
+  "queries_run": 8,
+  "queries_failed": 6,
+  "results": 83,
+  "ats_links": 41,
+  "tenants_found": 38,
+  "skipped_known": 9,
+  "skipped_recent": 24,
   "added": [
-   "66degrees (greenhouse:66degrees)",
-   "Nasdaq (greenhouse:nasdaq)"
+   "Redwood Software (greenhouse:redwoodsoftware)",
+   "Zeta Global (greenhouse:zetaglobal)"
   ],
   "errors": [
-   "site:jobs.smartrecruiters.com (\"Program Manager\" OR \"Busines\u2026: DDGSException: No results found.",
-   "site:recruitee.com (\"Program Manager\" OR \"Business Operation\u2026: DDGSException: No results found.",
-   "site:keka.com/careers (\"Program Manager\" OR \"Business Operat\u2026: DDGSException: No results found."
+   "site:jobs.ashbyhq.com (\"D2C\" OR \"Direct to Consumer\") (\"Bang\u2026: DDGSException: No results found.",
+   "site:apply.workable.com (\"D2C\" OR \"Direct to Consumer\") (\"Ba\u2026: DDGSException: No results found.",
+   "site:jobs.smartrecruiters.com (\"D2C\" OR \"Direct to Consumer\"\u2026: DDGSException: No results found."
   ],
-  "stopped_early": false,
+  "stopped_early": true,
   "vetting": {
-   "checked": 12,
+   "checked": 5,
    "kept": 2,
-   "unreadable": 1,
+   "unreadable": 0,
    "no_matching_role": [
-    "Lambda",
-    "Destinusgroup",
-    "Acquia",
-    "Socure",
-    "MUI",
-    "Saalex",
-    "VIGILINT",
-    "\u200eConnectWise",
-    "Vanna Health, Inc"
+    "Digitals",
+    "TechOp Solutions International",
+    "Quintessential"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 12,
-  "linkedin": 54,
-  "iimjobs": 2
+  "careers portal": 9,
+  "linkedin": 73,
+  "iimjobs": 1
  },
  "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 27,
+  "got_429": 17,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 8443,
-   "after_filters": 1140,
-   "kept_new": 74
+   "raw": 8088,
+   "after_filters": 1071,
+   "kept_new": 37
   },
   "linkedin": {
-   "raw": 904,
-   "after_filters": 356,
-   "kept_new": 21
+   "raw": 1222,
+   "after_filters": 412,
+   "kept_new": 31
   },
   "indeed": {
-   "raw": 906,
-   "after_filters": 315,
-   "kept_new": 1
+   "raw": 880,
+   "after_filters": 299
   },
   "iimjobs": {
-   "raw": 862,
+   "raw": 258,
    "after_filters": 34,
    "kept_new": 1
   },
   "hirist": {
-   "raw": 26,
+   "raw": 9,
    "after_filters": 1
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Zydus Group",
-   "Medico Sattva Healthcare",
-   "LokationIQ",
-   "EME",
-   "Quikkred",
-   "TELUS Digital"
+   "r3 Consultant",
+   "Kalamandir Jewellers",
+   "A leading Finance Consulting Firm",
+   "Aaroham Overseas",
+   "UAV GEO SOLUTIONS OPC PRIVATE LIMITED",
+   "Asian Hires",
+   "Kroll",
+   "WorkPods.ai",
+   "Merck Group"
   ],
   "with_portal": 35
  },
  "counts": {
-  "raw": 11141,
-  "after_filters": 1846,
-  "judged": 371,
-  "kept": 97,
-  "duplicates_folded": 37,
-  "on_dashboard": 1321,
+  "raw": 10457,
+  "after_filters": 1817,
+  "judged": 192,
+  "kept": 69,
+  "duplicates_folded": 35,
+  "on_dashboard": 1307,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,

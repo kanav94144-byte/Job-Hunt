@@ -1,44 +1,45 @@
-# Job Hunt – 2026-12-20 15:48 UTC
+# Job Hunt – 2026-12-20 18:52 UTC
 
-**14 new roles today** · 1321 active on the dashboard
+**15 new roles today** · 1307 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 8443 | 1140 | 74 |
-| hirist | 26 | 1 | 0 |
-| iimjobs | 862 | 34 | 1 |
-| indeed | 906 | 315 | 1 |
-| linkedin | 904 | 356 | 21 |
+| careers portal | 8088 | 1071 | 37 |
+| hirist | 9 | 1 | 0 |
+| iimjobs | 258 | 34 | 1 |
+| indeed | 880 | 299 | 0 |
+| linkedin | 1222 | 412 | 31 |
 
-Auto-watchlist: 400 companies (35 with a readable portal) · added: Zydus Group, Medico Sattva Healthcare, LokationIQ, EME, Quikkred, TELUS Digital
+Auto-watchlist: 400 companies (35 with a readable portal) · added: r3 Consultant, Kalamandir Jewellers, A leading Finance Consulting Firm, Aaroham Overseas, UAV GEO SOLUTIONS OPC PRIVATE LIMITED, Asian Hires, Kroll, WorkPods.ai, Merck Group
 
-ATS search (ddgs): 16/440 queries run (14 failed), 70 portals seen, 2 new companies · 66degrees (greenhouse:66degrees), Nasdaq (greenhouse:nasdaq)
+ATS search (ddgs): 8/440 queries run (6 failed), 38 portals seen, 2 new companies · Redwood Software (greenhouse:redwoodsoftware), Zeta Global (greenhouse:zetaglobal) · STOPPED EARLY (search engine limiting us)
 
-## Tier A (6)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Quikkred | Business Development Executive | Delhi | 2-5 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503369615) |
-| Medico Sattva Healthcare | International Business Development Executive | Faridabad | not stated | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503608386) |
-| LokationIQ | Retail Expansion Strategy Consultant | Noida | 4-6 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503606212) |
-| Zydus Group | Global Portfolio Management & Business Development (US Market) | Ahmedabad | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504322866) |
-| LokationIQ | Business Development Associate | Greater Delhi | 0-2 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502433446) |
-| EME | Business Development Executive | Kochi | 1+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503343637) |
-
-## Tier B (5)
+## Tier A (7)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Nasdaq | Senior Presales Solution Consultant – Regulatory Reporting (RegTech) | London, Hybrid | London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/nasdaq/jobs/4536203009) |
-| Nasdaq | IR Product Strategy Lead (AI and Data) | London | not stated | – | not stated | [open](https://job-boards.greenhouse.io/nasdaq/jobs/4536249009) |
-| Nasdaq | Business Development Representative, MEA | Dubai | 2+ yrs | – | not stated | [open](https://job-boards.greenhouse.io/nasdaq/jobs/4544268009) |
-| Expertrons | Regional sales Manager [B2B sales] | Mumbai Metropolitan | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502589421) |
-| 66degrees | Microstrategy Administrator | India | 3-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://job-boards.greenhouse.io/66degrees/jobs/6263905004) |
+| Kalamandir Jewellers | Executive Assistant to the MD – Strategy & Financial Transformation (CA + MBA) | Surat | 4-5 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502829552) |
+| A leading Finance Consulting Firm | Business Development Manager | Pune | 3-7 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502831153) |
+| Aaroham Overseas | Business Development Manager - Overseas Manpower Recruitment | Noida | 3-7 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502813544) |
+| CIEL HR | Category Manager - Fire System | Gurugram | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503618422) |
+| WorkPods.ai | Content Innovation Strategist | Gurugram | 1-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503352983) |
+| UAV GEO SOLUTIONS OPC PRIVATE LIMITED | Business Development Manager – Institutional, Government & Defence Sales | Noida | 3-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502590244) |
+| Asian Hires | Business Development Manager - Real Estate | Gurugram | 4-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503337970) |
 
-## Tier C (3)
+## Tier B (3)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Accenture Strategy | GN-I&E-Chemicals&Natural Resources-Data AI-Consultant | Gurugram | 5-10 yrs | Yes | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503613185) |
-| Google | Strategy and Operations Senior Associate, gTech Ads Programs | Gurugram | 5+ yrs | – | ~₹20–32 LPA (est.) | [open](https://www.google.com/about/careers/applications/jobs/results/108233340464571078-live-solutions-consultant) |
-| Visa | Practice Management Lead | In Mumbai | not stated | – | ~₹45–75 LPA (est.) | [open](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Practice-Management-Lead_REF091568W) |
+| Accenture Strategy | AADC-Industry & Function-AI & Data-Retail-Associate Manager 3 | Gurugram | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503398656) |
+| SAPITBusinessSysteme | Project Senior Consultant | Bangalore Campus | not stated | – | ~₹18–32 LPA (est.) | [open](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168044569-project-senior-consultant) |
+| PwC India | Gen AI & GCP - Senior Associate | Bengaluru East | 4+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4477372995) |
+
+## Tier C (5)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Delhivery | Assistant Team Lead – Last Mile Operations | Bakhtiyarpur | not stated | – | ~₹38–60 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4502834282) |
+| PwC India | Business and Functional - Associate | Bengaluru East | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4494261293) |
+| Tranquelent | Business Development Manager (Staffing & Recruitment) | Bengaluru | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503338646) |
+| AMW Vacay | Business Development Manager – Corporate Travel Management | Greater Coimbatore | 5-10 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503986077) |
+| TikTok | APAC Partnerships Strategy & Operations Manager (12-month contract) (Third-Party Associate) | Singapore | 5+ yrs | – | not stated | [open](https://www.linkedin.com/jobs/view/4503380583) |
