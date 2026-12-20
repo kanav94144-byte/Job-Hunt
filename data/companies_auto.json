@@ -1,4 +1,19 @@
 {
+ "66degrees": {
+  "first_seen": "2026-12-20",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Microstrategy Administrator"
+  ],
+  "last_hit": "2026-12-20",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "66degrees",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "A Premium Fitness Company": {
   "first_seen": "2026-12-17",
   "hits": 1,
@@ -195,7 +210,7 @@
  },
  "Airwallex": {
   "first_seen": "2026-10-05",
-  "hits": 237,
+  "hits": 238,
   "band": "unknown",
   "titles": [
    "Manager, Revenue Strategy, SG"
@@ -668,7 +683,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 66,
+  "hits": 67,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -915,7 +930,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 137,
+  "hits": 138,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -999,6 +1014,15 @@
    "Group Product Manager, Payments APAC"
   ],
   "last_hit": "2026-12-11"
+ },
+ "EME": {
+  "first_seen": "2026-12-20",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Executive"
+  ],
+  "last_hit": "2026-12-20"
  },
  "EVCure": {
   "first_seen": "2026-12-11",
@@ -1166,12 +1190,12 @@
  },
  "Expertrons": {
   "first_seen": "2026-11-12",
-  "hits": 6,
+  "hits": 7,
   "band": "unknown",
   "titles": [
    "Business Co-founder"
   ],
-  "last_hit": "2026-12-16"
+  "last_hit": "2026-12-20"
  },
  "Export Genius": {
   "first_seen": "2026-12-08",
@@ -1258,21 +1282,6 @@
   ],
   "last_hit": "2026-12-18"
  },
- "Fireworkhq": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Chief of Staff (Office of the CBO)"
-  ],
-  "last_hit": "2026-12-08",
-  "ats": {
-   "type": "lever",
-   "tenant": "fireworkhq",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Fold8 Consulting": {
   "first_seen": "2026-12-19",
   "hits": 1,
@@ -1347,7 +1356,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 75,
+  "hits": 77,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1370,15 +1379,6 @@
    "Manager Strategic Initiatives"
   ],
   "last_hit": "2026-12-10"
- },
- "Gnani Innovations": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Growth Marketing Manager"
-  ],
-  "last_hit": "2026-12-08"
  },
  "GoMechanic": {
   "first_seen": "2026-12-18",
@@ -1449,24 +1449,6 @@
    "Product Owner"
   ],
   "last_hit": "2026-12-17"
- },
- "HMGroup": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "PRODUCT MERCHANDISING LEAD ",
-   "People Generalist"
-  ],
-  "last_hit": "2026-12-08",
-  "ats": {
-   "type": "smartrecruiters",
-   "tenant": "HMGroup",
-   "harvested": true,
-   "company_id": "HMGroup",
-   "country": "in"
-  },
-  "via": "ats-dork"
  },
  "Hadley Designs": {
   "first_seen": "2026-12-16",
@@ -1709,15 +1691,6 @@
   ],
   "last_hit": "2026-12-18"
  },
- "Intileo Technologies": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Consultant - Sales"
-  ],
-  "last_hit": "2026-12-08"
- },
  "Intoglo": {
   "first_seen": "2026-12-15",
   "hits": 1,
@@ -1828,7 +1801,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 59,
+  "hits": 60,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -1894,24 +1867,6 @@
    "Founder's Office - BIM & Construction Data Partnerships"
   ],
   "last_hit": "2026-12-17"
- },
- "LOCON SOLUTIONS PRIVATE LIMITED": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Manager - Business Strategy"
-  ],
-  "last_hit": "2026-12-08"
- },
- "LS Digital Group": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Associate Product Manager"
-  ],
-  "last_hit": "2026-12-08"
  },
  "Ladder of Changes": {
   "first_seen": "2026-12-16",
@@ -1998,6 +1953,16 @@
   },
   "via": "ats-dork"
  },
+ "LokationIQ": {
+  "first_seen": "2026-12-20",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Retail Expansion Strategy Consultant",
+   "Business Development Associate"
+  ],
+  "last_hit": "2026-12-20"
+ },
  "MAVEN SILICON": {
   "first_seen": "2026-12-11",
   "hits": 0,
@@ -2043,7 +2008,7 @@
  },
  "MSD": {
   "first_seen": "2026-11-19",
-  "hits": 7,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "Manager Strategic Forecasting"
@@ -2058,15 +2023,6 @@
    "Consultant"
   ],
   "last_hit": "2026-12-15"
- },
- "Madverse Music Group": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Manager - Editorial & Marketing Partnerships, PR & Radio"
-  ],
-  "last_hit": "2026-12-08"
  },
  "Mahindra & Mahindra Ltd": {
   "first_seen": "2026-12-07",
@@ -2112,15 +2068,6 @@
   ],
   "last_hit": "2026-12-13"
  },
- "Marsell India Pvt Ltd.": {
-  "first_seen": "2026-12-08",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Consultant"
-  ],
-  "last_hit": "2026-12-08"
- },
  "Masters Union": {
   "first_seen": "2026-11-18",
   "hits": 5,
@@ -2144,6 +2091,15 @@
    "harvested": true
   },
   "via": "ats-dork"
+ },
+ "Medico Sattva Healthcare": {
+  "first_seen": "2026-12-20",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "International Business Development Executive"
+  ],
+  "last_hit": "2026-12-20"
  },
  "Megma Services": {
   "first_seen": "2026-12-12",
@@ -2336,6 +2292,21 @@
    "Program Manager"
   ],
   "last_hit": "2026-12-14"
+ },
+ "Nasdaq": {
+  "first_seen": "2026-12-20",
+  "hits": 3,
+  "band": "unknown",
+  "titles": [
+   "IR Product Strategy Lead (AI and Data)"
+  ],
+  "last_hit": "2026-12-20",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "nasdaq",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "NationBuilding Foundation of India": {
   "first_seen": "2026-12-16",
@@ -2683,7 +2654,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 575,
+  "hits": 586,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2842,7 +2813,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 52,
+  "hits": 53,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2896,6 +2867,15 @@
    "harvested": true
   },
   "via": "ats-dork"
+ },
+ "Quikkred": {
+  "first_seen": "2026-12-20",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Executive"
+  ],
+  "last_hit": "2026-12-20"
  },
  "RK WORLDINFOCOM PRIVATE LIMITED": {
   "first_seen": "2026-12-11",
@@ -3060,7 +3040,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 62,
+  "hits": 63,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3486,6 +3466,15 @@
    "Manager - Founder's Office"
   ],
   "last_hit": "2026-12-15"
+ },
+ "TELUS Digital": {
+  "first_seen": "2026-12-20",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Product Manager AI"
+  ],
+  "last_hit": "2026-12-20"
  },
  "TGHCO HEALTH SUPPORT SERVICES PRIVATE LIMITED": {
   "first_seen": "2026-12-18",
@@ -4188,9 +4177,18 @@
   ],
   "last_hit": "2026-12-20"
  },
+ "Zydus Group": {
+  "first_seen": "2026-12-20",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Global Portfolio Management & Business Development (US Market)"
+  ],
+  "last_hit": "2026-12-20"
+ },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 9,
+  "hits": 10,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
