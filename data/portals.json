@@ -244,6 +244,10 @@
   "type": null,
   "checked": "2026-12-11"
  },
+ "AbhiBus": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "Abhibus": {
   "type": "smartrecruiters",
   "tenant": "AbhiBus",
@@ -778,6 +782,10 @@
   "type": null,
   "checked": "2026-10-28"
  },
+ "Aushadh Limited": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "Autonex AI": {
   "type": null,
   "checked": "2026-09-23"
@@ -1063,7 +1071,7 @@
  },
  "Biz2X": {
   "type": null,
-  "checked": "2026-11-25"
+  "checked": "2026-12-21"
  },
  "Bizongo": {
   "type": "darwinbox",
@@ -1653,6 +1661,10 @@
   "type": null,
   "checked": "2026-11-15"
  },
+ "Concept Communication Ltd": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "Concret.io": {
   "type": null,
   "checked": "2026-11-16"
@@ -1743,6 +1755,10 @@
  "Credit Saison India": {
   "type": null,
   "checked": "2026-12-09"
+ },
+ "Crocs": {
+  "type": null,
+  "checked": "2026-12-21"
  },
  "Croma": {
   "type": null,
@@ -2257,6 +2273,10 @@
   "type": null,
   "checked": "2026-12-18"
  },
+ "Ecolo Store": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "Ecom Express": {
   "type": null,
   "checked": "2026-12-07"
@@ -2267,7 +2287,7 @@
  },
  "EduRun Group": {
   "type": null,
-  "checked": "2026-10-27"
+  "checked": "2026-12-21"
  },
  "EduVritti": {
   "type": null,
@@ -3430,6 +3450,10 @@
   "type": null,
   "checked": "2026-11-17"
  },
+ "Hindustan Times": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "Hindustan Unilever": {
   "type": null,
   "checked": "2026-12-07"
@@ -3449,6 +3473,10 @@
  "Hirezy": {
   "type": null,
   "checked": "2026-11-26"
+ },
+ "Hirezy.ai": {
+  "type": null,
+  "checked": "2026-12-21"
  },
  "Hirly": {
   "type": null,
@@ -3672,7 +3700,7 @@
  },
  "Incanus Technologies": {
   "type": null,
-  "checked": "2026-10-29"
+  "checked": "2026-12-21"
  },
  "Inceptial Technologies": {
   "type": null,
@@ -4572,6 +4600,10 @@
   "type": null,
   "checked": "2026-11-12"
  },
+ "LoopClosers.ai": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "Loyaltri": {
   "type": null,
   "checked": "2026-10-20"
@@ -5047,6 +5079,10 @@
   "probed": true,
   "checked": "2026-09-23"
  },
+ "MobCast Innovations": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "MobiKwik": {
   "type": "darwinbox",
   "tenant": "mobikwik",
@@ -5402,7 +5438,7 @@
  },
  "Newton School": {
   "type": null,
-  "checked": "2026-10-31"
+  "checked": "2026-12-21"
  },
  "Newton School of Technology": {
   "type": null,
@@ -6707,6 +6743,10 @@
   "type": null,
   "checked": "2026-12-18"
  },
+ "Risk Resources": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "Ritco Logistics Limited": {
   "type": null,
   "checked": "2026-10-06"
@@ -7109,6 +7149,10 @@
   "tenant": "getshopse",
   "harvested": true,
   "checked": "2026-10-23"
+ },
+ "Shree Corporation Technologies Pvt. Ltd.": {
+  "type": null,
+  "checked": "2026-12-21"
  },
  "Shroff Eye Centre": {
   "type": null,
@@ -7514,6 +7558,10 @@
   "type": null,
   "checked": "2026-10-31"
  },
+ "Study with IB": {
+  "type": null,
+  "checked": "2026-12-21"
+ },
  "SucSEED Ventures": {
   "type": null,
   "checked": "2026-12-06"
@@ -7571,6 +7619,10 @@
  "Sunboost Energy": {
   "type": null,
   "checked": "2026-10-12"
+ },
+ "Sunlife Meditech": {
+  "type": null,
+  "checked": "2026-12-21"
  },
  "Sunshine Teahouse Pvt. Ltd.": {
   "type": null,
@@ -7689,8 +7741,10 @@
   "checked": "2026-10-23"
  },
  "TELUS Digital": {
-  "type": null,
-  "checked": "2026-12-20"
+  "type": "ashby",
+  "tenant": "telus-digital",
+  "harvested": true,
+  "checked": "2026-12-21"
  },
  "TENCYS": {
   "type": null,
@@ -8983,6 +9037,10 @@
  "XGDS (Xpress Global Delivery Services)": {
   "type": null,
   "checked": "2026-10-25"
+ },
+ "Xforia Technologies": {
+  "type": null,
+  "checked": "2026-12-21"
  },
  "Xneeti Tech": {
   "type": null,
