@@ -1,4 +1,20 @@
 {
+ "10decoders": {
+  "first_seen": "2026-12-22",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Lead",
+   "Business Analyst"
+  ],
+  "last_hit": "2026-12-22",
+  "ats": {
+   "type": "keka",
+   "tenant": "10decoders",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "66degrees": {
   "first_seen": "2026-12-20",
   "hits": 1,
@@ -155,15 +171,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "Adani Enterprises": {
-  "first_seen": "2026-12-03",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "Lead - Marketing Strategy"
-  ],
-  "last_hit": "2026-12-10"
  },
  "Adisseo": {
   "first_seen": "2026-12-13",
@@ -659,7 +666,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 73,
+  "hits": 74,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -917,7 +924,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 144,
+  "hits": 145,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1141,6 +1148,15 @@
   ],
   "last_hit": "2026-12-22"
  },
+ "Euromonitor International": {
+  "first_seen": "2026-12-22",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Associate Consultant"
+  ],
+  "last_hit": "2026-12-22"
+ },
  "Expertrons": {
   "first_seen": "2026-11-12",
   "hits": 7,
@@ -1353,7 +1369,7 @@
  },
  "Genpact": {
   "first_seen": "2026-09-23",
-  "hits": 66,
+  "hits": 67,
   "band": "unknown",
   "titles": [
    "Consultant - Enterprise Risk Advisory 4B"
@@ -1362,7 +1378,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 94,
+  "hits": 96,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1778,15 +1794,6 @@
   ],
   "last_hit": "2026-12-13"
  },
- "Joveo Technologies": {
-  "first_seen": "2026-12-04",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Associate Program Manager - Strategic Initiatives"
-  ],
-  "last_hit": "2026-12-10"
- },
  "Kabo Industries Pvt. Ltd": {
   "first_seen": "2026-12-11",
   "hits": 1,
@@ -1816,7 +1823,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 66,
+  "hits": 67,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -1855,6 +1862,23 @@
    "Product Manager"
   ],
   "last_hit": "2026-12-20"
+ },
+ "Kidvento": {
+  "first_seen": "2026-12-22",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager - Mumbai",
+   "Business Development Manager - Hyderabad",
+   "Business Development Manager - Bangalore"
+  ],
+  "last_hit": "2026-12-22",
+  "ats": {
+   "type": "keka",
+   "tenant": "kidvento",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Kimirica": {
   "first_seen": "2026-12-18",
@@ -1954,7 +1978,7 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 7,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
@@ -2110,15 +2134,6 @@
    "Key Accounts Manager - Quick Commerce; Royal Canin India; Bengaluru"
   ],
   "last_hit": "2026-12-13"
- },
- "Masters Union": {
-  "first_seen": "2026-11-18",
-  "hits": 5,
-  "band": "unknown",
-  "titles": [
-   "Program Manager - School of AI"
-  ],
-  "last_hit": "2026-12-10"
  },
  "Maxwellenergy": {
   "first_seen": "2026-12-16",
@@ -2586,7 +2601,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 652,
+  "hits": 663,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2655,6 +2670,15 @@
   ],
   "last_hit": "2026-12-16"
  },
+ "PriceLabs": {
+  "first_seen": "2026-12-22",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Solutions Consultant, Hotels - India (Remote)"
+  ],
+  "last_hit": "2026-12-22"
+ },
  "Priceline": {
   "first_seen": "2026-11-12",
   "hits": 8,
@@ -2718,7 +2742,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 59,
+  "hits": 60,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2955,7 +2979,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 70,
+  "hits": 71,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3677,23 +3701,6 @@
   },
   "via": "ats-dork"
  },
- "Valeohealth": {
-  "first_seen": "2026-12-10",
-  "hits": 3,
-  "band": "unknown",
-  "titles": [
-   "Growth Marketing Manager (Performance & CRM)",
-   "Business Analyst – Category & Growth",
-   "Performance Marketing Specialist | E-commerce & Marketplaces"
-  ],
-  "last_hit": "2026-12-10",
-  "ats": {
-   "type": "keka",
-   "tenant": "valeohealth",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Valiance Solutions": {
   "first_seen": "2026-12-08",
   "hits": 8,
@@ -4060,7 +4067,7 @@
  },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 7,
+  "hits": 8,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
@@ -4093,7 +4100,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 16,
+  "hits": 17,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
