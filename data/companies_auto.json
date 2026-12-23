@@ -130,6 +130,21 @@
   ],
   "last_hit": "2026-12-15"
  },
+ "ARC'TERYX": {
+  "first_seen": "2026-12-23",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Creative Operations Lead EMEA (m/w/d)"
+  ],
+  "last_hit": "2026-12-23",
+  "ats": {
+   "type": "lever",
+   "tenant": "arcteryx.com",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Aaroham Overseas": {
   "first_seen": "2026-12-20",
   "hits": 1,
@@ -491,6 +506,21 @@
   },
   "via": "ats-dork"
  },
+ "Backbase": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Senior Partnerships Manager"
+  ],
+  "last_hit": "2026-12-23",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "workatbackbase",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Bandhoo Solutions and Services Pvt Ltd": {
   "first_seen": "2026-12-18",
   "hits": 1,
@@ -666,14 +696,14 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 74,
+  "hits": 75,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
    "AI Business Analyst",
    "AI Programme Manager - Wealth & Asset Management "
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "greenhouse",
    "tenant": "capco",
@@ -773,13 +803,13 @@
  },
  "Column": {
   "first_seen": "2026-12-10",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Growth (Russian speaking)",
    "Growth (French speaking)"
   ],
-  "last_hit": "2026-12-14",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "ashby",
    "tenant": "column",
@@ -924,14 +954,14 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 145,
+  "hits": 146,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
    "Business Development Manager - Abu Dhabi",
    "Business Development Manager - Dubai"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "greenhouse",
    "tenant": "deliveroo",
@@ -1013,12 +1043,12 @@
  },
  "Eaton": {
   "first_seen": "2026-10-17",
-  "hits": 13,
+  "hits": 14,
   "band": "unknown",
   "titles": [
    "Program and Delivery Manager - AI and Data Delivery"
   ],
-  "last_hit": "2026-12-21"
+  "last_hit": "2026-12-23"
  },
  "Eccouncil": {
   "first_seen": "2026-12-19",
@@ -1112,23 +1142,6 @@
    "Founding Product & Growth Manager"
   ],
   "last_hit": "2026-12-15"
- },
- "Ethos Life": {
-  "first_seen": "2026-12-07",
-  "hits": 5,
-  "band": "unknown",
-  "titles": [
-   "Customer Operations Lead",
-   "Lifecycle Operations Manager",
-   "Manager, Strategy & Business Operations"
-  ],
-  "last_hit": "2026-12-10",
-  "ats": {
-   "type": "greenhouse",
-   "tenant": "ethoslife",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "Etraveli Group": {
   "first_seen": "2026-12-12",
@@ -1378,14 +1391,14 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 96,
+  "hits": 98,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
    "Business Operations Lead – Customer Lifecycle",
    "Business Operations Lead – Customer Lifecycle"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "lever",
    "tenant": "getwingapp",
@@ -1637,6 +1650,22 @@
   ],
   "last_hit": "2026-12-21"
  },
+ "Indeed": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Analyst (CST Timezone)",
+   "Senior Paid Advertising & Growth Marketing Specialist (ET Time zone)"
+  ],
+  "last_hit": "2026-12-23",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "utt",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Indegene": {
   "first_seen": "2026-10-30",
   "hits": 10,
@@ -1740,6 +1769,15 @@
   ],
   "last_hit": "2026-12-15"
  },
+ "Ipca Laboratories Limited": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Senior Product Manager - Cardio Diab"
+  ],
+  "last_hit": "2026-12-23"
+ },
  "JSW Sports Pvt Ltd": {
   "first_seen": "2026-12-18",
   "hits": 1,
@@ -1776,6 +1814,25 @@
   ],
   "last_hit": "2026-12-22"
  },
+ "JobsForHumanity": {
+  "first_seen": "2026-12-23",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager",
+   "Business Analyst (Women)",
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-23",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "JobsForHumanity",
+   "harvested": true,
+   "company_id": "JobsForHumanity",
+   "country": "in"
+  },
+  "via": "ats-dork"
+ },
  "Johnson & Johnson": {
   "first_seen": "2026-12-18",
   "hits": 2,
@@ -1794,15 +1851,6 @@
   ],
   "last_hit": "2026-12-13"
  },
- "Kabo Industries Pvt. Ltd": {
-  "first_seen": "2026-12-11",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Executive- Software/IT Sales"
-  ],
-  "last_hit": "2026-12-11"
- },
  "Kalamandir Jewellers": {
   "first_seen": "2026-12-20",
   "hits": 1,
@@ -1814,29 +1862,38 @@
  },
  "Karo Sambhav": {
   "first_seen": "2026-12-16",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Founder's Office cum Financial Controller"
   ],
-  "last_hit": "2026-12-16"
+  "last_hit": "2026-12-23"
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 67,
+  "hits": 68,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
    "Hospitality Lead, Founder's Office",
    "Policy Program Manager"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "greenhouse",
    "tenant": "karya",
    "harvested": true
   },
   "via": "ats-dork"
+ },
+ "Kazam EV Tech": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Founder's Office - CEO Office"
+  ],
+  "last_hit": "2026-12-23"
  },
  "Ketto": {
   "first_seen": "2026-12-07",
@@ -1888,6 +1945,15 @@
    "Key Account Manager - International E-commerce"
   ],
   "last_hit": "2026-12-18"
+ },
+ "Krayr Solutions": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager – Strategy, Project Management & NPD (Pharma)"
+  ],
+  "last_hit": "2026-12-23"
  },
  "Kroll": {
   "first_seen": "2026-12-20",
@@ -1978,13 +2044,13 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 8,
+  "hits": 9,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
    "Product Operations Manager"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "smartrecruiters",
    "tenant": "LinkedIn3",
@@ -2176,15 +2242,6 @@
    "Senior Manager - Venue Partnerships"
   ],
   "last_hit": "2026-12-21"
- },
- "Meraki Connect": {
-  "first_seen": "2026-12-11",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Founder's Office Role"
-  ],
-  "last_hit": "2026-12-11"
  },
  "Merck Group": {
   "first_seen": "2026-12-20",
@@ -2435,12 +2492,12 @@
  },
  "NiCE": {
   "first_seen": "2026-11-17",
-  "hits": 8,
+  "hits": 9,
   "band": "unknown",
   "titles": [
    "Specialist AI Solution Strategist"
   ],
-  "last_hit": "2026-12-22"
+  "last_hit": "2026-12-23"
  },
  "NiryatSetu": {
   "first_seen": "2026-12-18",
@@ -2485,12 +2542,12 @@
  },
  "NoBrokerHood": {
   "first_seen": "2026-12-02",
-  "hits": 15,
+  "hits": 16,
   "band": "unknown",
   "titles": [
    "Regional Manager - Brand Partnerships"
   ],
-  "last_hit": "2026-12-22"
+  "last_hit": "2026-12-23"
  },
  "Noventiq": {
   "first_seen": "2026-12-17",
@@ -2601,14 +2658,14 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 663,
+  "hits": 675,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
    "Business Operations Associate- KYC_Noida",
    "Cluster Manager -  Manager - QR - Chandigarh"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "lever",
    "tenant": "paytmpayments",
@@ -2679,15 +2736,6 @@
   ],
   "last_hit": "2026-12-22"
  },
- "Priceline": {
-  "first_seen": "2026-11-12",
-  "hits": 8,
-  "band": "unknown",
-  "titles": [
-   "Product Manager"
-  ],
-  "last_hit": "2026-12-10"
- },
  "Primelis Wellness": {
   "first_seen": "2026-12-18",
   "hits": 1,
@@ -2742,13 +2790,13 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 60,
+  "hits": 61,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
    "Business Development Manager"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "ashby",
    "tenant": "qlub",
@@ -2791,15 +2839,6 @@
    "Growth Product Manager"
   ],
   "last_hit": "2026-12-21"
- },
- "RK WORLDINFOCOM PRIVATE LIMITED": {
-  "first_seen": "2026-12-11",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Program Manager"
-  ],
-  "last_hit": "2026-12-11"
  },
  "RZR Global Inc.": {
   "first_seen": "2026-12-15",
@@ -2961,12 +3000,12 @@
  },
  "Rusk Media": {
   "first_seen": "2026-12-17",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Senior Strategy Consultant"
   ],
-  "last_hit": "2026-12-17"
+  "last_hit": "2026-12-23"
  },
  "SAIRISA HEALTHCARE PVT LTD": {
   "first_seen": "2026-12-15",
@@ -2979,12 +3018,12 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 71,
+  "hits": 72,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "smartrecruiters",
    "tenant": "SAPITBusinessSysteme",
@@ -3011,15 +3050,6 @@
    "CEO Office – Strategy & Planning"
   ],
   "last_hit": "2026-12-21"
- },
- "SHYAMOLI (Shyamoli Paribahan Private Limited)": {
-  "first_seen": "2026-12-11",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Growth Product Manager"
-  ],
-  "last_hit": "2026-12-11"
  },
  "SPIKOBIT LLP": {
   "first_seen": "2026-12-15",
@@ -3048,6 +3078,15 @@
   ],
   "last_hit": "2026-12-15"
  },
+ "Samarth Solutions": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Sales Manager – University Partnerships & Academic Alliances."
+  ],
+  "last_hit": "2026-12-23"
+ },
  "Samarthya Financial Services Pvt Ltd": {
   "first_seen": "2026-12-15",
   "hits": 1,
@@ -3056,6 +3095,15 @@
    "Analyst - Founder's Office"
   ],
   "last_hit": "2026-12-15"
+ },
+ "Sattva Consulting": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Associate Consultant - Climate Practice"
+  ],
+  "last_hit": "2026-12-23"
  },
  "Satya Retail": {
   "first_seen": "2026-12-18",
@@ -3242,15 +3290,6 @@
   },
   "via": "ats-dork"
  },
- "Snapmint Credit Advisory": {
-  "first_seen": "2026-12-11",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Manager - CRM & Growth Campaigns"
-  ],
-  "last_hit": "2026-12-11"
- },
  "Social Pill": {
   "first_seen": "2026-12-22",
   "hits": 1,
@@ -3313,15 +3352,6 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-12-21"
- },
- "Sun Pharmaceutical Industries, Inc.": {
-  "first_seen": "2026-12-11",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Product Manager- Ophthalmology"
-  ],
-  "last_hit": "2026-12-11"
  },
  "Sunlife Meditech": {
   "first_seen": "2026-12-21",
@@ -3474,6 +3504,15 @@
    "Founder’s Office Associate – Strategy & Execution"
   ],
   "last_hit": "2026-12-12"
+ },
+ "Tenneco": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager- Strategy Transformation"
+  ],
+  "last_hit": "2026-12-23"
  },
  "The Convergence Foundation": {
   "first_seen": "2026-12-22",
@@ -3960,15 +3999,6 @@
   ],
   "last_hit": "2026-12-15"
  },
- "XAD Technologies": {
-  "first_seen": "2026-12-11",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Manager – Business Operations"
-  ],
-  "last_hit": "2026-12-11"
- },
  "Xcellink": {
   "first_seen": "2026-12-19",
   "hits": 0,
@@ -4029,15 +4059,6 @@
   },
   "via": "ats-dork"
  },
- "Yugn": {
-  "first_seen": "2026-12-11",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Product Manager"
-  ],
-  "last_hit": "2026-12-11"
- },
  "Zen Peoplecraft India": {
   "first_seen": "2026-12-13",
   "hits": 1,
@@ -4067,12 +4088,12 @@
  },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 8,
+  "hits": 9,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "greenhouse",
    "tenant": "zetaglobal",
@@ -4100,12 +4121,12 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 17,
+  "hits": 18,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
   ],
-  "last_hit": "2026-12-22",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "greenhouse",
    "tenant": "zyngacareers",
