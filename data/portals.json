@@ -3976,6 +3976,10 @@
   "type": null,
   "checked": "2026-11-18"
  },
+ "Ipca Laboratories Limited": {
+  "type": null,
+  "checked": "2026-12-23"
+ },
  "Irage Broking Services": {
   "type": null,
   "checked": "2026-10-28"
@@ -4266,9 +4270,24 @@
   "type": null,
   "checked": "2026-10-30"
  },
- "Kearney": {
+ "Kazam EV Tech": {
   "type": null,
-  "checked": "2026-12-22"
+  "checked": "2026-12-23"
+ },
+ "Kearney": {
+  "type": "workday",
+  "tenant": "kearney",
+  "wd": "wd504",
+  "site": "External",
+  "search": [
+   "India",
+   "Bengaluru",
+   "Gurugram",
+   "Mumbai",
+   "Hyderabad"
+  ],
+  "harvested": true,
+  "checked": "2026-12-23"
  },
  "Keka HR": {
   "type": null,
@@ -4362,7 +4381,7 @@
  },
  "Krayr Solutions": {
   "type": null,
-  "checked": "2026-11-04"
+  "checked": "2026-12-23"
  },
  "KreditBee": {
   "type": "darwinbox",
@@ -7015,6 +7034,10 @@
   "type": null,
   "checked": "2026-11-11"
  },
+ "Samarth Solutions": {
+  "type": null,
+  "checked": "2026-12-23"
+ },
  "Samarthya Financial Services Pvt Ltd": {
   "type": null,
   "checked": "2026-12-16"
@@ -7067,7 +7090,7 @@
  },
  "Sattva Consulting": {
   "type": null,
-  "checked": "2026-09-26"
+  "checked": "2026-12-23"
  },
  "Satya Retail": {
   "type": null,
@@ -8022,7 +8045,7 @@
  },
  "Tenneco": {
   "type": null,
-  "checked": "2026-12-02"
+  "checked": "2026-12-23"
  },
  "Tenvic Sports Education Pvt LTD": {
   "type": null,
