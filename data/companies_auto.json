@@ -85,15 +85,6 @@
   ],
   "last_hit": "2026-12-17"
  },
- "AI CERTs®": {
-  "first_seen": "2026-11-09",
-  "hits": 7,
-  "band": "unknown",
-  "titles": [
-   "APAC Business Development Manager"
-  ],
-  "last_hit": "2026-12-11"
- },
  "AIONEERS": {
   "first_seen": "2026-12-22",
   "hits": 2,
@@ -678,7 +669,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 77,
+  "hits": 78,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -746,6 +737,15 @@
    "Chief of Staff"
   ],
   "last_hit": "2026-12-22"
+ },
+ "Cisco": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Operations Manager - Sales Ops"
+  ],
+  "last_hit": "2026-12-23"
  },
  "Clicktech Retail Private Limited": {
   "first_seen": "2026-12-15",
@@ -819,12 +819,12 @@
  },
  "ConsultBae": {
   "first_seen": "2026-12-22",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Product Manager - AI/Platform"
   ],
-  "last_hit": "2026-12-22"
+  "last_hit": "2026-12-23"
  },
  "Convegenius": {
   "first_seen": "2026-12-15",
@@ -936,7 +936,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 148,
+  "hits": 149,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1349,7 +1349,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 100,
+  "hits": 102,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1592,12 +1592,12 @@
  },
  "INEOS Styrolution": {
   "first_seen": "2026-12-22",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Product Manager, Transparent"
   ],
-  "last_hit": "2026-12-22"
+  "last_hit": "2026-12-23"
  },
  "IQVIA": {
   "first_seen": "2026-11-25",
@@ -1644,12 +1644,12 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 59,
+  "hits": 60,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
   ],
-  "last_hit": "2026-12-21"
+  "last_hit": "2026-12-23"
  },
  "Innovaccer Analytics": {
   "first_seen": "2026-12-05",
@@ -1847,7 +1847,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 69,
+  "hits": 70,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2029,7 +2029,7 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 10,
+  "hits": 11,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
@@ -2643,7 +2643,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 687,
+  "hits": 699,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2775,7 +2775,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 62,
+  "hits": 63,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -2797,6 +2797,15 @@
    "Sr HardWare Program Manager"
   ],
   "last_hit": "2026-12-11"
+ },
+ "Quess Corp Limited": {
+  "first_seen": "2026-12-23",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-23"
  },
  "Quikkred": {
   "first_seen": "2026-12-20",
@@ -2867,14 +2876,14 @@
  },
  "Raydar": {
   "first_seen": "2026-12-07",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Chief of Staff",
    "Founding Deployment Strategist",
    "Implementation Program Manager"
   ],
-  "last_hit": "2026-12-18",
+  "last_hit": "2026-12-23",
   "ats": {
    "type": "workable",
    "tenant": "raydar",
@@ -2994,7 +3003,7 @@
  },
  "SAPITBusinessSysteme": {
   "first_seen": "2026-12-03",
-  "hits": 73,
+  "hits": 74,
   "band": "unknown",
   "titles": [
    "Senior Adoption Strategy Manager"
@@ -3181,12 +3190,12 @@
  },
  "Siemens": {
   "first_seen": "2026-11-16",
-  "hits": 8,
+  "hits": 9,
   "band": "unknown",
   "titles": [
    "Senior Manager - Business Development"
   ],
-  "last_hit": "2026-12-19"
+  "last_hit": "2026-12-23"
  },
  "Sigmoid": {
   "first_seen": "2026-12-15",
@@ -3734,15 +3743,6 @@
   },
   "via": "ats-dork"
  },
- "Valiance Solutions": {
-  "first_seen": "2026-12-08",
-  "hits": 8,
-  "band": "unknown",
-  "titles": [
-   "Associate – Government Affairs & Strategic Partnerships"
-  ],
-  "last_hit": "2026-12-11"
- },
  "Validus Risk Management": {
   "first_seen": "2026-12-18",
   "hits": 2,
@@ -4082,7 +4082,7 @@
  },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 10,
+  "hits": 11,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
@@ -4115,7 +4115,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 19,
+  "hits": 20,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
