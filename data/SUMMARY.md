@@ -1,48 +1,66 @@
-# Job Hunt – 2026-12-23 20:44 UTC
+# Job Hunt – 2026-12-24 11:54 UTC
 
-**18 new roles today** · 1394 active on the dashboard
+**36 new roles today** · 1295 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 7850 | 1118 | 60 |
-| hirist | 74 | 18 | 0 |
-| iimjobs | 988 | 132 | 0 |
-| indeed | 1049 | 438 | 2 |
-| linkedin | 1156 | 504 | 23 |
+| careers portal | 7349 | 1040 | 45 |
+| hirist | 96 | 11 | 1 |
+| iimjobs | 1261 | 90 | 8 |
+| indeed | 1026 | 414 | 11 |
+| linkedin | 1224 | 546 | 43 |
 
-Auto-watchlist: 400 companies (32 with a readable portal) · added: Quess Corp Limited, Cisco
+Auto-watchlist: 400 companies (29 with a readable portal) · added: The Cap Stack, Krwizard, GLOBELANCE, The Geekonomy, M&G India, ZBT Consulting Private Limited, K12 Techno Services Pvt. Ltd., Algonox Technologies, Faes Farma, FatakPay Digital Pvt. Ltd., Aurigo Software Technologies Pvt Ltd, Omterra, mindsync, FICOSA
 
-ATS search (ddgs): 0/440 queries run (5 failed), 0 portals seen, 0 new companies · STOPPED EARLY (search engine limiting us)
+ATS search (ddgs): 18/440 queries run (12 failed), 53 portals seen, 1 new companies · Byld (keka:byld) · STOPPED EARLY (search engine limiting us)
 
-## Tier A (3)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Spyne | Engagement Manager, Strategic Growth | Gurugram | 3-4 yrs | Yes | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505939403) |
-| Quess Corp Limited | Business Development Manager | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505900550) |
-| Mondelez | Sales Executive - TT - Biharsarif - Bi-Jhar | India | not stated | Yes | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505970618) |
-
-## Tier B (7)
+## Tier A (10)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Capillary Technologies | Product Manager | Bengaluru | 4-7 yrs | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504685410) |
-| Paytm | Key Account Manager EDC POS Sales | Aurangabad | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503830603) |
-| Raydar | Go-to-Market Lead | London | not stated | – | not stated | [open](https://apply.workable.com/j/A205BDC509) |
-| Siemens | Program Manager - PLM - Teamcenter | Mumbai | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4488601390) |
-| Amazon | Program Manager II, SPECS  | Hyderabad · Bengaluru | 3+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10636666/program-manager-ii-specs) |
-| EY GDS | Associate Consultant - Assurance - AMI - ASU - TR - Technology Risk - Pune | India | 0-3 yrs | – | ~₹16–24 LPA (est.) | [open](https://careers.ey.com/ey/job/Pune-Associate-Consultant-Assurance-AMI-ASU-TR-Technology-Risk-Pune-MH-411014/1468880333/) |
-| Accenture Strategy | Del Center Strategy and Ops Assoc Manager | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505964658) |
+| The Cap Stack | Founder's Office | Jaipur | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4464782235) |
+| Deloitte USI | Senior Consultant | Digital Government | Delhi | Operations, Industry & Domain Solutions | DigiGov | India | not stated | Yes | ~₹26–42 LPA (est.) | [open](https://southasiacareers.deloitte.com/job/Delhi-Senior-Consultant-Digital-Government-Delhi-Operations%2C-Industry-&-Domain-Solutions-DigiGov/62632344/) |
+| Omterra | Senior Strategy Manager | India | 3-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Senior-Strategy-Manager/310078) |
+| Krwizard | Strategic Operations Manager (IT Services Expertise Required) | India | 4-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504974550) |
+| GLOBELANCE | Strategic Operations Manager (IT Services Expertise Required) | India | 4-5 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504987073) |
+| NoBroker | Relationship Manager | Experienced | Immediate Joiners | Bengaluru | Bengaluru | not stated | Yes | ₹72 LPA | [open](https://www.linkedin.com/jobs/view/4504987135) |
+| Algonox Technologies | Business Development Executive | Hyderabad | not stated | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503591381) |
+| Faes Farma | Key Account Manager | Dubai · United Arab Emirates | 3-5 yrs | Yes | not stated | [open](https://www.linkedin.com/jobs/view/4504676803) |
+| ZBT Consulting Private Limited | Senior Management Consultant | Raipur | not stated | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503808293) |
+| FICOSA | BUSINESS DEVELOPMENT MANAGER | India | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://career5.successfactors.eu/career?career_ns=job_listing&company=C0001123112P&career_job_req_id=11405) |
+
+## Tier B (18)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| GIVA | Category Manager / Key account Manager | Bengaluru | 3+ yrs | – | ~₹18–30 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4506148757) |
+| Licious | Lead- Offline Growth | Bengaluru | 3-5 yrs | – | ~₹36–55 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504968923) |
+| Amazon | Manager, Account Management, SAS Consumables | India | 4+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/jobs/10637194/manager-account-management-sas-consumables?cmpid=DA_INAD200785B) |
+| Mondelez | Manager, CP&A, Category Planning | Mumbai Metropolitan | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4506169218) |
+| GoodSpace AI | Founder office (Program manager ) | Gurugram | 3-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504204106) |
+| Cult.fit | Business Development Manager | Bengaluru | not stated | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503898113) |
+| Amazon | Manager, Account Management - Paid Account Management, Paid Account Management (SAS) | Gurugram | 3+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10637185/manager-account-management-paid-account-management-paid-account-management-sas) |
+| Meesho | Product Manager II - Mall | Bengaluru | 4+ yrs | – | ~₹25–40 LPA (est.) | [open](https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a) |
+| The Geekonomy | Migration Program Manager | Bengaluru | not stated | – | ₹10–24 LPA | [open](https://www.linkedin.com/jobs/view/4504978526) |
+| Pine Labs | Growth Marketing Manager | Bengaluru | not stated | – | ~₹25–40 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503884802) |
+| Johnson & Johnson | J&J Electrophysiology - Field Product Manager, Emerging Markets | Dubai · United Arab Emirates | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4497007099) |
+| Rippling India | Account Executive, AI & Data Cloud (SSB) | Bengaluru | 3+ yrs | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504924004) |
+| FatakPay Digital Pvt. Ltd. | Growth & Strategy Role - Founder's Office | Mumbai | 4-6 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/fatakpay-digital-growth-strategy-role-founders-office-1754713) |
+| Hadley Designs | Creative Strategist | Canada · Ireland · South Africa · Australia | not stated | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/34F0F89A91) |
+| Talentxo | Digital Product Manager | Bengaluru | 1-4 yrs | – | ₹24–27 LPA | [open](https://www.iimjobs.com/j/digital-product-manager-itsoftware-services-1754670) |
+| Talent Pro | Digital Product Manager | Bengaluru | 1-4 yrs | – | ₹24–27 LPA | [open](https://www.hirist.com/j/digital-product-manager-1691434) |
+| Aurigo Software Technologies Pvt Ltd | Industry Partnerships Lead | Bengaluru | 3-10 yrs | – | ~₹28–45 LPA (est.) | [open](https://www.iimjobs.com/j/aurigo-software-technologies-senior-lead-content-partnerships-1754773) |
+| CG-VAK Software & Exports | Product Manager | Bengaluru | 3-6 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/cg-vak-product-manager-fintech-treasury-platforms-1754660) |
 
 ## Tier C (8)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Recrew AI | Sales Manager – B2B & Institutional Sales | Bengaluru · Hyderabad | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505941155) |
-| AB InBev GCC India | Manager, Global Analytics Strategy and PMO | Bengaluru | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503832266) |
-| ConsultBae | Business Development Manager – US & Domestic Staffing | Gurugram | 5-12 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504660614) |
-| Mondelez | Executive Sales – TT Goa | India | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505941028) |
-| Diageo India | Process Analyst, Commercial Experience | Bengaluru | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505979644) |
-| Visa | Technical Client Support Analyst | In Bengaluru | not stated | – | ~₹20–32 LPA (est.) | [open](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Technical-Client-Support-Analyst_REF092058W-2) |
-| Ingram Micro | Manager Strategic Planning | India | 5-10 yrs | – | ~₹18–32 LPA (est.) | [open](https://ingrammicro.wd5.myworkdayjobs.com/en-US/IngramMicro/job/Mumbai-India/Manager-Strategic-Planning_R-114429) |
-| PayPal | Sr Manager, Technical Account Management | Bengaluru | not stated | – | ~₹45–75 LPA (est.) | [open](https://paypal.wd1.myworkdayjobs.com/jobs/job/Bangalore-Karnataka-India/Sr-Manager--Technical-Account-Management_R0139560-1) |
+| AUPS Education | University Relations & Partnerships Manager | Delhi | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503893757) |
+| eJyothi Services | Business Operations Analyst | India | 5-10 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://apps.ejyothi.com/ats/careers/joborder/60) |
+| Amazon | Account Manager-Ad Sales, Amazon Ads | Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/en/jobs/10637245/account-manager-ad-sales-amazon-ads) |
+| Booking Holdings (Agoda/Booking.com) | Marketing Growth Strategy & Analytics (Bangkok-based, relocation provided) | Greater Kolkata | 5+ yrs | Yes | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4480771336) |
+| Kosher Tissue Products Pvt Ltd | Corporate Sales Manager (B2B)- Chennai | India | 5-10 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://koshertissue.com/company/jobs/corporate-sales-manager-b2b-chennai/) |
+| upGrad | Senior Manager - Business Development | India | 5-10 yrs | – | ₹15–20 LPA | [open](https://www.iimjobs.com/j/senior-manager-business-development-food-ingredients-1754668) |
+| Byld | Demand Generation and Growth Marketer | Gurugram | 5-8 yrs | – | ~₹18–32 LPA (est.) | [open](https://byld.keka.com/careers/jobdetails/174588) |
+| Paytm | KAM Lead | Noida | not stated | – | ~₹38–60 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503974354) |
