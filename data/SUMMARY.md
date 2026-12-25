@@ -1,43 +1,30 @@
-# Job Hunt – 2026-12-25 16:50 UTC
+# Job Hunt – 2026-12-25 20:21 UTC
 
-**13 new roles today** · 1270 active on the dashboard
+**5 new roles today** · 1282 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 6919 | 1006 | 42 |
-| hirist | 37 | 10 | 0 |
-| iimjobs | 1193 | 84 | 1 |
-| indeed | 963 | 365 | 1 |
-| linkedin | 1033 | 447 | 25 |
+| careers portal | 6909 | 1004 | 39 |
+| hirist | 21 | 10 | 0 |
+| iimjobs | 747 | 84 | 0 |
+| indeed | 954 | 355 | 1 |
+| linkedin | 1058 | 451 | 13 |
 
-Auto-watchlist: 400 companies (29 with a readable portal) · added: Jio, Brick Brahma, Ethos, Sehyog Academy UK, Appstean, Give, Varaha
+Auto-watchlist: 400 companies (29 with a readable portal)
 
-ATS search (ddgs): 14/440 queries run (16 failed), 49 portals seen, 1 new companies · Comprinttechsolutions (keka:comprinttechsolutions)
+ATS search (ddgs): 13/440 queries run (17 failed), 43 portals seen, 0 new companies
 
-## Tier A (5)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Brick Brahma | Marketing and business development manager | Greater Bengaluru | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505241818) |
-| Appstean | Business Development Executive | Indore | 0-2 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504265313) |
-| Sehyog Academy UK | Sales Lead – Business Growth, Admissions & Customer Experience. | Bawana · Delhi | not stated | Yes | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4506326022) |
-| TalentXO | Associate Product Manager | Bengaluru | 1-4 yrs | Yes | ₹16–24 LPA | [open](https://www.linkedin.com/jobs/view/4506137769) |
-| Credvest India Pvt Ltd | Business development Manager | Bengaluru | 2+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://credvest.keka.com/careers/jobdetails/139551) |
-
-## Tier B (4)
+## Tier A (1)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Booking Holdings (Agoda/Booking.com) | Analyst/ Senior Analyst, Pricing Marketing (Bangkok Based, relocation provided) | Delhi | 2+ yrs | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4480773432) |
-| The Sleep Company | Assistant Product Manager | Mumbai | 2-4 yrs | – | ~₹18–30 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504976541) |
-| Varaha | Associate/Senior Associate - Growth | Gurugram | 2-4 yrs | – | ₹15–22 LPA | [open](https://www.iimjobs.com/j/varaha-associatesenior-associate-growth-1754930) |
-| Innovaccer Analytics | 4862- Technical Program Manager - I | Noida | not stated | – | ~₹18–32 LPA (est.) | [open](https://apply.workable.com/j/0E3A691BE5) |
+| Deloitte USI | Deputy Manager | Financial Risk | Ahmedabad | Regulatory & Financial Risk | India | 2-7 yrs | Yes | ~₹26–42 LPA (est.) | [open](https://southasiacareers.deloitte.com/job/Bengaluru-Deputy-Manager-Financial-Risk-Ahmedabad-Regulatory-&-Financial-Risk/62643144/) |
 
 ## Tier C (4)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| PwC India | Program Manager- Business Analyst-Senior Associate | India | 5-8 yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4496104296) |
-| Google | Field Sales Representative, Commercial | Bengaluru | 2+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.google.com/about/careers/applications/jobs/results/82556746068828870-web-solutions-engineer-i-youtube) |
-| Amazon | VRMO Manager II, Investigation, Fraud Prevention | India | 3+ yrs | – | ~₹30–50 LPA (est.) | [open](https://www.amazon.jobs/jobs/10623117/vrmo-manager-ii-investigation-fraud-prevention-?cmpid=DA_INAD200785B) |
-| Visa | Sales Executive | South Delhi · Delhi | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505222594) |
+| Google | Brand Deals Market Activation Lead, APAC | Singapore | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4497194298) |
+| PepsiCo | Deputy Manager - Transportation Cost Controller | Hyderabad | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495706774) |
+| PepsiCo | Manager - Transportation Execution Supervisor | Hyderabad | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495719482) |
+| Titan Company | Senior retail sales officer | Hyderabad | not stated | – | ~₹10–16 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505255855) |
