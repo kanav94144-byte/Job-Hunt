@@ -39,7 +39,7 @@
   "portal:smartrecruiters:Swiggy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 120,
+   "jobs": 121,
    "errors": []
   },
   "portal:recruitee:Lenskart": {
@@ -930,12 +930,6 @@
    "jobs": 107,
    "errors": []
   },
-  "portal:keka:Biofuelcircle": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 13,
-   "errors": []
-  },
   "portal:keka:Byld": {
    "ok": 1,
    "failed": 0,
@@ -1092,12 +1086,6 @@
    "ok": 1,
    "failed": 0,
    "jobs": 7,
-   "errors": []
-  },
-  "portal:keka:Halamobility": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 6,
    "errors": []
   },
   "portal:greenhouse:IMC": {
@@ -1284,12 +1272,6 @@
    "jobs": 15,
    "errors": []
   },
-  "portal:greenhouse:RZR Global Inc.": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 13,
-   "errors": []
-  },
   "portal:ashby:Ramp": {
    "ok": 1,
    "failed": 0,
@@ -1410,12 +1392,6 @@
    "jobs": 8,
    "errors": []
   },
-  "portal:recruitee:United Al Saqer Group": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 82,
-   "errors": []
-  },
   "portal:greenhouse:VML/WPP Enterprise Solutions": {
    "ok": 1,
    "failed": 0,
@@ -1461,7 +1437,7 @@
   "portal:lever:Weekday (YC W21)": {
    "ok": 1,
    "failed": 0,
-   "jobs": 49,
+   "jobs": 57,
    "errors": []
   },
   "portal:keka:WorkIndia": {
@@ -1511,19 +1487,19 @@
   "linkedin": {
    "ok": 124,
    "failed": 0,
-   "jobs": 176,
+   "jobs": 173,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 845,
+   "jobs": 1008,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 922,
+   "jobs": 879,
    "errors": []
   },
   "discovery:google": {
@@ -1535,7 +1511,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 836,
+   "jobs": 865,
    "errors": []
   },
   "hirist": {
@@ -1564,60 +1540,59 @@
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 11,
-  "queries_failed": 15,
-  "results": 81,
-  "ats_links": 45,
-  "tenants_found": 32,
-  "skipped_known": 10,
+  "queries_run": 9,
+  "queries_failed": 12,
+  "results": 33,
+  "ats_links": 29,
+  "tenants_found": 24,
+  "skipped_known": 4,
   "skipped_recent": 19,
   "added": [],
   "errors": [
-   "site:keka.com/careers (\"Quick Commerce\" OR \"Q-Commerce\") (\"G\u2026: DDGSException: No results found.",
-   "site:jobs.lever.co (\"Quick Commerce\" OR \"Q-Commerce\") (\"Delh\u2026: DDGSException: No results found.",
-   "site:boards.greenhouse.io (\"Quick Commerce\" OR \"Q-Commerce\")\u2026: DDGSException: No results found."
+   "site:jobs.lever.co (\"E-commerce\" OR \"Marketplace\") (\"Bangalo\u2026: TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+   "site:boards.greenhouse.io (\"E-commerce\" OR \"Marketplace\") (\"\u2026: TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out",
+   "site:job-boards.greenhouse.io (\"E-commerce\" OR \"Marketplace\"\u2026: TimeoutException: error sending request for url (https://html.duckduckgo.com/html/) > operation timed out"
   ],
   "stopped_early": true,
   "vetting": {
-   "checked": 2,
+   "checked": 1,
    "kept": 0,
-   "unreadable": 1,
+   "unreadable": 0,
    "no_matching_role": [
-    "Zyte"
+    "Deliverect"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 6,
-  "linkedin": 73,
-  "iimjobs": 4
+  "careers portal": 10,
+  "linkedin": 68,
+  "iimjobs": 1
  },
  "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 19,
+  "got_429": 14,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 6897,
-   "after_filters": 985,
+   "raw": 6792,
+   "after_filters": 979,
    "kept_new": 38
   },
   "linkedin": {
-   "raw": 1021,
-   "after_filters": 371,
-   "kept_new": 24
+   "raw": 1181,
+   "after_filters": 422,
+   "kept_new": 28
   },
   "indeed": {
-   "raw": 922,
-   "after_filters": 316,
-   "kept_new": 2
+   "raw": 879,
+   "after_filters": 309,
+   "kept_new": 1
   },
   "iimjobs": {
-   "raw": 836,
-   "after_filters": 58,
-   "kept_new": 3
+   "raw": 865,
+   "after_filters": 61
   },
   "hirist": {
    "raw": 23,
@@ -1627,25 +1602,20 @@
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Janitri",
-   "Rapid Safety Solutions Pvt Ltd",
-   "USP",
-   "Infosys",
-   "Panache Exhibitions Private Limited",
-   "Hidden Brains InfoTech",
-   "FusionEdge",
-   "Oriental Export Corporation",
-   "self employeed"
+   "Airbound",
+   "Business Developer",
+   "Jobaaj.com",
+   "Vindra Tourism & Travel"
   ],
-  "with_portal": 29
+  "with_portal": 30
  },
  "counts": {
-  "raw": 9699,
-  "after_filters": 1732,
-  "judged": 321,
+  "raw": 9740,
+  "after_filters": 1773,
+  "judged": 334,
   "kept": 67,
-  "duplicates_folded": 37,
-  "on_dashboard": 1173,
+  "duplicates_folded": 40,
+  "on_dashboard": 1197,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,

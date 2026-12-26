@@ -1,44 +1,40 @@
-# Job Hunt – 2026-12-26 11:29 UTC
+# Job Hunt – 2026-12-26 16:07 UTC
 
-**14 new roles today** · 1173 active on the dashboard
+**10 new roles today** · 1197 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 6897 | 985 | 38 |
+| careers portal | 6792 | 979 | 38 |
 | hirist | 23 | 2 | 0 |
-| iimjobs | 836 | 58 | 3 |
-| indeed | 922 | 316 | 2 |
-| linkedin | 1021 | 371 | 24 |
+| iimjobs | 865 | 61 | 0 |
+| indeed | 879 | 309 | 1 |
+| linkedin | 1181 | 422 | 28 |
 
-Auto-watchlist: 400 companies (29 with a readable portal) · added: Janitri, Rapid Safety Solutions Pvt Ltd, USP, Infosys, Panache Exhibitions Private Limited, Hidden Brains InfoTech, FusionEdge, Oriental Export Corporation, self employeed
+Auto-watchlist: 400 companies (30 with a readable portal) · added: Airbound, Business Developer, Jobaaj.com, Vindra Tourism & Travel
 
-ATS search (ddgs): 11/440 queries run (15 failed), 32 portals seen, 0 new companies · STOPPED EARLY (search engine limiting us)
+ATS search (ddgs): 9/440 queries run (12 failed), 24 portals seen, 0 new companies · STOPPED EARLY (search engine limiting us)
 
-## Tier A (6)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Panache Exhibitions Private Limited | Marketing Business Development Manager | Noida | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505293081) |
-| self employeed | PRODUCT MANAGER | India | 1+ yrs | Yes | ₹16–26 LPA | [open](https://in.indeed.com/viewjob?jk=7494751c85243d2e) |
-| GIVA | Associate Program Manager - Supply Chain | Bengaluru | 1-5 yrs | Yes | ~₹10–18 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4506389370) |
-| Janitri | Generalist | Bengaluru | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505273846) |
-| Rapid Safety Solutions Pvt Ltd | Business Development Manager | Surat | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4503867887) |
-| FusionEdge | Business Development Manager | CAFM Sales | Noida | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505201178) |
-
-## Tier B (5)
+## Tier A (3)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Junna Solar Systems Limited | Manager -Corporate strategy & Business Development | Hyderabad | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504700169) |
-| Colliers | Business Development| Project Management | Corporate Fitout | Bangalore | Bengaluru | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4446032853) |
-| Oriental Export Corporation | Manager - Strategy & Projects | Anywhere In India | 3-6 yrs | – | ₹24–30 LPA | [open](https://www.iimjobs.com/j/avp-strategy-projects-1754978) |
-| Talentxo | Associate/Senior Associate - Corporate Strategy | Noida | 1-4 yrs | – | ₹21–25 LPA | [open](https://www.iimjobs.com/j/associatesenior-associate-corporate-strategy-iit-1754970) |
-| Bain & Company | Analyst, Digital Learning | India | 2+ yrs | – | ~₹20–32 LPA (est.) | [open](https://careers.bain.com/jobs/FolderDetail/Analyst-Digital-Learning/113290) |
+| Business Developer | Business Development Manager | Jaipur | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505280451) |
+| Jobaaj.com | Business Development Associate - Debt Syndication J134 | Vadodara | 1-3 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505294300) |
+| Vindra Tourism & Travel | Co-Founder | Patna | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504706264) |
 
-## Tier C (3)
+## Tier B (3)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Crown Decor | Business Development Manager | Kolkata Metropolitan | 5+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504448603) |
-| HRassistance | Journey Orchestration Strategist (Discovery & Optimization) | Mumbai Metropolitan | 5-8 yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4506345063) |
-| L'OREAL INDIA | Manager - Supply Chain Key Account | Mumbai | 5-7 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/loreal-manager-supply-chain-key-account-1754974) |
+| Asian Hires | Business Development Manager (B2B) | Gurugram | not stated | – | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505274533) |
+| PwC India | Tech & Data - System Transformation Data - Manager | Kolkata | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4448799741) |
+| TikTok | Growth Team Lead - GBS | Dubai · United Arab Emirates | 3+ yrs | – | not stated | [open](https://www.linkedin.com/jobs/view/4505217403) |
+
+## Tier C (4)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| Kosher Tissue Products Pvt Ltd | Corporate Sales Officer (B2B)- Bangalore | India | 5+ yrs | Yes | ~₹10–20 LPA (est.) | [open](https://koshertissue.com/company/jobs/corporate-sales-officer-b2b-bangalore/) |
+| Diageo India | Senior Analyst-Contract Investment Management | Bengaluru | not stated | – | ~₹20–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4506605165) |
+| PayPal | Manager, Pricing | Singapore | 5+ yrs | – | not stated | [open](https://www.linkedin.com/jobs/view/4498131993) |
+| PwC India | Salesforce Life Science Cloud- Senior Associate | Bengaluru East | 4+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4495716281) |
