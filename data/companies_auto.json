@@ -240,6 +240,21 @@
   ],
   "last_hit": "2026-12-24"
  },
+ "Alimentiv": {
+  "first_seen": "2026-12-27",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Human Resources Generalist"
+  ],
+  "last_hit": "2026-12-27",
+  "ats": {
+   "type": "lever",
+   "tenant": "alimentiv-2",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Allergan Aesthetics, an AbbVie Company": {
   "first_seen": "2026-12-24",
   "hits": 1,
@@ -588,6 +603,15 @@
   ],
   "last_hit": "2026-12-25"
  },
+ "Bridgestone Americas": {
+  "first_seen": "2026-12-27",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "AEM Product Owner"
+  ],
+  "last_hit": "2026-12-27"
+ },
  "Buildesk": {
   "first_seen": "2026-12-19",
   "hits": 1,
@@ -686,7 +710,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 89,
+  "hits": 90,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -799,6 +823,23 @@
    "Product Manager (Consumer tech)"
   ],
   "last_hit": "2026-12-26"
+ },
+ "Cognition": {
+  "first_seen": "2026-12-27",
+  "hits": 3,
+  "band": "unknown",
+  "titles": [
+   "Program Manager - Field CTOs - EMEA",
+   "GTM Enablement Program Manager (EMEA)",
+   "GTM Enablement Program Manager (APAC)"
+  ],
+  "last_hit": "2026-12-27",
+  "ats": {
+   "type": "ashby",
+   "tenant": "cognition",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Colliers": {
   "first_seen": "2026-11-01",
@@ -957,33 +998,6 @@
   ],
   "last_hit": "2026-12-18"
  },
- "Cure And Care Wellness": {
-  "first_seen": "2026-12-15",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Marketplace Growth Manager"
-  ],
-  "last_hit": "2026-12-15"
- },
- "Cureskin": {
-  "first_seen": "2026-12-15",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Marketplace Growth Manager"
-  ],
-  "last_hit": "2026-12-15"
- },
- "Cymmetri": {
-  "first_seen": "2026-12-15",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager"
-  ],
-  "last_hit": "2026-12-15"
- },
  "DESRI": {
   "first_seen": "2026-12-13",
   "hits": 2,
@@ -1013,7 +1027,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 160,
+  "hits": 161,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1065,7 +1079,7 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 215,
+  "hits": 216,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
@@ -1200,15 +1214,6 @@
    "Strategic Planner"
   ],
   "last_hit": "2026-12-22"
- },
- "EnglishBhashi": {
-  "first_seen": "2026-12-15",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Founding Product & Growth Manager"
-  ],
-  "last_hit": "2026-12-15"
  },
  "Ethos": {
   "first_seen": "2026-12-25",
@@ -1496,7 +1501,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 124,
+  "hits": 126,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1825,7 +1830,7 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 61,
+  "hits": 62,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
@@ -2023,7 +2028,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 81,
+  "hits": 82,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2225,7 +2230,7 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 22,
+  "hits": 23,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
@@ -2240,6 +2245,15 @@
    "country": "in"
   },
   "via": "ats-dork"
+ },
+ "Logenix Logistics India Pvt. Ltd.": {
+  "first_seen": "2026-12-27",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-27"
  },
  "Lokal App": {
   "first_seen": "2026-12-03",
@@ -2772,7 +2786,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 819,
+  "hits": 832,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2870,7 +2884,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 74,
+  "hits": 75,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -3741,13 +3755,13 @@
  },
  "Veeva Systems": {
   "first_seen": "2026-12-08",
-  "hits": 11,
+  "hits": 12,
   "band": "unknown",
   "titles": [
    "Global Program Manager - Commercial Life Sciences",
    "Strategy Associate - Veeva Link"
   ],
-  "last_hit": "2026-12-18",
+  "last_hit": "2026-12-27",
   "ats": {
    "type": "lever",
    "tenant": "veeva",
@@ -3986,7 +4000,7 @@
  },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 22,
+  "hits": 23,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
@@ -4019,7 +4033,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 31,
+  "hits": 32,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"

@@ -1,38 +1,40 @@
-# Job Hunt – 2026-12-27 16:32 UTC
+# Job Hunt – 2026-12-27 19:31 UTC
 
-**8 new roles today** · 1191 active on the dashboard
+**10 new roles today** · 1209 active on the dashboard
 
 | Source | Raw | After filters | New kept |
 |---|---|---|---|
-| careers portal | 6243 | 937 | 26 |
-| hirist | 8 | 0 | 0 |
-| iimjobs | 627 | 31 | 0 |
-| indeed | 751 | 261 | 0 |
-| linkedin | 946 | 371 | 19 |
+| careers portal | 6865 | 971 | 41 |
+| hirist | 2 | 0 | 0 |
+| iimjobs | 258 | 35 | 1 |
+| indeed | 743 | 256 | 0 |
+| linkedin | 1291 | 430 | 18 |
 
-Auto-watchlist: 400 companies (31 with a readable portal) · added: Altifrost Private Limited, Krisala Developers, Safar.pe | Corporate Mobility SaaS, EVERSANA
+Auto-watchlist: 400 companies (31 with a readable portal) · added: Logenix Logistics India Pvt. Ltd., Bridgestone Americas
 
-ATS search (ddgs): 14/440 queries run (16 failed), 64 portals seen, 0 new companies
+ATS search (ddgs): 21/440 queries run (9 failed), 84 portals seen, 2 new companies · Cognition (ashby:cognition), Alimentiv (lever:alimentiv-2)
 
-## Tier A (3)
-
-| Company | Role | Location | Exp | MBA | Pay | Link |
-|---|---|---|---|---|---|---|
-| Altifrost Private Limited | Deputy Manager (Sales and Strategy) | Ramnagar | 2+ yrs | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505504610) |
-| Krisala Developers | Deputy Manager Business Strategy | Pune | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4506651305) |
-| Safar.pe | Corporate Mobility SaaS | Business Development Executive | Indore | 2-5 yrs | Yes | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4504719653) |
-
-## Tier B (4)
+## Tier A (1)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| Archer | S&C GN - Data&AI - Life Sciences - Consultant | Gurugram | 4+ yrs | – | ~₹10–20 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505503911) |
-| Google | Account Strategist, Commerce, Mid-Market Sales, Google Customer Solutions | Bengaluru | not stated | – | ~₹30–50 LPA (est.) | [open](https://www.google.com/about/careers/applications/jobs/results/123199446065259206-software-engineer-phd-early-career-2027) |
-| Crossing Hurdles | Business Development Manager - Growth Lead | Gurugram | 4-5 yrs | – | ~₹28–45 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4498884621) |
-| TikTok | TikTok Shop - Regional Seller Governance Strategy Manager | Singapore | 2+ yrs | – | not stated | [open](https://www.linkedin.com/jobs/view/4505253866) |
+| Logenix Logistics India Pvt. Ltd. | Business Development Manager | Delhi | not stated | Yes | ~₹18–32 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4505527555) |
 
-## Tier C (1)
+## Tier B (6)
 
 | Company | Role | Location | Exp | MBA | Pay | Link |
 |---|---|---|---|---|---|---|
-| PwC India | Senior Associate - Sourcing & Procurement - Artificial Intelligence | Bengaluru East | 4+ yrs | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4488929514) |
+| Ingram Micro | Business Development Manager - Data & AI | Dubai · United Arab Emirates | not stated | – | not stated | [open](https://www.linkedin.com/jobs/view/4497794358) |
+| EY GDS | Senior Consultant - PAS WKFA - National - CNS-PC-Talent - BLR/HYD/Mumbai | Bengaluru | not stated | – | ~₹26–42 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4462268249) |
+| UB Hiring Services | Sales Manager - B2B Industrial Products | Bengaluru | 3-5 yrs | – | ~₹18–32 LPA (est.) | [open](https://www.iimjobs.com/j/sales-manager-b2b-industrial-products-south-india-1755049) |
+| Alimentiv | Human Resources Generalist | Ahmedabad | not stated | – | ~₹18–32 LPA (est.) | [open](https://jobs.lever.co/alimentiv-2/47105710-0d93-49eb-9626-9553c00ba8e6) |
+| Cognition | GTM Operations - Europe | London | not stated | – | not stated | [open](https://jobs.ashbyhq.com/cognition/05ded615-e35d-4e2f-bdda-f6defbdac3b7) |
+| Cognition | GTM Ops PubSec - EMEA | London | not stated | – | not stated | [open](https://jobs.ashbyhq.com/cognition/b4f50c0e-2fd2-4392-89e3-be0cd1dc9fa9) |
+
+## Tier C (3)
+
+| Company | Role | Location | Exp | MBA | Pay | Link |
+|---|---|---|---|---|---|---|
+| PwC India | Salesforce FSL- Sr. Associate | Bengaluru East | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4454113401) |
+| PwC India | Assurance – Risk Modelling Services - Market/ Liquidity Risk Specialist - Associate | Bengaluru East | not stated | – | ~₹16–24 LPA (est.) | [open](https://www.linkedin.com/jobs/view/4481032866) |
+| Cognition | GTM Enablement Program Manager (EMEA) | London · Singapore | 5+ yrs | – | not stated | [open](https://jobs.ashbyhq.com/cognition/04026ff0-52bb-4ab2-a9e3-d3b24a599235) |
