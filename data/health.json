@@ -842,6 +842,12 @@
    "jobs": 45,
    "errors": []
   },
+  "portal:keka:21kschool": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 46,
+   "errors": []
+  },
   "portal:greenhouse:66degrees": {
    "ok": 1,
    "failed": 0,
@@ -890,12 +896,6 @@
    "ok": 1,
    "failed": 0,
    "jobs": 77,
-   "errors": []
-  },
-  "portal:smartrecruiters:AnimalNutritionHealthNederlandBV": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 6,
    "errors": []
   },
   "portal:ashby:Atlys": {
@@ -1048,6 +1048,12 @@
    "jobs": 13,
    "errors": []
   },
+  "portal:ashby:Foundational": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 30,
+   "errors": []
+  },
   "portal:keka:Founderlink": {
    "ok": 1,
    "failed": 0,
@@ -1094,6 +1100,12 @@
    "jobs": 7,
    "errors": []
   },
+  "portal:ashby:Humanarchive": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 11,
+   "errors": []
+  },
   "portal:greenhouse:IMC": {
    "ok": 1,
    "failed": 0,
@@ -1104,6 +1116,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 26,
+   "errors": []
+  },
+  "portal:keka:INTEGRO FINSERV PRIVATE LIMITED": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 18,
    "errors": []
   },
   "portal:greenhouse:Indeed": {
@@ -1124,12 +1142,6 @@
    "ok": 1,
    "failed": 0,
    "jobs": 62,
-   "errors": []
-  },
-  "portal:greenhouse:Insurity India": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 29,
    "errors": []
   },
   "portal:smartrecruiters:JobsForHumanity": {
@@ -1186,12 +1198,6 @@
    "jobs": 18,
    "errors": []
   },
-  "portal:workable:Maxwellenergy": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 22,
-   "errors": []
-  },
   "portal:workable:Minderacraft": {
    "ok": 1,
    "failed": 0,
@@ -1237,7 +1243,7 @@
   "portal:lever:Nium": {
    "ok": 1,
    "failed": 0,
-   "jobs": 22,
+   "jobs": 23,
    "errors": []
   },
   "portal:ashby:Nivoda": {
@@ -1253,10 +1259,12 @@
    "errors": []
   },
   "portal:lever:Paytm Payments Services": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 579,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=30)"
+   ]
   },
   "portal:workday:Philips": {
    "ok": 0,
@@ -1314,12 +1322,6 @@
    "jobs": 81,
    "errors": []
   },
-  "portal:greenhouse:Sauce Labs Inc.": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 9,
-   "errors": []
-  },
   "portal:keka:Scimplify": {
    "ok": 1,
    "failed": 0,
@@ -1336,12 +1338,6 @@
    "ok": 1,
    "failed": 0,
    "jobs": 9,
-   "errors": []
-  },
-  "portal:keka:Swageazy": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 7,
    "errors": []
   },
   "portal:ashby:TELUS Digital": {
@@ -1416,12 +1412,6 @@
    "jobs": 97,
    "errors": []
   },
-  "portal:smartrecruiters:WCube": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 8,
-   "errors": []
-  },
   "portal:greenhouse:WPP": {
    "ok": 1,
    "failed": 0,
@@ -1484,46 +1474,22 @@
    "jobs": 16,
    "errors": []
   },
-  "portal:keka:INTEGRO FINSERV PRIVATE LIMITED": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 18,
-   "errors": []
-  },
-  "portal:ashby:Foundational": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 30,
-   "errors": []
-  },
-  "portal:keka:21kschool": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 46,
-   "errors": []
-  },
-  "portal:ashby:Humanarchive": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 11,
-   "errors": []
-  },
   "linkedin": {
    "ok": 124,
    "failed": 0,
-   "jobs": 184,
+   "jobs": 88,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 928,
+   "jobs": 858,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 798,
+   "jobs": 751,
    "errors": []
   },
   "discovery:google": {
@@ -1535,7 +1501,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 616,
+   "jobs": 627,
    "errors": []
   },
   "hirist": {
@@ -1559,72 +1525,76 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
+  },
+  "descriptions": {
+   "ok": 0,
+   "failed": 2,
+   "jobs": 0,
+   "errors": [
+    "Walmart Senior Technology Strategy: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
+    "Walmart (IND) Manager, Administrative Support: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 12,
-  "queries_failed": 18,
-  "results": 85,
-  "ats_links": 62,
-  "tenants_found": 41,
+  "queries_run": 14,
+  "queries_failed": 16,
+  "results": 103,
+  "ats_links": 82,
+  "tenants_found": 64,
   "skipped_known": 13,
-  "skipped_recent": 19,
-  "added": [
-   "INTEGRO FINSERV PRIVATE LIMITED (keka:integro)",
-   "Foundational (ashby:foundational)",
-   "21kschool (keka:21kschool)",
-   "Humanarchive (ashby:humanarchive)"
-  ],
+  "skipped_recent": 44,
+  "added": [],
   "errors": [
-   "site:apply.workable.com (\"Founder's Office\" OR \"Chief of Sta\u2026: DDGSException: No results found.",
-   "site:jobs.smartrecruiters.com (\"Founder's Office\" OR \"Chief \u2026: DDGSException: No results found.",
-   "site:recruitee.com (\"Founder's Office\" OR \"Chief of Staff\") \u2026: DDGSException: No results found."
+   "site:jobs.lever.co (\"Strategy Manager\" OR \"Strategy Associat\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Strategy Manager\" OR \"Strategy Assoc\u2026: DDGSException: No results found.",
+   "site:jobs.smartrecruiters.com (\"Strategy Manager\" OR \"Strate\u2026: DDGSException: No results found."
   ],
   "stopped_early": false,
   "vetting": {
-   "checked": 7,
-   "kept": 4,
+   "checked": 6,
+   "kept": 0,
    "unreadable": 0,
    "no_matching_role": [
-    "Nous",
-    "Vetcove",
-    "Forus"
+    "Care 365",
+    "Assetplus",
+    "Marqeta Inc",
+    "Tailscale",
+    "Qiddiya Investment Company 1",
+    "Carta"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 8,
-  "linkedin": 60,
-  "iimjobs": 9
+  "careers portal": 18,
+  "linkedin": 64
  },
  "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 17,
+  "got_429": 13,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 6902,
-   "after_filters": 973,
-   "kept_new": 41
+   "raw": 6243,
+   "after_filters": 937,
+   "kept_new": 26
   },
   "linkedin": {
-   "raw": 1112,
-   "after_filters": 377,
-   "kept_new": 30
+   "raw": 946,
+   "after_filters": 371,
+   "kept_new": 19
   },
   "indeed": {
-   "raw": 798,
-   "after_filters": 269,
-   "kept_new": 1
+   "raw": 751,
+   "after_filters": 261
   },
   "iimjobs": {
-   "raw": 616,
-   "after_filters": 31,
-   "kept_new": 1
+   "raw": 627,
+   "after_filters": 31
   },
   "hirist": {
    "raw": 8
@@ -1633,28 +1603,24 @@
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "AMBAR GROUP",
-   "Techeon IT",
-   "InstaLaxmi",
-   "Pi2 Square Private Limited",
-   "Nil",
-   "Kraft Heinz",
-   "Peachtree Capital Partners",
-   "Ruckus Advertising and Events"
+   "Altifrost Private Limited",
+   "Krisala Developers",
+   "Safar.pe | Corporate Mobility SaaS",
+   "EVERSANA"
   ],
-  "with_portal": 30
+  "with_portal": 31
  },
  "counts": {
-  "raw": 9436,
-  "after_filters": 1650,
-  "judged": 231,
-  "kept": 73,
-  "duplicates_folded": 40,
-  "on_dashboard": 1176,
+  "raw": 8575,
+  "after_filters": 1600,
+  "judged": 286,
+  "kept": 45,
+  "duplicates_folded": 25,
+  "on_dashboard": 1191,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 404
+   "auto": 400
   }
  }
 }
