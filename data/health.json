@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-27",
+ "run_date": "2026-12-28",
  "first_run": false,
  "sources": {
   "portal:darwinbox:Porter": {
@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 57,
+   "jobs": 66,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -39,7 +39,7 @@
   "portal:smartrecruiters:Swiggy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 121,
+   "jobs": 120,
    "errors": []
   },
   "portal:recruitee:Lenskart": {
@@ -63,7 +63,7 @@
   "portal:workday:Walmart": {
    "ok": 1,
    "failed": 0,
-   "jobs": 163,
+   "jobs": 165,
    "errors": []
   },
   "portal:workday:Visa": {
@@ -91,7 +91,7 @@
   "portal:smartrecruiters:PhonePe": {
    "ok": 1,
    "failed": 0,
-   "jobs": 186,
+   "jobs": 187,
    "errors": []
   },
   "portal:darwinbox:boAt": {
@@ -113,7 +113,7 @@
   "portal:makemytrip:MakeMyTrip": {
    "ok": 1,
    "failed": 0,
-   "jobs": 55,
+   "jobs": 54,
    "errors": []
   },
   "portal:keka:SolarSquare": {
@@ -133,7 +133,7 @@
   "portal:keka:GoKwik": {
    "ok": 1,
    "failed": 0,
-   "jobs": 22,
+   "jobs": 27,
    "errors": []
   },
   "portal:workday:Mastercard": {
@@ -291,7 +291,7 @@
   "portal:smartrecruiters:ixigo": {
    "ok": 1,
    "failed": 0,
-   "jobs": 9,
+   "jobs": 10,
    "errors": []
   },
   "portal:darwinbox:OYO": {
@@ -437,7 +437,7 @@
   "portal:lever:Mindtickle": {
    "ok": 1,
    "failed": 0,
-   "jobs": 16,
+   "jobs": 15,
    "errors": []
   },
   "portal:darwinbox:LeadSquared": {
@@ -537,7 +537,7 @@
   "portal:ashby:Sarvam AI": {
    "ok": 1,
    "failed": 0,
-   "jobs": 46,
+   "jobs": 49,
    "errors": []
   },
   "portal:greenhouse:Observe.AI": {
@@ -585,7 +585,7 @@
   "portal:keka:Signzy": {
    "ok": 1,
    "failed": 0,
-   "jobs": 17,
+   "jobs": 14,
    "errors": []
   },
   "portal:darwinbox:M2P Fintech": {
@@ -839,7 +839,7 @@
   "portal:keka:10decoders": {
    "ok": 1,
    "failed": 0,
-   "jobs": 45,
+   "jobs": 47,
    "errors": []
   },
   "portal:keka:21kschool": {
@@ -889,13 +889,19 @@
   "portal:ashby:Airwallex": {
    "ok": 1,
    "failed": 0,
-   "jobs": 208,
+   "jobs": 207,
+   "errors": []
+  },
+  "portal:lever:Alimentiv": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 6,
    "errors": []
   },
   "portal:greenhouse:AlphaSense": {
    "ok": 1,
    "failed": 0,
-   "jobs": 77,
+   "jobs": 76,
    "errors": []
   },
   "portal:ashby:Atlys": {
@@ -948,10 +954,16 @@
    "jobs": 188,
    "errors": []
   },
+  "portal:ashby:Cognition": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 40,
+   "errors": []
+  },
   "portal:smartrecruiters:Colliers": {
    "ok": 1,
    "failed": 0,
-   "jobs": 43,
+   "jobs": 42,
    "errors": []
   },
   "portal:ashby:Column": {
@@ -975,7 +987,7 @@
   "portal:keka:Convegenius": {
    "ok": 1,
    "failed": 0,
-   "jobs": 34,
+   "jobs": 35,
    "errors": []
   },
   "portal:keka:Credvest India Pvt Ltd": {
@@ -1007,7 +1019,7 @@
   "portal:keka:Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
    "ok": 1,
    "failed": 0,
-   "jobs": 11,
+   "jobs": 10,
    "errors": []
   },
   "portal:greenhouse:EBANX": {
@@ -1027,13 +1039,13 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "skipped: careers site refused automated requests on 2026-12-21"
+    "AccessBlocked: Cloudflare refused the request (403) for https://exl.darwinbox.in"
    ]
   },
   "portal:keka:Eccouncil": {
    "ok": 1,
    "failed": 0,
-   "jobs": 11,
+   "jobs": 9,
    "errors": []
   },
   "portal:ashby:ElevenLabs": {
@@ -1103,7 +1115,7 @@
   "portal:workable:Hadley Designs": {
    "ok": 1,
    "failed": 0,
-   "jobs": 7,
+   "jobs": 8,
    "errors": []
   },
   "portal:ashby:Humanarchive": {
@@ -1115,13 +1127,13 @@
   "portal:greenhouse:IMC": {
    "ok": 1,
    "failed": 0,
-   "jobs": 22,
+   "jobs": 21,
    "errors": []
   },
   "portal:smartrecruiters:INDEGENELIMITED": {
    "ok": 1,
    "failed": 0,
-   "jobs": 26,
+   "jobs": 28,
    "errors": []
   },
   "portal:keka:INTEGRO FINSERV PRIVATE LIMITED": {
@@ -1147,7 +1159,7 @@
   "portal:workable:Innovaccer Analytics": {
    "ok": 1,
    "failed": 0,
-   "jobs": 62,
+   "jobs": 61,
    "errors": []
   },
   "portal:smartrecruiters:JobsForHumanity": {
@@ -1183,7 +1195,7 @@
   "portal:workable:Lokal App": {
    "ok": 1,
    "failed": 0,
-   "jobs": 69,
+   "jobs": 66,
    "errors": []
   },
   "portal:keka:Luna": {
@@ -1213,13 +1225,13 @@
   "portal:keka:Mosaic Wellness": {
    "ok": 1,
    "failed": 0,
-   "jobs": 36,
+   "jobs": 38,
    "errors": []
   },
   "portal:keka:Mosaicwellness": {
    "ok": 1,
    "failed": 0,
-   "jobs": 36,
+   "jobs": 38,
    "errors": []
   },
   "portal:greenhouse:Nasdaq": {
@@ -1243,7 +1255,7 @@
   "portal:greenhouse:NiCE": {
    "ok": 1,
    "failed": 0,
-   "jobs": 57,
+   "jobs": 53,
    "errors": []
   },
   "portal:lever:Nium": {
@@ -1267,7 +1279,7 @@
   "portal:lever:Paytm Payments Services": {
    "ok": 1,
    "failed": 0,
-   "jobs": 579,
+   "jobs": 581,
    "errors": []
   },
   "portal:workday:Philips": {
@@ -1287,7 +1299,7 @@
   "portal:ashby:Qlub": {
    "ok": 1,
    "failed": 0,
-   "jobs": 15,
+   "jobs": 12,
    "errors": []
   },
   "portal:ashby:Ramp": {
@@ -1305,7 +1317,7 @@
   "portal:greenhouse:Razorpay Software Private Limited": {
    "ok": 1,
    "failed": 0,
-   "jobs": 17,
+   "jobs": 22,
    "errors": []
   },
   "portal:greenhouse:Redwood Software": {
@@ -1317,13 +1329,13 @@
   "portal:workable:Rentokil Initial": {
    "ok": 1,
    "failed": 0,
-   "jobs": 306,
+   "jobs": 307,
    "errors": []
   },
   "portal:smartrecruiters:SAPITBusinessSysteme": {
    "ok": 1,
    "failed": 0,
-   "jobs": 81,
+   "jobs": 80,
    "errors": []
   },
   "portal:keka:Scimplify": {
@@ -1365,13 +1377,13 @@
   "portal:keka:The/Nudge": {
    "ok": 1,
    "failed": 0,
-   "jobs": 35,
+   "jobs": 33,
    "errors": []
   },
   "portal:keka:The/Nudge Institute": {
    "ok": 1,
    "failed": 0,
-   "jobs": 35,
+   "jobs": 33,
    "errors": []
   },
   "portal:ashby:Trailhq": {
@@ -1425,7 +1437,7 @@
   "portal:greenhouse:WPP Media": {
    "ok": 1,
    "failed": 0,
-   "jobs": 280,
+   "jobs": 281,
    "errors": []
   },
   "portal:lever:Weekday (YC W21)": {
@@ -1449,13 +1461,13 @@
   "portal:workable:YouTrip": {
    "ok": 1,
    "failed": 0,
-   "jobs": 44,
+   "jobs": 43,
    "errors": []
   },
   "portal:greenhouse:Zeta Global": {
    "ok": 1,
    "failed": 0,
-   "jobs": 36,
+   "jobs": 35,
    "errors": []
   },
   "portal:darwinbox:Zydus Group": {
@@ -1478,34 +1490,22 @@
    "jobs": 16,
    "errors": []
   },
-  "portal:ashby:Cognition": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 40,
-   "errors": []
-  },
-  "portal:lever:Alimentiv": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 6,
-   "errors": []
-  },
   "linkedin": {
    "ok": 124,
    "failed": 0,
-   "jobs": 165,
+   "jobs": 187,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 1126,
+   "jobs": 967,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 743,
+   "jobs": 881,
    "errors": []
   },
   "discovery:google": {
@@ -1517,13 +1517,13 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 258,
+   "jobs": 685,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 2,
+   "jobs": 4,
    "errors": []
   },
   "instahyre": {
@@ -1546,40 +1546,36 @@
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 21,
-  "queries_failed": 9,
-  "results": 163,
-  "ats_links": 109,
-  "tenants_found": 84,
-  "skipped_known": 13,
-  "skipped_recent": 63,
-  "added": [
-   "Cognition (ashby:cognition)",
-   "Alimentiv (lever:alimentiv-2)"
-  ],
+  "queries_run": 16,
+  "queries_failed": 14,
+  "results": 105,
+  "ats_links": 95,
+  "tenants_found": 59,
+  "skipped_known": 14,
+  "skipped_recent": 41,
+  "added": [],
   "errors": [
-   "site:boards.greenhouse.io (\"Generalist\" OR \"Business Manager\u2026: DDGSException: No results found.",
-   "site:boards.greenhouse.io (\"Generalist\" OR \"Business Manager\u2026: DDGSException: No results found.",
-   "site:job-boards.greenhouse.io (\"Generalist\" OR \"Business Man\u2026: DDGSException: No results found."
+   "site:jobs.smartrecruiters.com (\"Generalist\" OR \"Business Man\u2026: DDGSException: No results found.",
+   "site:recruitee.com (\"Generalist\" OR \"Business Manager\") (\"Hy\u2026: DDGSException: No results found.",
+   "site:boards.greenhouse.io (\"Strategic Initiatives\" OR \"Speci\u2026: DDGSException: No results found."
   ],
   "stopped_early": false,
   "vetting": {
-   "checked": 7,
-   "kept": 2,
+   "checked": 4,
+   "kept": 0,
    "unreadable": 0,
    "no_matching_role": [
-    "Thf",
-    "Mavria",
-    "MicroStrategy1",
-    "Talkdesk",
-    "Magicrete"
+    "Valthos",
+    "AirTrunk",
+    "Cohere",
+    "Doxel"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 7,
-  "linkedin": 43,
-  "iimjobs": 3
+  "careers portal": 12,
+  "linkedin": 126,
+  "iimjobs": 21
  },
  "linkedin_detail_blocked": false,
  "workday": {
@@ -1589,47 +1585,65 @@
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 6865,
-   "after_filters": 971,
-   "kept_new": 41
+   "raw": 6874,
+   "after_filters": 943,
+   "kept_new": 39
   },
   "linkedin": {
-   "raw": 1291,
-   "after_filters": 430,
-   "kept_new": 18
+   "raw": 1154,
+   "after_filters": 453,
+   "kept_new": 46
   },
   "indeed": {
-   "raw": 743,
-   "after_filters": 256
+   "raw": 881,
+   "after_filters": 316,
+   "kept_new": 6
   },
   "iimjobs": {
-   "raw": 258,
-   "after_filters": 35,
-   "kept_new": 1
+   "raw": 685,
+   "after_filters": 61,
+   "kept_new": 12
   },
   "hirist": {
-   "raw": 2
+   "raw": 4
   }
  },
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "Logenix Logistics India Pvt. Ltd.",
-   "Bridgestone Americas"
+   "Kem Media",
+   "Pure Earth India",
+   "Good Universe",
+   "Nouryon",
+   "SKF Group",
+   "Essence Innovation",
+   "Successive Digital",
+   "Biological E. Limited",
+   "WapHire",
+   "InCred Financial Services",
+   "Priwexus",
+   "COXVI TECHNOLOGIES PRIVATE LIMITED",
+   "XSEED Education",
+   "Corenza",
+   "Maison Valoir",
+   "IRIS Business Services",
+   "Probe42",
+   "Giniminds",
+   "Bhavik Ent Care"
   ],
-  "with_portal": 31
+  "with_portal": 28
  },
  "counts": {
-  "raw": 9159,
-  "after_filters": 1692,
-  "judged": 160,
-  "kept": 60,
-  "duplicates_folded": 39,
-  "on_dashboard": 1209,
+  "raw": 9598,
+  "after_filters": 1773,
+  "judged": 602,
+  "kept": 103,
+  "duplicates_folded": 37,
+  "on_dashboard": 1200,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 402
+   "auto": 400
   }
  }
 }
