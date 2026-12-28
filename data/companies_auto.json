@@ -237,15 +237,6 @@
   ],
   "last_hit": "2026-12-24"
  },
- "Allocator One Group": {
-  "first_seen": "2026-12-16",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Manager, Business Development, Emerging Fund Managers"
-  ],
-  "last_hit": "2026-12-16"
- },
  "Alltex Exim Pvt. Ltd.": {
   "first_seen": "2026-12-18",
   "hits": 1,
@@ -507,12 +498,12 @@
  },
  "Bayer": {
   "first_seen": "2026-12-14",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Business Development Lead – West & Central Africa (WCA)"
   ],
-  "last_hit": "2026-12-20"
+  "last_hit": "2026-12-28"
  },
  "Bhavik Ent Care": {
   "first_seen": "2026-12-28",
@@ -692,7 +683,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 91,
+  "hits": 92,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -1009,7 +1000,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 162,
+  "hits": 163,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1076,6 +1067,15 @@
    "Group Product Manager, Payments APAC"
   ],
   "last_hit": "2026-12-22"
+ },
+ "EBG Group": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Chief of Staff"
+  ],
+  "last_hit": "2026-12-28"
  },
  "EME": {
   "first_seen": "2026-12-20",
@@ -1178,15 +1178,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "Elysium Technologies Private Limited": {
-  "first_seen": "2026-12-16",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Executive- 1+ Years"
-  ],
-  "last_hit": "2026-12-16"
  },
  "Emerson": {
   "first_seen": "2026-12-22",
@@ -1474,16 +1465,16 @@
  },
  "Genpact": {
   "first_seen": "2026-09-23",
-  "hits": 68,
+  "hits": 74,
   "band": "unknown",
   "titles": [
    "Consultant - Enterprise Risk Advisory 4B"
   ],
-  "last_hit": "2026-12-23"
+  "last_hit": "2026-12-28"
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 128,
+  "hits": 130,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1702,12 +1693,12 @@
  },
  "IBM": {
   "first_seen": "2026-12-15",
-  "hits": 5,
+  "hits": 6,
   "band": "unknown",
   "titles": [
    "Business Transformation Consultant-Supply Chain Planning"
   ],
-  "last_hit": "2026-12-26"
+  "last_hit": "2026-12-28"
  },
  "IDfy": {
   "first_seen": "2026-12-18",
@@ -1857,14 +1848,14 @@
  },
  "Innovaccer Analytics": {
   "first_seen": "2026-12-05",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "3865-Senior Associate-Strategic Business Development",
    "3875-Senior Associate-Strategic Business Development",
    "4420-Lead- Strategic Business Development"
   ],
-  "last_hit": "2026-12-25",
+  "last_hit": "2026-12-28",
   "ats": {
    "type": "workable",
    "tenant": "innovaccer-analytics",
@@ -2046,7 +2037,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 83,
+  "hits": 84,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2152,12 +2143,12 @@
  },
  "Kroll": {
   "first_seen": "2026-12-20",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Consultant, Valuation Services"
   ],
-  "last_hit": "2026-12-20"
+  "last_hit": "2026-12-28"
  },
  "Krwizard": {
   "first_seen": "2026-12-24",
@@ -2195,15 +2186,6 @@
   ],
   "last_hit": "2026-12-17"
  },
- "Ladder of Changes": {
-  "first_seen": "2026-12-16",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Retail Consultant - Business Development"
-  ],
-  "last_hit": "2026-12-16"
- },
  "Leica Microsystems": {
   "first_seen": "2026-12-21",
   "hits": 1,
@@ -2213,6 +2195,15 @@
   ],
   "last_hit": "2026-12-21"
  },
+ "Leumas": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Associate Manager - Founder's Office"
+  ],
+  "last_hit": "2026-12-28"
+ },
  "LifeCell International Pvt.Ltd": {
   "first_seen": "2026-12-18",
   "hits": 1,
@@ -2221,21 +2212,6 @@
    "Business Development Manager (Oncology & Allied Sales – Diagnostic Services)"
   ],
   "last_hit": "2026-12-18"
- },
- "Lighthouse": {
-  "first_seen": "2026-12-16",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager India"
-  ],
-  "last_hit": "2026-12-16",
-  "ats": {
-   "type": "greenhouse",
-   "tenant": "lighthouse",
-   "harvested": true
-  },
-  "via": "ats-dork"
  },
  "LimitLoop": {
   "first_seen": "2026-12-26",
@@ -2257,7 +2233,7 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 24,
+  "hits": 25,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
@@ -2387,15 +2363,6 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-12-28"
- },
- "MantriAI": {
-  "first_seen": "2026-12-16",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Product Manager"
-  ],
-  "last_hit": "2026-12-16"
  },
  "Marcura": {
   "first_seen": "2026-12-19",
@@ -2570,15 +2537,6 @@
   },
   "via": "ats-dork"
  },
- "NationBuilding Foundation of India": {
-  "first_seen": "2026-12-16",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Program Manager"
-  ],
-  "last_hit": "2026-12-16"
- },
  "Neuroniks": {
   "first_seen": "2026-12-07",
   "hits": 1,
@@ -2752,6 +2710,15 @@
   ],
   "last_hit": "2026-12-22"
  },
+ "Oprila Inc": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Job Description – Digital Marketing & Growth Specialist"
+  ],
+  "last_hit": "2026-12-28"
+ },
  "Oriental Export Corporation": {
   "first_seen": "2026-12-26",
   "hits": 1,
@@ -2781,7 +2748,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 843,
+  "hits": 854,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2897,7 +2864,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 76,
+  "hits": 77,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -3270,6 +3237,15 @@
   ],
   "last_hit": "2026-12-21"
  },
+ "Shreeshyam Consulting": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Product Manager"
+  ],
+  "last_hit": "2026-12-28"
+ },
  "Siemens": {
   "first_seen": "2026-11-16",
   "hits": 10,
@@ -3278,6 +3254,24 @@
    "Senior Manager - Business Development"
   ],
   "last_hit": "2026-12-25"
+ },
+ "Sigmoid": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Founder Office - Analyst"
+  ],
+  "last_hit": "2026-12-28"
+ },
+ "Skilido": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "District Transformation Fellow – Tourism & Economic Development"
+  ],
+  "last_hit": "2026-12-28"
  },
  "SkillYT": {
   "first_seen": "2026-12-21",
@@ -3626,15 +3620,6 @@
   ],
   "last_hit": "2026-12-22"
  },
- "Univest": {
-  "first_seen": "2026-12-05",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Growth Manager"
-  ],
-  "last_hit": "2026-12-16"
- },
  "Uplers": {
   "first_seen": "2026-10-05",
   "hits": 26,
@@ -3769,6 +3754,15 @@
    "AGM-Sales Transformation"
   ],
   "last_hit": "2026-12-19"
+ },
+ "Voice India": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Specialist"
+  ],
+  "last_hit": "2026-12-28"
  },
  "WPP": {
   "first_seen": "2026-12-03",
@@ -3993,7 +3987,7 @@
  },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 24,
+  "hits": 25,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
@@ -4026,7 +4020,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 33,
+  "hits": 34,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
