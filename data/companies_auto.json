@@ -136,7 +136,7 @@
  },
  "Aditya Birla Group": {
   "first_seen": "2026-12-08",
-  "hits": 8,
+  "hits": 9,
   "band": "unknown",
   "titles": [
    "Lead Supply Chain, Emerging Growth Opportunities"
@@ -151,6 +151,22 @@
    "Manager – Raw Materials Strategy"
   ],
   "last_hit": "2026-12-17"
+ },
+ "Ai Acquisition": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Community Growth Manager",
+   "Operations Manager - Build & Own"
+  ],
+  "last_hit": "2026-12-28",
+  "ats": {
+   "type": "workable",
+   "tenant": "ai-acquisition",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Airbound": {
   "first_seen": "2026-12-26",
@@ -433,21 +449,6 @@
   ],
   "last_hit": "2026-12-21"
  },
- "Automios": {
-  "first_seen": "2026-12-18",
-  "hits": 0,
-  "band": "unknown",
-  "titles": [
-   "Business Analyst"
-  ],
-  "last_hit": "2026-12-18",
-  "ats": {
-   "type": "keka",
-   "tenant": "automios",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Avenircollective": {
   "first_seen": "2026-12-19",
   "hits": 0,
@@ -504,6 +505,21 @@
    "Business Development Lead – West & Central Africa (WCA)"
   ],
   "last_hit": "2026-12-28"
+ },
+ "Bettercollective": {
+  "first_seen": "2026-12-28",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Mobile App Retention Manager"
+  ],
+  "last_hit": "2026-12-28",
+  "ats": {
+   "type": "recruitee",
+   "tenant": "bettercollective",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Bhavik Ent Care": {
   "first_seen": "2026-12-28",
@@ -683,7 +699,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 92,
+  "hits": 93,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -778,15 +794,6 @@
    "Senior Manager – Business Development & Technology Sales"
   ],
   "last_hit": "2026-12-19"
- },
- "Cocoblu Retail": {
-  "first_seen": "2026-12-16",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Category Manager / Vendor Manager opportunity_Cocoblu Retail_1 to 4 years only"
-  ],
-  "last_hit": "2026-12-16"
  },
  "CodeRound AI": {
   "first_seen": "2026-12-26",
@@ -1000,7 +1007,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 163,
+  "hits": 164,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1097,12 +1104,12 @@
  },
  "EXL": {
   "first_seen": "2026-12-06",
-  "hits": 3,
+  "hits": 4,
   "band": "unknown",
   "titles": [
    "Project Manager with AI Skills"
   ],
-  "last_hit": "2026-12-24"
+  "last_hit": "2026-12-28"
  },
  "Eaton": {
   "first_seen": "2026-10-17",
@@ -1374,23 +1381,6 @@
   },
   "via": "ats-dork"
  },
- "Founderlink": {
-  "first_seen": "2026-12-14",
-  "hits": 4,
-  "band": "unknown",
-  "titles": [
-   "AI Growth Marketer",
-   "Growth Consultant- Startup",
-   "Growth Consultant - SME Team"
-  ],
-  "last_hit": "2026-12-16",
-  "ats": {
-   "type": "keka",
-   "tenant": "founderlink",
-   "harvested": true
-  },
-  "via": "ats-dork"
- },
  "Founders Factory": {
   "first_seen": "2026-12-22",
   "hits": 7,
@@ -1474,7 +1464,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 130,
+  "hits": 132,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1561,12 +1551,12 @@
  },
  "HCLTech": {
   "first_seen": "2026-10-29",
-  "hits": 25,
+  "hits": 26,
   "band": "unknown",
   "titles": [
    "AI Advisory -Deputy Manager"
   ],
-  "last_hit": "2026-12-24"
+  "last_hit": "2026-12-28"
  },
  "HEALTHEDGE TECHNOLOGIES INDIA PRIVATE LIMITED": {
   "first_seen": "2026-12-17",
@@ -1828,6 +1818,15 @@
   ],
   "last_hit": "2026-12-22"
  },
+ "IndiaIT360": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager"
+  ],
+  "last_hit": "2026-12-28"
+ },
  "Infosys": {
   "first_seen": "2026-12-26",
   "hits": 3,
@@ -1839,7 +1838,7 @@
  },
  "Ingram Micro": {
   "first_seen": "2026-11-08",
-  "hits": 63,
+  "hits": 64,
   "band": "unknown",
   "titles": [
    "Client Manager - Business Development | AWS"
@@ -2008,6 +2007,15 @@
   ],
   "last_hit": "2026-12-26"
  },
+ "Jurisiti": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Performance Marketing & Growth Manager"
+  ],
+  "last_hit": "2026-12-28"
+ },
  "K12 Techno Services Pvt. Ltd.": {
   "first_seen": "2026-12-24",
   "hits": 2,
@@ -2037,7 +2045,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 84,
+  "hits": 85,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2143,7 +2151,7 @@
  },
  "Kroll": {
   "first_seen": "2026-12-20",
-  "hits": 2,
+  "hits": 3,
   "band": "unknown",
   "titles": [
    "Consultant, Valuation Services"
@@ -2233,7 +2241,7 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 25,
+  "hits": 26,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
@@ -2503,16 +2511,6 @@
   },
   "via": "ats-dork"
  },
- "NVISH Solutions": {
-  "first_seen": "2026-12-16",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "AI Product Manager",
-   "Data Product Manager - Inventory Management"
-  ],
-  "last_hit": "2026-12-16"
- },
  "NYX": {
   "first_seen": "2026-12-20",
   "hits": 1,
@@ -2623,7 +2621,7 @@
  },
  "NoBrokerHood": {
   "first_seen": "2026-12-02",
-  "hits": 17,
+  "hits": 18,
   "band": "unknown",
   "titles": [
    "Regional Manager - Brand Partnerships"
@@ -2748,7 +2746,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 854,
+  "hits": 865,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2799,15 +2797,6 @@
   ],
   "last_hit": "2026-12-20"
  },
- "Praxis Global Alliance": {
-  "first_seen": "2026-12-08",
-  "hits": 4,
-  "band": "unknown",
-  "titles": [
-   "Praxis Global Alliance – Senior Consultant – Food & Agriculture"
-  ],
-  "last_hit": "2026-12-16"
- },
  "PriceLabs": {
   "first_seen": "2026-12-22",
   "hits": 1,
@@ -2853,6 +2842,15 @@
   ],
   "last_hit": "2026-12-25"
  },
+ "Prosper Overseas": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "B2B Manager – ( 2-4 Years experience in Study Abroad)"
+  ],
+  "last_hit": "2026-12-28"
+ },
  "Pure Earth India": {
   "first_seen": "2026-12-28",
   "hits": 1,
@@ -2864,7 +2862,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 77,
+  "hits": 78,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -3138,12 +3136,12 @@
  },
  "SUN PHARMA": {
   "first_seen": "2026-09-25",
-  "hits": 25,
+  "hits": 26,
   "band": "unknown",
   "titles": [
    "Product Manager"
   ],
-  "last_hit": "2026-12-18"
+  "last_hit": "2026-12-28"
  },
  "Safar.pe | Corporate Mobility SaaS": {
   "first_seen": "2026-12-27",
@@ -3189,26 +3187,6 @@
    "Business Development Manager ( Institutional Partnership )"
   ],
   "last_hit": "2026-12-19"
- },
- "Sciative - We Price Right": {
-  "first_seen": "2026-12-07",
-  "hits": 7,
-  "band": "unknown",
-  "titles": [
-   "Revenue Strategy Analyst",
-   "Product Manager",
-   "Marketing Manager - AI SaaS Products"
-  ],
-  "last_hit": "2026-12-16"
- },
- "Scimplify": {
-  "first_seen": "2026-12-16",
-  "hits": 2,
-  "band": "unknown",
-  "titles": [
-   "Program Manager - Strategy"
-  ],
-  "last_hit": "2026-12-16"
  },
  "Sehyog Academy UK": {
   "first_seen": "2026-12-25",
@@ -3379,6 +3357,15 @@
    "Growth Marketing Manager"
   ],
   "last_hit": "2026-12-17"
+ },
+ "Synergy Global Private Limited": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Founder’s Office Executive - (Experience for EV Charging stations, ESS & Power)"
+  ],
+  "last_hit": "2026-12-28"
  },
  "TAAS Partners": {
   "first_seen": "2026-12-15",
@@ -3574,6 +3561,15 @@
    "Business Development Manager – Institutional, Government & Defence Sales"
   ],
   "last_hit": "2026-12-20"
+ },
+ "URC Logistics Private Limited": {
+  "first_seen": "2026-12-28",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager – Business Development"
+  ],
+  "last_hit": "2026-12-28"
  },
  "URPopular - Influencer Marketing Co": {
   "first_seen": "2026-12-18",
@@ -3987,7 +3983,7 @@
  },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 25,
+  "hits": 26,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
@@ -4020,7 +4016,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 34,
+  "hits": 35,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"

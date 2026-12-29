@@ -193,14 +193,16 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workday:Kearney": {
-   "ok": 1,
-   "failed": 0,
+   "ok": 0,
+   "failed": 1,
    "jobs": 0,
-   "errors": []
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:amazon:Amazon": {
    "ok": 1,
@@ -209,17 +211,19 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 63,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Adobe": {
    "ok": 0,
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Zepto": {
@@ -265,7 +269,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:Cars24": {
@@ -421,7 +425,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -473,7 +477,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:darwinbox:MoEngage": {
@@ -915,19 +919,21 @@
   "portal:greenhouse:Backbase": {
    "ok": 1,
    "failed": 0,
-   "jobs": 13,
+   "jobs": 14,
    "errors": []
   },
   "portal:workday:Bayer": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 50,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workable:Biffa Waste Services": {
    "ok": 1,
    "failed": 0,
-   "jobs": 107,
+   "jobs": 106,
    "errors": []
   },
   "portal:keka:Byld": {
@@ -983,7 +989,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://cubic.wd1.myworkdayjobs.com/wday/cxs/cubic/cubic_global_careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:greenhouse:Deliveroo": {
@@ -1071,14 +1077,16 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://gartner.wd5.myworkdayjobs.com/wday/cxs/gartner/EXT/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workday:Genpact": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 325,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:lever:Getwingapp": {
    "ok": 1,
@@ -1133,7 +1141,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workable:Innovaccer Analytics": {
@@ -1158,12 +1166,6 @@
    "ok": 1,
    "failed": 0,
    "jobs": 28,
-   "errors": []
-  },
-  "portal:greenhouse:Lighthouse": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 2,
    "errors": []
   },
   "portal:smartrecruiters:LinkedIn3": {
@@ -1255,7 +1257,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:keka:Praxis Global Alliance": {
@@ -1369,7 +1371,7 @@
   "portal:workable:Valsoft Corp": {
    "ok": 1,
    "failed": 0,
-   "jobs": 42,
+   "jobs": 41,
    "errors": []
   },
   "portal:lever:Veeva Systems": {
@@ -1440,22 +1442,34 @@
    "jobs": 16,
    "errors": []
   },
-  "linkedin": {
-   "ok": 123,
+  "portal:recruitee:Bettercollective": {
+   "ok": 1,
    "failed": 0,
-   "jobs": 184,
+   "jobs": 1,
+   "errors": []
+  },
+  "portal:workable:Ai Acquisition": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 11,
+   "errors": []
+  },
+  "linkedin": {
+   "ok": 124,
+   "failed": 0,
+   "jobs": 193,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 820,
+   "jobs": 1300,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 893,
+   "jobs": 915,
    "errors": []
   },
   "discovery:google": {
@@ -1496,62 +1510,66 @@
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 7,
-  "queries_failed": 10,
-  "results": 58,
-  "ats_links": 29,
-  "tenants_found": 23,
-  "skipped_known": 3,
-  "skipped_recent": 16,
-  "added": [],
-  "errors": [
-   "site:jobs.lever.co (\"Strategic Initiatives\" OR \"Special Proj\u2026: TimeoutException: error sending request for url (https://www.mojeek.com/search?q=site%3Ajobs.lever.co+%28%22Strategic+Initiatives%22+OR+%22Special+Projects%22%29+%28%22Delhi%22+OR+%22Noida%22%29) >",
-   "site:boards.greenhouse.io (\"Strategic Initiatives\" OR \"Speci\u2026: TimeoutException: error sending request for url (https://www.mojeek.com/search?q=site%3Aboards.greenhouse.io+%28%22Strategic+Initiatives%22+OR+%22Special+Projects%22%29+%28%22Delhi%22+OR+%22Noida%2",
-   "site:job-boards.greenhouse.io (\"Strategic Initiatives\" OR \"S\u2026: TimeoutException: error sending request for url (https://www.mojeek.com/search?q=site%3Ajob-boards.greenhouse.io+%28%22Strategic+Initiatives%22+OR+%22Special+Projects%22%29+%28%22Delhi%22+OR+%22Noi"
+  "queries_run": 18,
+  "queries_failed": 12,
+  "results": 153,
+  "ats_links": 102,
+  "tenants_found": 61,
+  "skipped_known": 14,
+  "skipped_recent": 39,
+  "added": [
+   "Bettercollective (recruitee:bettercollective)",
+   "Ai Acquisition (workable:ai-acquisition)"
   ],
-  "stopped_early": true,
+  "errors": [
+   "site:job-boards.greenhouse.io (\"Growth Manager\" OR \"Retentio\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Growth Manager\" OR \"Retention Manage\u2026: DDGSException: No results found.",
+   "site:apply.workable.com (\"Growth Manager\" OR \"Retention Mana\u2026: DDGSException: No results found."
+  ],
+  "stopped_early": false,
   "vetting": {
-   "checked": 3,
-   "kept": 0,
+   "checked": 8,
+   "kept": 2,
    "unreadable": 0,
    "no_matching_role": [
-    "Entuitive",
-    "Specify",
-    "Lifted"
+    "Teikametrics",
+    "rePurpose Global",
+    "Weave",
+    "IQEQ",
+    "Hire Hangar",
+    "Extend"
    ]
   }
  },
  "descriptions": {
-  "careers portal": 32,
-  "linkedin": 79,
-  "iimjobs": 6
+  "careers portal": 7,
+  "linkedin": 57
  },
- "linkedin_detail_blocked": true,
+ "linkedin_detail_blocked": false,
  "workday": {
-  "got_429": 46,
-  "stopped_early": false
+  "got_429": 13,
+  "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 7176,
-   "after_filters": 994,
-   "kept_new": 51
-  },
-  "linkedin": {
-   "raw": 1004,
-   "after_filters": 414,
+   "raw": 6747,
+   "after_filters": 916,
    "kept_new": 36
   },
+  "linkedin": {
+   "raw": 1493,
+   "after_filters": 565,
+   "kept_new": 17
+  },
   "indeed": {
-   "raw": 893,
-   "after_filters": 335,
-   "kept_new": 2
+   "raw": 915,
+   "after_filters": 357,
+   "kept_new": 19
   },
   "iimjobs": {
    "raw": 613,
-   "after_filters": 70,
-   "kept_new": 2
+   "after_filters": 54
   },
   "hirist": {
    "raw": 2
@@ -1560,27 +1578,25 @@
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "EBG Group",
-   "Sigmoid",
-   "Voice India",
-   "Skilido",
-   "Oprila Inc",
-   "Leumas",
-   "Shreeshyam Consulting"
+   "Synergy Global Private Limited",
+   "Jurisiti",
+   "IndiaIT360",
+   "Prosper Overseas",
+   "URC Logistics Private Limited"
   ],
-  "with_portal": 28
+  "with_portal": 26
  },
  "counts": {
-  "raw": 9688,
-  "after_filters": 1813,
-  "judged": 450,
-  "kept": 91,
-  "duplicates_folded": 34,
-  "on_dashboard": 1244,
+  "raw": 9770,
+  "after_filters": 1892,
+  "judged": 208,
+  "kept": 72,
+  "duplicates_folded": 35,
+  "on_dashboard": 1121,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 400
+   "auto": 402
   }
  }
 }
