@@ -712,7 +712,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 97,
+  "hits": 98,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -1018,6 +1018,23 @@
   ],
   "last_hit": "2026-12-21"
  },
+ "Datakrewpvtltd": {
+  "first_seen": "2026-12-30",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Associate Business Development Manager"
+  ],
+  "last_hit": "2026-12-30",
+  "ats": {
+   "type": "smartrecruiters",
+   "tenant": "datakrewpvtltd",
+   "harvested": true,
+   "company_id": "datakrewpvtltd",
+   "country": "in"
+  },
+  "via": "ats-dork"
+ },
  "Decent Technologies": {
   "first_seen": "2026-12-25",
   "hits": 1,
@@ -1029,7 +1046,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 168,
+  "hits": 169,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1444,7 +1461,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 140,
+  "hits": 142,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1981,12 +1998,12 @@
  },
  "Jobaaj.com": {
   "first_seen": "2026-12-26",
-  "hits": 1,
+  "hits": 2,
   "band": "unknown",
   "titles": [
    "Business Development Associate - Debt Syndication J134"
   ],
-  "last_hit": "2026-12-26"
+  "last_hit": "2026-12-30"
  },
  "JobsForHumanity": {
   "first_seen": "2026-12-23",
@@ -2063,7 +2080,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 89,
+  "hits": 90,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2241,7 +2258,7 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 30,
+  "hits": 31,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
@@ -2348,12 +2365,12 @@
  },
  "Mahindra & Mahindra Ltd": {
   "first_seen": "2026-12-07",
-  "hits": 4,
+  "hits": 5,
   "band": "unknown",
   "titles": [
    "Manager- Strategic Sourcing"
   ],
-  "last_hit": "2026-12-22"
+  "last_hit": "2026-12-30"
  },
  "Maison Valoir": {
   "first_seen": "2026-12-28",
@@ -2759,9 +2776,24 @@
   ],
   "last_hit": "2026-12-26"
  },
+ "Pavago": {
+  "first_seen": "2026-12-30",
+  "hits": 2,
+  "band": "unknown",
+  "titles": [
+   "Chief of Staff"
+  ],
+  "last_hit": "2026-12-30",
+  "ats": {
+   "type": "workable",
+   "tenant": "pavago",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 903,
+  "hits": 914,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -2784,6 +2816,15 @@
    "Analyst/Associate - Investments & Strategy"
   ],
   "last_hit": "2026-12-27"
+ },
+ "Pennant Technologies": {
+  "first_seen": "2026-12-30",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Management Associate – Founders’ Office"
+  ],
+  "last_hit": "2026-12-30"
  },
  "Philips": {
   "first_seen": "2026-12-18",
@@ -2886,7 +2927,7 @@
  },
  "Qlub": {
   "first_seen": "2026-12-03",
-  "hits": 82,
+  "hits": 83,
   "band": "unknown",
   "titles": [
    "Business Development Manager, SoftPOS",
@@ -3384,15 +3425,6 @@
   ],
   "last_hit": "2026-12-20"
  },
- "TGHCO HEALTH SUPPORT SERVICES PRIVATE LIMITED": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Chief of Staff"
-  ],
-  "last_hit": "2026-12-18"
- },
  "THE HOLIDAYS GROUP": {
   "first_seen": "2026-12-24",
   "hits": 1,
@@ -3516,15 +3548,6 @@
   ],
   "last_hit": "2026-12-27"
  },
- "Timeweb Target Private Limited": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "App Growth & Operations Lead Manager"
-  ],
-  "last_hit": "2026-12-18"
- },
  "Toffee Coffee Roasters": {
   "first_seen": "2026-12-16",
   "hits": 2,
@@ -3560,15 +3583,6 @@
    "Manager – Business Development"
   ],
   "last_hit": "2026-12-28"
- },
- "URPopular - Influencer Marketing Co": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-12-18"
  },
  "USP": {
   "first_seen": "2026-12-26",
@@ -3938,7 +3952,7 @@
  },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 30,
+  "hits": 31,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
@@ -3980,7 +3994,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 39,
+  "hits": 40,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
@@ -4004,12 +4018,12 @@
  },
  "foodpanda": {
   "first_seen": "2026-11-02",
-  "hits": 21,
+  "hits": 22,
   "band": "unknown",
   "titles": [
    "Manager Strategic Account"
   ],
-  "last_hit": "2026-12-19"
+  "last_hit": "2026-12-30"
  },
  "iPrime Services Pvt Ltd , NCR India": {
   "first_seen": "2026-12-22",
