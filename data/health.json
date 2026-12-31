@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 44,
+   "jobs": 45,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -137,10 +137,12 @@
    "errors": []
   },
   "portal:workday:Mastercard": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 51,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
+   ]
   },
   "portal:lever:CRED": {
    "ok": 1,
@@ -195,10 +197,12 @@
    ]
   },
   "portal:workday:Kearney": {
-   "ok": 1,
-   "failed": 0,
+   "ok": 0,
+   "failed": 1,
    "jobs": 0,
-   "errors": []
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:amazon:Amazon": {
    "ok": 1,
@@ -207,16 +211,20 @@
    "errors": []
   },
   "portal:workday:Salesforce": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 64,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:workday:Adobe": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 56,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:darwinbox:Zepto": {
    "ok": 0,
@@ -257,10 +265,12 @@
    ]
   },
   "portal:workday:Diageo India": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 35,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:darwinbox:Cars24": {
    "ok": 0,
@@ -393,7 +403,7 @@
   "portal:keka:Wishlink": {
    "ok": 1,
    "failed": 0,
-   "jobs": 6,
+   "jobs": 7,
    "errors": []
   },
   "portal:keka:Meolaa": {
@@ -415,7 +425,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:smartrecruiters:Whatfix": {
@@ -463,10 +473,12 @@
    ]
   },
   "portal:workday:Sprinklr": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 14,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:darwinbox:MoEngage": {
    "ok": 0,
@@ -909,7 +921,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://bayer.wd103.myworkdayjobs.com/wday/cxs/bayer/Bayer_External_Career_Site/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:recruitee:Bettercollective": {
@@ -921,7 +933,7 @@
   "portal:workable:Biffa Waste Services": {
    "ok": 1,
    "failed": 0,
-   "jobs": 118,
+   "jobs": 122,
    "errors": []
   },
   "portal:keka:Byld": {
@@ -993,7 +1005,7 @@
   "portal:keka:Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
    "ok": 1,
    "failed": 0,
-   "jobs": 11,
+   "jobs": 10,
    "errors": []
   },
   "portal:greenhouse:EBANX": {
@@ -1045,14 +1057,16 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://gartner.wd5.myworkdayjobs.com/wday/cxs/gartner/EXT/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workday:Genpact": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 266,
-   "errors": []
+   "ok": 0,
+   "failed": 1,
+   "jobs": 0,
+   "errors": [
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+   ]
   },
   "portal:lever:Getwingapp": {
    "ok": 1,
@@ -1107,7 +1121,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://ingrammicro.wd5.myworkdayjobs.com/wday/cxs/ingrammicro/IngramMicro/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:workable:Innovaccer Analytics": {
@@ -1197,7 +1211,7 @@
   "portal:greenhouse:NiCE": {
    "ok": 1,
    "failed": 0,
-   "jobs": 49,
+   "jobs": 50,
    "errors": []
   },
   "portal:lever:Nium": {
@@ -1241,7 +1255,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "HTTPError: 429 Client Error: Too Many Requests for url: https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs"
+    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
    ]
   },
   "portal:ashby:Qlub": {
@@ -1343,7 +1357,7 @@
   "portal:greenhouse:WPP": {
    "ok": 1,
    "failed": 0,
-   "jobs": 114,
+   "jobs": 115,
    "errors": []
   },
   "portal:greenhouse:WPP Media": {
@@ -1373,7 +1387,7 @@
   "portal:greenhouse:Zeta Global": {
    "ok": 1,
    "failed": 0,
-   "jobs": 35,
+   "jobs": 34,
    "errors": []
   },
   "portal:darwinbox:Zydus Group": {
@@ -1381,7 +1395,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "AccessBlocked: Cloudflare refused the request (403) for https://zydusgroup.darwinbox.in"
+    "skipped: careers site refused automated requests on 2026-12-31"
    ]
   },
   "portal:greenhouse:Zynga": {
@@ -1397,21 +1411,21 @@
    "errors": []
   },
   "linkedin": {
-   "ok": 120,
+   "ok": 124,
    "failed": 0,
-   "jobs": 87,
+   "jobs": 132,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 170,
+   "jobs": 308,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 967,
+   "jobs": 957,
    "errors": []
   },
   "discovery:google": {
@@ -1423,7 +1437,7 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 848,
+   "jobs": 856,
    "errors": []
   },
   "hirist": {
@@ -1447,75 +1461,61 @@
    "failed": 0,
    "jobs": 0,
    "errors": []
-  },
-  "descriptions": {
-   "ok": 0,
-   "failed": 14,
-   "jobs": 0,
-   "errors": [
-    "Genpact [C]-Lead - Application Development Programming Language/Scripting Languages/Web Technologies N Level 1: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Genpact Associate Consultant - Enterprise Risk Advisory 4A: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run",
-    "Genpact Sr. Consultant, Enterprise Applications 4B: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
-   ]
   }
  },
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 10,
-  "queries_failed": 20,
-  "results": 47,
-  "ats_links": 45,
-  "tenants_found": 23,
-  "skipped_known": 5,
-  "skipped_recent": 17,
+  "queries_run": 0,
+  "queries_failed": 5,
+  "results": 0,
+  "ats_links": 0,
+  "tenants_found": 0,
+  "skipped_known": 0,
+  "skipped_recent": 0,
   "added": [],
   "errors": [
-   "site:jobs.smartrecruiters.com (\"Quick Commerce\" OR \"Q-Commer\u2026: DDGSException: No results found.",
-   "site:recruitee.com (\"Quick Commerce\" OR \"Q-Commerce\") (\"Mumb\u2026: DDGSException: No results found.",
-   "site:keka.com/careers (\"Quick Commerce\" OR \"Q-Commerce\") (\"M\u2026: DDGSException: No results found."
+   "site:job-boards.greenhouse.io (\"Quick Commerce\" OR \"Q-Commer\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Quick Commerce\" OR \"Q-Commerce\") (\"H\u2026: DDGSException: No results found.",
+   "site:apply.workable.com (\"Quick Commerce\" OR \"Q-Commerce\") (\u2026: DDGSException: No results found."
   ],
   "stopped_early": true,
   "vetting": {
-   "checked": 1,
+   "checked": 0,
    "kept": 0,
    "unreadable": 0,
-   "no_matching_role": [
-    "Perforce"
-   ]
+   "no_matching_role": []
   }
  },
  "descriptions": {
-  "careers portal": 37,
-  "linkedin": 5,
-  "iimjobs": 10
+  "careers portal": 12,
+  "linkedin": 14
  },
  "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 63,
+  "got_429": 20,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 6509,
-   "after_filters": 989,
-   "kept_new": 67
+   "raw": 6029,
+   "after_filters": 884,
+   "kept_new": 42
   },
   "linkedin": {
-   "raw": 257,
-   "after_filters": 125,
-   "kept_new": 16
+   "raw": 440,
+   "after_filters": 231,
+   "kept_new": 35
   },
   "indeed": {
-   "raw": 967,
-   "after_filters": 388,
-   "kept_new": 4
+   "raw": 957,
+   "after_filters": 367,
+   "kept_new": 2
   },
   "iimjobs": {
-   "raw": 848,
-   "after_filters": 78,
-   "kept_new": 4
+   "raw": 856,
+   "after_filters": 78
   },
   "hirist": {
    "raw": 64,
@@ -1525,18 +1525,19 @@
  "watchlist": {
   "size": 400,
   "added_this_run": [
-   "IndiaMART",
-   "INF LIGHTYEAR SINGAPORE PTE. LTD."
+   "PrivacySEK",
+   "Technoserve India",
+   "Dmacq Software Private Limited"
   ],
   "with_portal": 25
  },
  "counts": {
-  "raw": 8645,
-  "after_filters": 1590,
-  "judged": 355,
-  "kept": 91,
-  "duplicates_folded": 35,
-  "on_dashboard": 1089,
+  "raw": 8346,
+  "after_filters": 1570,
+  "judged": 306,
+  "kept": 79,
+  "duplicates_folded": 33,
+  "on_dashboard": 1106,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
