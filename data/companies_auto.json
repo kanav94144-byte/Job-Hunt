@@ -712,7 +712,7 @@
  },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 101,
+  "hits": 102,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -1046,7 +1046,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 172,
+  "hits": 173,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1470,7 +1470,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 148,
+  "hits": 150,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -2107,7 +2107,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 93,
+  "hits": 94,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2265,15 +2265,6 @@
   ],
   "last_hit": "2026-12-28"
  },
- "LifeCell International Pvt.Ltd": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager (Oncology & Allied Sales – Diagnostic Services)"
-  ],
-  "last_hit": "2026-12-18"
- },
  "LimitLoop": {
   "first_seen": "2026-12-26",
   "hits": 1,
@@ -2285,7 +2276,7 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 34,
+  "hits": 35,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
@@ -2353,6 +2344,15 @@
    "Creator Growth Lead"
   ],
   "last_hit": "2026-12-22"
+ },
+ "Lupin": {
+  "first_seen": "2026-12-31",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager - Strategy Cell"
+  ],
+  "last_hit": "2026-12-31"
  },
  "M&G India": {
   "first_seen": "2026-12-24",
@@ -2477,6 +2477,21 @@
   ],
   "last_hit": "2026-12-21"
  },
+ "Meraki-Labs": {
+  "first_seen": "2026-12-31",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Business Development Lead, US & Europe - NuPlay (Nurix AI)"
+  ],
+  "last_hit": "2026-12-31",
+  "ats": {
+   "type": "ashby",
+   "tenant": "Meraki-Labs",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Merck Group": {
   "first_seen": "2026-12-20",
   "hits": 1,
@@ -2575,15 +2590,6 @@
    "Business Development Manager"
   ],
   "last_hit": "2026-12-21"
- },
- "Mobisy Technologies": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Senior Solution Consultant"
-  ],
-  "last_hit": "2026-12-18"
  },
  "Mosaic Wellness": {
   "first_seen": "2026-12-13",
@@ -2809,7 +2815,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 947,
+  "hits": 958,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -3966,7 +3972,7 @@
  },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 34,
+  "hits": 35,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
@@ -4008,7 +4014,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 43,
+  "hits": 44,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
