@@ -13,7 +13,7 @@
   "portal:oracle_hcm:American Express": {
    "ok": 1,
    "failed": 0,
-   "jobs": 36,
+   "jobs": 34,
    "errors": []
   },
   "portal:avature:Deloitte USI": {
@@ -193,7 +193,7 @@
    "failed": 1,
    "jobs": 0,
    "errors": [
-    "RuntimeError: skipped: Workday kept answering 429 (Too Many Requests) earlier in this run"
+    "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs"
    ]
   },
   "portal:workday:Kearney": {
@@ -1040,6 +1040,12 @@
    "jobs": 13,
    "errors": []
   },
+  "portal:ashby:Fireworks": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 14,
+   "errors": []
+  },
   "portal:ashby:Foundational": {
    "ok": 1,
    "failed": 0,
@@ -1128,6 +1134,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 62,
+   "errors": []
+  },
+  "portal:workable:Jagex Limited": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 6,
    "errors": []
   },
   "portal:smartrecruiters:JobsForHumanity": {
@@ -1300,6 +1312,12 @@
    "jobs": 78,
    "errors": []
   },
+  "portal:keka:Salesdemo": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 173,
+   "errors": []
+  },
   "portal:keka:Seventh Triangle": {
    "ok": 1,
    "failed": 0,
@@ -1310,6 +1328,12 @@
    "ok": 1,
    "failed": 0,
    "jobs": 9,
+   "errors": []
+  },
+  "portal:greenhouse:Systemiq": {
+   "ok": 1,
+   "failed": 0,
+   "jobs": 7,
    "errors": []
   },
   "portal:ashby:TELUS Digital": {
@@ -1416,46 +1440,22 @@
    "jobs": 16,
    "errors": []
   },
-  "portal:workable:Jagex Limited": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 6,
-   "errors": []
-  },
-  "portal:ashby:Fireworks": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 14,
-   "errors": []
-  },
-  "portal:keka:Salesdemo": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 173,
-   "errors": []
-  },
-  "portal:greenhouse:Systemiq": {
-   "ok": 1,
-   "failed": 0,
-   "jobs": 7,
-   "errors": []
-  },
   "linkedin": {
    "ok": 124,
    "failed": 0,
-   "jobs": 75,
+   "jobs": 79,
    "errors": []
   },
   "discovery:linkedin": {
    "ok": 30,
    "failed": 0,
-   "jobs": 140,
+   "jobs": 180,
    "errors": []
   },
   "discovery:indeed": {
    "ok": 30,
    "failed": 0,
-   "jobs": 868,
+   "jobs": 855,
    "errors": []
   },
   "discovery:google": {
@@ -1467,13 +1467,13 @@
   "iimjobs": {
    "ok": 26,
    "failed": 0,
-   "jobs": 729,
+   "jobs": 370,
    "errors": []
   },
   "hirist": {
    "ok": 7,
    "failed": 0,
-   "jobs": 58,
+   "jobs": 9,
    "errors": []
   },
   "instahyre": {
@@ -1496,99 +1496,78 @@
  "ats_dorks": {
   "provider": "ddgs",
   "queries_total": 440,
-  "queries_run": 13,
-  "queries_failed": 10,
-  "results": 86,
-  "ats_links": 81,
-  "tenants_found": 52,
-  "skipped_known": 7,
-  "skipped_recent": 30,
-  "added": [
-   "Jagex Limited (workable:jagex-limited)",
-   "Fireworks (ashby:fireworks)",
-   "Salesdemo (keka:salesdemo)",
-   "Systemiq (greenhouse:systemiq)"
-  ],
+  "queries_run": 0,
+  "queries_failed": 5,
+  "results": 0,
+  "ats_links": 0,
+  "tenants_found": 0,
+  "skipped_known": 0,
+  "skipped_recent": 0,
+  "added": [],
   "errors": [
-   "site:recruitee.com (\"Strategy Manager\" OR \"Strategy Associat\u2026: DDGSException: No results found.",
-   "site:keka.com/careers (\"Strategy Manager\" OR \"Strategy Assoc\u2026: DDGSException: No results found.",
-   "site:jobs.lever.co (\"Strategy Manager\" OR \"Strategy Associat\u2026: DDGSException: No results found."
+   "site:job-boards.greenhouse.io (\"Strategy Manager\" OR \"Strate\u2026: DDGSException: No results found.",
+   "site:jobs.ashbyhq.com (\"Strategy Manager\" OR \"Strategy Assoc\u2026: DDGSException: No results found.",
+   "site:apply.workable.com (\"Strategy Manager\" OR \"Strategy Ass\u2026: DDGSException: No results found."
   ],
   "stopped_early": true,
   "vetting": {
-   "checked": 14,
-   "kept": 4,
+   "checked": 0,
+   "kept": 0,
    "unreadable": 0,
-   "no_matching_role": [
-    "Ashby",
-    "Cleo (India)",
-    "PHIL",
-    "SAP Fioneer",
-    "Lyra Health",
-    "Zoox",
-    "InMarket",
-    "OpenGov",
-    "Nemera",
-    "Fastned"
-   ]
+   "no_matching_role": []
   }
  },
  "descriptions": {
-  "careers portal": 9,
-  "linkedin": 12
+  "careers portal": 6,
+  "linkedin": 0
  },
  "linkedin_detail_blocked": true,
  "workday": {
-  "got_429": 17,
+  "got_429": 18,
   "stopped_early": true
  },
  "portals_learned_from_links": 0,
  "funnel": {
   "careers portal": {
-   "raw": 6213,
-   "after_filters": 847,
+   "raw": 6211,
+   "after_filters": 846,
    "kept_new": 32
   },
   "linkedin": {
-   "raw": 215,
-   "after_filters": 118,
-   "kept_new": 12
+   "raw": 259,
+   "after_filters": 129,
+   "kept_new": 6
   },
   "indeed": {
-   "raw": 868,
-   "after_filters": 320,
-   "kept_new": 2
+   "raw": 855,
+   "after_filters": 324,
+   "kept_new": 1
   },
   "iimjobs": {
-   "raw": 729,
+   "raw": 370,
    "after_filters": 51
   },
   "hirist": {
-   "raw": 58,
+   "raw": 9,
    "after_filters": 3
   }
  },
  "watchlist": {
   "size": 400,
-  "added_this_run": [
-   "JK Tyre & Industries Ltd.",
-   "Trendlyne.com",
-   "AMPP Projects",
-   "ZenturioTech"
-  ],
+  "added_this_run": [],
   "with_portal": 25
  },
  "counts": {
-  "raw": 8083,
-  "after_filters": 1339,
-  "judged": 191,
-  "kept": 46,
-  "duplicates_folded": 29,
-  "on_dashboard": 1010,
+  "raw": 7704,
+  "after_filters": 1353,
+  "judged": 122,
+  "kept": 39,
+  "duplicates_folded": 28,
+  "on_dashboard": 1016,
   "companies_scanned": {
    "curated": 145,
    "seed": 132,
-   "auto": 404
+   "auto": 400
   }
  }
 }
