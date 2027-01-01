@@ -92,6 +92,15 @@
   ],
   "last_hit": "2026-12-27"
  },
+ "AMPP Projects": {
+  "first_seen": "2027-01-01",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Manager : Land, Leasing and Special Projects"
+  ],
+  "last_hit": "2027-01-01"
+ },
  "ARC'TERYX": {
   "first_seen": "2026-12-23",
   "hits": 0,
@@ -701,18 +710,9 @@
   ],
   "last_hit": "2026-12-28"
  },
- "CREDMANTRA": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager"
-  ],
-  "last_hit": "2026-12-18"
- },
  "Capco": {
   "first_seen": "2026-12-05",
-  "hits": 103,
+  "hits": 104,
   "band": "unknown",
   "titles": [
    "AI Business Analyst",
@@ -762,15 +762,6 @@
    "Strategic Agri & Trading Business Development Manager"
   ],
   "last_hit": "2026-12-19"
- },
- "Casa Grande PropCare": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Sales Manager / Business Development Manager"
-  ],
-  "last_hit": "2026-12-18"
  },
  "Celoxis": {
   "first_seen": "2026-12-22",
@@ -991,15 +982,6 @@
   ],
   "last_hit": "2026-12-27"
  },
- "Cummins": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Corporate Strategy Manager"
-  ],
-  "last_hit": "2026-12-18"
- },
  "DESRI": {
   "first_seen": "2026-12-13",
   "hits": 2,
@@ -1046,7 +1028,7 @@
  },
  "Deliveroo": {
   "first_seen": "2026-12-03",
-  "hits": 174,
+  "hits": 175,
   "band": "unknown",
   "titles": [
    "Account Management Team Lead - Regional UKI (Mandarin Speaking, Chinese Category)",
@@ -1116,7 +1098,7 @@
  },
  "Dr. B. Lal Clinical Laboratory Pvt. Ltd.": {
   "first_seen": "2026-10-12",
-  "hits": 219,
+  "hits": 220,
   "band": "unknown",
   "titles": [
    "Business Development Manager/Area Business Manager - Kota"
@@ -1176,15 +1158,6 @@
    "Program and Delivery Manager - AI and Data Delivery"
   ],
   "last_hit": "2026-12-23"
- },
- "Ecog Core Technologies": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Executive – IT & SaaS Sales"
-  ],
-  "last_hit": "2026-12-18"
  },
  "Ecolo Store": {
   "first_seen": "2026-12-21",
@@ -1353,14 +1326,21 @@
   ],
   "last_hit": "2026-12-29"
  },
- "Finovista": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
+ "Fireworks": {
+  "first_seen": "2027-01-01",
+  "hits": 0,
   "band": "unknown",
   "titles": [
-   "AM / Manager – Partnerships & Strategy"
+   "Partnerships Lead",
+   "AI Deployment Strategist (EMEA)"
   ],
-  "last_hit": "2026-12-18"
+  "last_hit": "2027-01-01",
+  "ats": {
+   "type": "ashby",
+   "tenant": "fireworks",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Foiwe Info Global Solutions": {
   "first_seen": "2026-12-22",
@@ -1470,7 +1450,7 @@
  },
  "Getwingapp": {
   "first_seen": "2026-12-07",
-  "hits": 152,
+  "hits": 154,
   "band": "unknown",
   "titles": [
    "Business Operations Lead – Customer Lifecycle",
@@ -1511,15 +1491,6 @@
    "Senior Associate - CSR Consulting"
   ],
   "last_hit": "2026-12-29"
- },
- "GoMechanic": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Program Manager - Supply Operations"
-  ],
-  "last_hit": "2026-12-18"
  },
  "Goninicom": {
   "first_seen": "2026-12-30",
@@ -1942,15 +1913,6 @@
   ],
   "last_hit": "2026-12-22"
  },
- "Interex Arch Designs  Pvt. Ltd.": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Business Development Manager for Interior Contracting Company"
-  ],
-  "last_hit": "2026-12-18"
- },
  "Intileo Technologies": {
   "first_seen": "2026-12-30",
   "hits": 1,
@@ -1978,6 +1940,15 @@
   ],
   "last_hit": "2026-12-24"
  },
+ "JK Tyre & Industries Ltd.": {
+  "first_seen": "2027-01-01",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Manager - Business Strategy"
+  ],
+  "last_hit": "2027-01-01"
+ },
  "JSW Sports Pvt Ltd": {
   "first_seen": "2026-12-18",
   "hits": 2,
@@ -1986,6 +1957,22 @@
    "Manager – Business Development & Academy Operations"
   ],
   "last_hit": "2026-12-30"
+ },
+ "Jagex Limited": {
+  "first_seen": "2027-01-01",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Senior Merchandise Manager",
+   "Strategy Manager"
+  ],
+  "last_hit": "2027-01-01",
+  "ats": {
+   "type": "workable",
+   "tenant": "jagex-limited",
+   "harvested": true
+  },
+  "via": "ats-dork"
  },
  "Jakson Group": {
   "first_seen": "2026-12-14",
@@ -2107,7 +2094,7 @@
  },
  "Karya": {
   "first_seen": "2026-12-03",
-  "hits": 95,
+  "hits": 96,
   "band": "unknown",
   "titles": [
    "Associate - Founder's Office",
@@ -2174,15 +2161,6 @@
    "harvested": true
   },
   "via": "ats-dork"
- },
- "Kimirica": {
-  "first_seen": "2026-12-18",
-  "hits": 1,
-  "band": "unknown",
-  "titles": [
-   "Key Account Manager - International E-commerce"
-  ],
-  "last_hit": "2026-12-18"
  },
  "Kraft Heinz": {
   "first_seen": "2026-12-27",
@@ -2276,7 +2254,7 @@
  },
  "LinkedIn3": {
   "first_seen": "2026-12-03",
-  "hits": 36,
+  "hits": 37,
   "band": "unknown",
   "titles": [
    "Senior Infrastructure Business Operations Analyst",
@@ -2815,7 +2793,7 @@
  },
  "Paytm Payments Services": {
   "first_seen": "2026-12-05",
-  "hits": 968,
+  "hits": 978,
   "band": "unknown",
   "titles": [
    "Business Analyst - DM - Noida",
@@ -3222,6 +3200,22 @@
   ],
   "last_hit": "2026-12-27"
  },
+ "Salesdemo": {
+  "first_seen": "2027-01-01",
+  "hits": 0,
+  "band": "unknown",
+  "titles": [
+   "Senior Product Operations Manager (Aman)",
+   "Zonal Business Manager"
+  ],
+  "last_hit": "2027-01-01",
+  "ats": {
+   "type": "keka",
+   "tenant": "salesdemo",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "Samarth Solutions": {
   "first_seen": "2026-12-23",
   "hits": 1,
@@ -3409,6 +3403,22 @@
   ],
   "last_hit": "2026-12-28"
  },
+ "Systemiq": {
+  "first_seen": "2027-01-01",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Strategy Associate- Interim",
+   "Strategy & Programme Lead- India"
+  ],
+  "last_hit": "2027-01-01",
+  "ats": {
+   "type": "greenhouse",
+   "tenant": "systemiq",
+   "harvested": true
+  },
+  "via": "ats-dork"
+ },
  "TAAS Partners": {
   "first_seen": "2026-12-15",
   "hits": 4,
@@ -3585,6 +3595,15 @@
    "Management Consultant"
   ],
   "last_hit": "2026-12-22"
+ },
+ "Trendlyne.com": {
+  "first_seen": "2027-01-01",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Growth Manager: Help us decode marketing for India's investors"
+  ],
+  "last_hit": "2027-01-01"
  },
  "UAV GEO SOLUTIONS OPC PRIVATE LIMITED": {
   "first_seen": "2026-12-20",
@@ -3970,9 +3989,18 @@
   ],
   "last_hit": "2026-12-22"
  },
+ "ZenturioTech": {
+  "first_seen": "2027-01-01",
+  "hits": 1,
+  "band": "unknown",
+  "titles": [
+   "Business Development Executive"
+  ],
+  "last_hit": "2027-01-01"
+ },
  "Zeta Global": {
   "first_seen": "2026-12-20",
-  "hits": 36,
+  "hits": 37,
   "band": "unknown",
   "titles": [
    "AI Ops Application Operations Lead"
@@ -4014,7 +4042,7 @@
  },
  "Zynga": {
   "first_seen": "2026-12-17",
-  "hits": 45,
+  "hits": 46,
   "band": "unknown",
   "titles": [
    "Lead Art Generalist"
